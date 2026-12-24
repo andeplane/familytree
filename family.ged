@@ -3779,6 +3779,11 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19951219_95_294_1-1_031_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19930618_93_136_1-1_007_null
+1 NOTE In 2002, Siri Stokkeland and Ola Høye announced the birth of a daughter. The notice does not name her.
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20020821_102_191_1-1_034_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_20020821_32_191_1-1_026_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690718_45_162_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690701_45_147_1-1_009_null
 0 @I10004@ INDI
 1 NAME Einar /Høye/
 1 SEX M
@@ -3805,19 +3810,21 @@
 1 NOTE Family account. Father of Simen and Odd with Berit, according to Anders.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20061207_82_284_1-1_070_null
 0 @I10007@ INDI
-1 NAME Simen
+1 NAME Simen /Nytrøen Sagbakken/
 1 SEX M
 1 FAMC @F103@
-1 NOTE Family account. Son of Berit and Stein. First cousin of Anders. Given name from the family.
+1 NOTE Family account. Anders identifies Simen as a son of Berit Nytrøen and Stein Sagbakken. Arbeidets Rett lists both brothers by their full names.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_arbeidetsrett_null_null_19940930_88_116_1-1_015_null
 0 @I10008@ INDI
-1 NAME Odd
+1 NAME Odd /Nytrøen Sagbakken/
 1 SEX M
 1 FAMC @F103@
-1 NOTE Family account. Son of Berit and Stein. First cousin of Anders. Distinct from Anne’s twin and from her grandfather.
+1 NOTE Family account. Anders identifies Odd as a son of Berit Nytrøen and Stein Sagbakken. Arbeidets Rett lists both brothers by their full names. He is distinct from Anne’s twin and Anne’s grandfather.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_arbeidetsrett_null_null_19940930_88_116_1-1_015_null
 0 @I10009@ INDI
 1 NAME Odd /Christensen/
 1 SEX M
@@ -5001,22 +5008,27 @@
 1 FAMS @F2117@
 1 NOTE Family account. Father of Astri and Oda with Anne, as Anders confirmed.
 0 @I10248@ INDI
-1 NAME Astri
+1 NAME Astri /Nytrøen Nordby/
 1 SEX F
 1 FAMC @F2117@
-1 NOTE Family account. Anders’s sister through their mother Anne. Her father is Ola Nordby. Anders confirmed the relationship.
+1 NOTE Family account. Anders identifies Astri as his sister through their mother, Anne Nytrøen. Her father is Ola Nordby. Hamar Arbeiderblad lists both sisters by their full names.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20090815_85_187_1-1_064_null
 0 @I10249@ INDI
-1 NAME Oda
+1 NAME Oda /Nytrøen Nordby/
 1 SEX F
 1 FAMC @F2117@
-1 NOTE Family account. Anders’s sister through their mother Anne. Her father is Ola Nordby. Anders confirmed the relationship.
+1 NOTE Family account. Anders identifies Oda as his sister through their mother, Anne Nytrøen. Her father is Ola Nordby. Hamar Arbeiderblad lists both sisters by their full names.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20090815_85_187_1-1_064_null
 0 @I10250@ INDI
 1 NAME Siri /Stokkeland/
 1 SEX F
 1 FAMS @F2118@
-1 NOTE Family account. Mother of Mari and Maren with Ola Nytrøen Høye, as Anders confirmed.
+1 NOTE Family account. Mother of Kari and Maren with Ola Nytrøen Høye, as Anders confirmed.
+1 NOTE In 2002, Siri Stokkeland and Ola Høye announced the birth of a daughter. The notice does not name her.
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20020821_102_191_1-1_034_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_20020821_32_191_1-1_026_null
 0 @I10251@ INDI
 1 NAME Kari
 1 SEX F
@@ -5036,21 +5048,31 @@
 1 FAMS @F2120@
 1 NOTE Family account. Mother of Eline, Erle and Mikael. Identified by Anders. A different person from Bente Ellinor on Værøy.
 0 @I10254@ INDI
-1 NAME Eline
+1 NAME Eline Andersen /Hafreager/
 1 SEX F
 1 FAMC @F2119@
-1 NOTE Family account. Anders’s sister through their father Jan Jakob Hafreager. Her mother is Bente Bang Andersen.
+1 NOTE Family account. Anders identifies Eline as his sister through Jan Jakob Hafreager and names Bente Bang Andersen as her mother. Family greetings in 2004 and 2007 give Eline’s full name and list Mikael, Anders and Erle.
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20040508_130_106_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_20070508_85_105_1-1_023_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20150304_140_53_1-1_020_null
 0 @I10255@ INDI
-1 NAME Erle
+1 NAME Erle Andersen /Hafreager/
 1 SEX F
 1 FAMC @F2119@
-1 NOTE Family account. Anders’s sister through their father Jan Jakob Hafreager. Her mother is Bente Bang Andersen.
+1 NOTE Family account. Anders identifies Erle as his sister through Jan Jakob Hafreager and names Bente Bang Andersen as her mother. Family greetings in 1999 and 2001 give Erle’s full name and list Mikael, Anders and Eline.
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_19990705_77_151_1-1_020_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_20010705_79_152_1-1_024_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20150304_140_53_1-1_020_null
 0 @I10256@ INDI
 1 NAME Mikael Bang /Andersen/
 1 SEX M
 1 DEAT Y
 1 FAMC @F2120@
-1 NOTE Family account. Son of Bente Bang Andersen and Geir. Eline and Erle’s brother through Bente. Anders recalled that Mikael died of cancer. The exact date is unknown.
+1 NOTE Family account. Anders identifies Mikael as the son of Bente Bang Andersen and Geir and as Eline and Erle’s brother through Bente. Both sisters’ family greetings mention Mikael. The newspaper index places his full name and the
+2 CONC  names Bente, Geir, Eline and Erle on the same page of Varden. Anders recalled that Mikael died of cancer. The exact date is unknown.
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_19990705_77_151_1-1_020_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_20070508_85_105_1-1_023_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1-1_027_hovedavis
 0 @I10257@ INDI
 1 NAME Geir
 1 SEX M

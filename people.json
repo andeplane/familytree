@@ -99,7 +99,8 @@
       1,
       2
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "4": {
     "n": "Nils Jakob Hafreager",
@@ -179,7 +180,8 @@
       2,
       4
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "5": {
     "n": "Sigrid Marie Fehn",
@@ -273,7 +275,8 @@
       2,
       5
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "8": {
     "n": "Lars Hafreager",
@@ -349,7 +352,8 @@
       4,
       8
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "9": {
     "n": "Astrid Christensen",
@@ -424,7 +428,8 @@
       4,
       9
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10": {
     "n": "Anders Kristensen Fehn",
@@ -493,7 +498,8 @@
       5,
       10
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "11": {
     "n": "Gunhild Maria Fehn",
@@ -554,7 +560,8 @@
       5,
       11
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "16": {
     "n": "Jakob Simonsen Hafreager",
@@ -625,7 +632,8 @@
       8,
       16
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "17": {
     "n": "Jensine Larsdatter",
@@ -688,7 +696,8 @@
       8,
       17
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "18": {
     "n": "Nils Christensen",
@@ -751,7 +760,8 @@
       9,
       18
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "19": {
     "n": "Severine Jacobsdatter Follaug",
@@ -814,7 +824,8 @@
       9,
       19
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "20": {
     "n": "Christen Andreas Andersen",
@@ -869,7 +880,8 @@
       10,
       20
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "21": {
     "n": "Taran Andersdatter",
@@ -920,7 +932,8 @@
       10,
       21
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "22": {
     "n": "Halvor Halvorsen Fæhn",
@@ -971,7 +984,8 @@
       11,
       22
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23": {
     "n": "Anne Helene Andersdatter",
@@ -1018,7 +1032,8 @@
       11,
       23
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "32": {
     "n": "Simon Gundersen",
@@ -1081,7 +1096,8 @@
       16,
       32
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "33": {
     "n": "Marie Petronelle Evensdatter",
@@ -1144,7 +1160,8 @@
       16,
       33
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "34": {
     "n": "Lars Larsen",
@@ -1195,7 +1212,8 @@
       17,
       34
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "35": {
     "n": "Ingeborg Carine Jensdatter",
@@ -1251,7 +1269,8 @@
       17,
       35
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "36": {
     "n": "Christen Nilsen Ytterbøe",
@@ -1303,7 +1322,8 @@
       18,
       36
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "37": {
     "n": "Anne Marie Arnesdatter",
@@ -1351,7 +1371,8 @@
       18,
       37
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "38": {
     "n": "Jacob Thorsen Follaug",
@@ -1403,7 +1424,8 @@
       19,
       38
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "39": {
     "n": "Anne Svenkesdatter",
@@ -1455,7 +1477,8 @@
       19,
       39
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "40": {
     "n": "Anders Andersen Torsnæs",
@@ -1503,7 +1526,8 @@
       20,
       40
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "41": {
     "n": "Kirsten Kjøstolsdatter",
@@ -1551,7 +1575,8 @@
       20,
       41
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "42": {
     "n": "Anders Jonsen",
@@ -1599,7 +1624,8 @@
       21,
       42
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "43": {
     "n": "Anne Simonsdatter",
@@ -1651,7 +1677,8 @@
       21,
       43
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "44": {
     "n": "Halvor Halvorsen Susaas",
@@ -1695,7 +1722,8 @@
       22,
       44
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "45": {
     "n": "Gunhild Jacobea Olsdatter",
@@ -1743,7 +1771,8 @@
       22,
       45
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "46": {
     "n": "Anders Halvorsen Fæhn",
@@ -1787,7 +1816,8 @@
       23,
       46
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "47": {
     "n": "Ingeborg Olsdatter",
@@ -1831,7 +1861,8 @@
       23,
       47
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "64": {
     "n": "Gunder Jacobsen",
@@ -1898,7 +1929,8 @@
       32,
       64
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "65": {
     "n": "Kirsten Maria Sørensdatter",
@@ -1964,7 +1996,8 @@
       32,
       65
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "66": {
     "n": "Even Andersen",
@@ -2006,7 +2039,8 @@
       33,
       66
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "67": {
     "n": "Birthe Mathea Christensdatter",
@@ -2054,7 +2088,8 @@
       33,
       67
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "68": {
     "n": "Lars Thronsen",
@@ -2092,7 +2127,8 @@
       34,
       68
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "70": {
     "n": "Jens Olsen",
@@ -2138,7 +2174,8 @@
       35,
       70
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "71": {
     "n": "Christine Maria Nielsdatter",
@@ -2180,7 +2217,8 @@
       35,
       71
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "72": {
     "n": "Nils Nilsen Ytterbøe",
@@ -2222,7 +2260,8 @@
       36,
       72
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "73": {
     "n": "Karen Christensdatter",
@@ -2269,7 +2308,8 @@
       36,
       73
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "74": {
     "n": "Arne Christensen Wasdalen",
@@ -2316,7 +2356,8 @@
       37,
       74
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "75": {
     "n": "Ingeborg Nilsdatter",
@@ -2354,7 +2395,8 @@
       37,
       75
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "76": {
     "n": "Thor Andersen Skauen",
@@ -2400,7 +2442,8 @@
       38,
       76
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "77": {
     "n": "Marie Jacobsdatter",
@@ -2442,7 +2485,8 @@
       38,
       77
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "78": {
     "n": "Svenke Larsen",
@@ -2484,7 +2528,8 @@
       39,
       78
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "79": {
     "n": "Anne Cathrine Olsdatter",
@@ -2522,7 +2567,8 @@
       39,
       79
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "92": {
     "n": "Halvor Andersen Fæhn",
@@ -2563,7 +2609,8 @@
       46,
       92
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "93": {
     "n": "Kirsten Jensdatter",
@@ -2608,7 +2655,8 @@
       46,
       93
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "146": {
     "n": "Christen Pedersen Vasdalen",
@@ -2648,7 +2696,8 @@
       73,
       146
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "147": {
     "n": "Anne Arnesdatter",
@@ -2688,7 +2737,8 @@
       73,
       147
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "80": {
     "n": "Anders Andersen Torsnæs",
@@ -2733,7 +2783,8 @@
       40,
       80
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "81": {
     "n": "Liv Augensdatter",
@@ -2779,7 +2830,8 @@
       40,
       81
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "82": {
     "n": "Kjøstol Christensen Haatvedt",
@@ -2820,7 +2872,8 @@
       41,
       82
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "83": {
     "n": "Maria Pedersdatter",
@@ -2861,7 +2914,8 @@
       41,
       83
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "84": {
     "n": "Jon Olsen Hvale",
@@ -2908,7 +2962,8 @@
       42,
       84
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "85": {
     "n": "Maria Bjørnsdatter",
@@ -2953,7 +3008,8 @@
       42,
       85
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "86": {
     "n": "Simon Olsen Klovedal",
@@ -2994,7 +3050,8 @@
       43,
       86
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "87": {
     "n": "Taran Larsdatter",
@@ -3039,7 +3096,8 @@
       43,
       87
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "88": {
     "n": "Halvor Halvorsen Susaas",
@@ -3080,7 +3138,8 @@
       44,
       88
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "89": {
     "n": "Ingeborg Jensdatter",
@@ -3121,7 +3180,8 @@
       44,
       89
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "90": {
     "n": "Ole Kjøstolsen Fosse",
@@ -3162,7 +3222,8 @@
       45,
       90
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "91": {
     "n": "Anne Nilsdatter",
@@ -3203,7 +3264,8 @@
       45,
       91
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "94": {
     "n": "Ole Sivertsen Moane",
@@ -3244,7 +3306,8 @@
       47,
       94
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "95": {
     "n": "Anne Nilsdatter",
@@ -3285,7 +3348,8 @@
       47,
       95
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "3": {
     "n": "Anne Nytrøen",
@@ -3352,7 +3416,8 @@
       1,
       3
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "6": {
     "n": "Karl Laurits Arvid Christensen",
@@ -3428,7 +3493,8 @@
       3,
       6
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "7": {
     "n": "Bodil Nytrøen",
@@ -3534,7 +3600,8 @@
       3,
       7
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "12": {
     "n": "Karl Johan Vold Christensen",
@@ -3604,7 +3671,8 @@
       6,
       12
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "13": {
     "n": "Konstanse Marie Hansen",
@@ -3674,7 +3742,8 @@
       6,
       13
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "14": {
     "n": "Odd Nytrøen",
@@ -3769,7 +3838,8 @@
       7,
       14
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "15": {
     "n": "Brynhild Petersdatter Lomnes",
@@ -3845,7 +3915,8 @@
       7,
       15
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "24": {
     "n": "Johannes Ludvig Marius Kristensen",
@@ -3904,7 +3975,8 @@
       12,
       24
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "25": {
     "n": "Nanna Indianne Olsen",
@@ -3959,7 +4031,8 @@
       12,
       25
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "26": {
     "n": "Haakon Edvin Johan Hansen",
@@ -4010,7 +4083,8 @@
       13,
       26
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "27": {
     "n": "Beret Kristine Johansdatter",
@@ -4061,7 +4135,8 @@
       13,
       27
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "28": {
     "n": "Ole Estensen Nytrøen",
@@ -4130,7 +4205,8 @@
       14,
       28
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "29": {
     "n": "Ingeborg Olava Olsdatter Strand",
@@ -4191,7 +4267,8 @@
       14,
       29
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "30": {
     "n": "Peter Sæmingsen Lomnes",
@@ -4253,7 +4330,8 @@
       15,
       30
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "31": {
     "n": "Johanna Johansdatter",
@@ -4315,7 +4393,8 @@
       15,
       31
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "48": {
     "n": "Christen Olai Christoffersen",
@@ -4367,7 +4446,8 @@
       24,
       48
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "49": {
     "n": "Bolette Andrea Bøjesen Vold",
@@ -4427,7 +4507,8 @@
       24,
       49
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "50": {
     "n": "Christian Maas Olsen",
@@ -4483,7 +4564,8 @@
       25,
       50
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "51": {
     "n": "Dorthea Ovidia Hardie",
@@ -4546,7 +4628,8 @@
       25,
       51
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "52": {
     "n": "Hans Eriksen",
@@ -4587,7 +4670,8 @@
       26,
       52
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "53": {
     "n": "Anne Regine Olsdatter",
@@ -4624,7 +4708,8 @@
       26,
       53
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "54": {
     "n": "Johan Petter Kristensen",
@@ -4673,7 +4758,8 @@
       27,
       54
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "55": {
     "n": "Kirsten Marie Johansdatter",
@@ -4718,7 +4804,8 @@
       27,
       55
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "56": {
     "n": "Esten Eriksen",
@@ -4782,7 +4869,8 @@
       28,
       56
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "57": {
     "n": "Sigrid Olsdatter",
@@ -4830,7 +4918,8 @@
       28,
       57
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "58": {
     "n": "Ole Hansen",
@@ -4871,7 +4960,8 @@
       29,
       58
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "59": {
     "n": "Inger Evensdatter",
@@ -4908,7 +4998,8 @@
       29,
       59
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "60": {
     "n": "Sæming Samuel Pedersen",
@@ -4964,7 +5055,8 @@
       30,
       60
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "61": {
     "n": "Siri Sæmingsdatter",
@@ -5020,7 +5112,8 @@
       30,
       61
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "62": {
     "n": "Johan Johansen Berget",
@@ -5072,7 +5165,8 @@
       31,
       62
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "63": {
     "n": "Marte Olsdatter",
@@ -5120,7 +5214,8 @@
       31,
       63
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "96": {
     "n": "Christopher Christiansen",
@@ -5170,7 +5265,8 @@
       48,
       96
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "97": {
     "n": "Else Kirstine Pedersdatter",
@@ -5216,7 +5312,8 @@
       48,
       97
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "98": {
     "n": "Johannes Larsen Vold",
@@ -5266,7 +5363,8 @@
       49,
       98
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "100": {
     "n": "Ole Jensen",
@@ -5308,7 +5406,8 @@
       50,
       100
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "101": {
     "n": "Caroline Kirstine Pedersdatter",
@@ -5350,7 +5449,8 @@
       50,
       101
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "102": {
     "n": "Johan Bertrand Hardie",
@@ -5429,7 +5529,8 @@
       51,
       102
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "103": {
     "n": "Ingeborg Marthe Evensdatter",
@@ -5500,7 +5601,8 @@
       51,
       103
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "112": {
     "n": "Erik Jonsen Strømseng",
@@ -5553,7 +5655,8 @@
       56,
       112
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "113": {
     "n": "Anne Jonsdatter Moan",
@@ -5606,7 +5709,8 @@
       56,
       113
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "114": {
     "n": "Ole Halvorsen Hektoen",
@@ -5663,7 +5767,8 @@
       57,
       114
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "115": {
     "n": "Gullaug Jonsdatter Kveberg",
@@ -5720,7 +5825,8 @@
       57,
       115
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "120": {
     "n": "Peder Pedersen",
@@ -5777,7 +5883,8 @@
       60,
       120
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "121": {
     "n": "Siri Sevaldsdatter",
@@ -5830,7 +5937,8 @@
       60,
       121
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "122": {
     "n": "Seming Semingsen",
@@ -5887,7 +5995,8 @@
       61,
       122
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "123": {
     "n": "Berte Gudmundsdatter",
@@ -5932,7 +6041,8 @@
       61,
       123
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "124": {
     "n": "Johan Strømsøe",
@@ -5970,7 +6080,8 @@
       62,
       124
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "125": {
     "n": "Gunild Sevaldsdatter",
@@ -6008,7 +6119,8 @@
       62,
       125
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "126": {
     "n": "Ole Andersen",
@@ -6046,7 +6158,8 @@
       63,
       126
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "127": {
     "n": "Berte Olsdatter",
@@ -6084,7 +6197,8 @@
       63,
       127
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "160": {
     "n": "Anders Andersen Torsnæs",
@@ -6126,7 +6240,8 @@
       80,
       160
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "161": {
     "n": "Maren Halvorsdatter",
@@ -6168,7 +6283,8 @@
       80,
       161
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "164": {
     "n": "Christen Kjøstolsen Haatvedt",
@@ -6210,7 +6326,8 @@
       82,
       164
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "165": {
     "n": "Anna Halvorsdatter",
@@ -6252,7 +6369,8 @@
       82,
       165
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "166": {
     "n": "Peder Pedersen Fæhn",
@@ -6296,7 +6414,8 @@
       83,
       166
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "167": {
     "n": "Anna Jørgensdatter",
@@ -6338,7 +6457,8 @@
       83,
       167
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "168": {
     "n": "Ole Jonsen Hvale",
@@ -6387,7 +6507,8 @@
       84,
       168
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "169": {
     "n": "Anna Tollefsdatter",
@@ -6429,7 +6550,8 @@
       84,
       169
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "170": {
     "n": "Bjørn Bjørnsen",
@@ -6471,7 +6593,8 @@
       85,
       170
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "171": {
     "n": "Tore Jonsdatter",
@@ -6513,7 +6636,8 @@
       85,
       171
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "172": {
     "n": "Ole Simonsen Klovedal",
@@ -6557,7 +6681,8 @@
       86,
       172
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "173": {
     "n": "Maria Gundersdatter Nes",
@@ -6596,7 +6721,8 @@
       86,
       173
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "174": {
     "n": "Lars Sørensen Helgen",
@@ -6638,7 +6764,8 @@
       87,
       174
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "175": {
     "n": "Anne Simonsdatter",
@@ -6682,7 +6809,8 @@
       87,
       175
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "176": {
     "n": "Halvor Halvorsen Suusaas",
@@ -6724,7 +6852,8 @@
       88,
       176
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "177": {
     "n": "Gunhild Clausdatter",
@@ -6766,7 +6895,8 @@
       88,
       177
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "178": {
     "n": "Jens Augustinusen Graver",
@@ -6808,7 +6938,8 @@
       89,
       178
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "179": {
     "n": "Kirsten Olsdatter",
@@ -6852,7 +6983,8 @@
       89,
       179
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "180": {
     "n": "Kjøstel Olsen Godtid",
@@ -6891,7 +7023,8 @@
       90,
       180
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "181": {
     "n": "Gunhild Halvorsdatter",
@@ -6930,7 +7063,8 @@
       90,
       181
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "182": {
     "n": "Nils Hansen",
@@ -6969,7 +7103,8 @@
       91,
       182
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "183": {
     "n": "Susanne Svennungsdatter",
@@ -7008,7 +7143,8 @@
       91,
       183
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "184": {
     "n": "Anders Steensen Wibetoe",
@@ -7050,7 +7186,8 @@
       92,
       184
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "185": {
     "n": "Ragnild Hansdatter",
@@ -7092,7 +7229,8 @@
       92,
       185
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "186": {
     "n": "Jens Pedersen Aamtvedt",
@@ -7136,7 +7274,8 @@
       93,
       186
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "187": {
     "n": "Ingeborg Monsdatter",
@@ -7178,7 +7317,8 @@
       93,
       187
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "188": {
     "n": "Sivert Sørensen Brenne",
@@ -7220,7 +7360,8 @@
       94,
       188
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "189": {
     "n": "Anne Jonsdatter",
@@ -7262,7 +7403,8 @@
       94,
       189
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "190": {
     "n": "Nils Johannesen Namløs",
@@ -7304,7 +7446,8 @@
       95,
       190
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "191": {
     "n": "Ingeborg Olsdatter",
@@ -7346,7 +7489,8 @@
       95,
       191
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "320": {
     "n": "Anders Andersen Torsnæs",
@@ -7391,7 +7535,8 @@
       160,
       320
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "321": {
     "n": "Maren Jensdatter",
@@ -7438,7 +7583,8 @@
       160,
       321
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "322": {
     "n": "Halvor Evensen Huve",
@@ -7478,7 +7624,8 @@
       161,
       322
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "323": {
     "n": "Inger Knudsdatter",
@@ -7521,7 +7668,8 @@
       161,
       323
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "328": {
     "n": "Kjøstol Tronsen Haatved",
@@ -7566,7 +7714,8 @@
       164,
       328
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "329": {
     "n": "Gunhild Christensdatter",
@@ -7608,7 +7757,8 @@
       164,
       329
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "330": {
     "n": "Halvor Pedersen Hegland",
@@ -7648,7 +7798,8 @@
       165,
       330
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "331": {
     "n": "Mari Thomasdatter Hegland",
@@ -7688,7 +7839,8 @@
       165,
       331
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "332": {
     "n": "Peder Jensen Omtvedt",
@@ -7736,7 +7888,8 @@
       166,
       332
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "333": {
     "n": "Karen Pedersdatter",
@@ -7780,7 +7933,8 @@
       166,
       333
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "334": {
     "n": "Jørgen Pedersen Ytterbøe",
@@ -7822,7 +7976,8 @@
       167,
       334
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "335": {
     "n": "Anna Thorsdatter",
@@ -7864,7 +8019,8 @@
       167,
       335
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "336": {
     "n": "Jon Arvesen Hvale",
@@ -7907,7 +8063,8 @@
       168,
       336
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "337": {
     "n": "Kirsten Olsdatter",
@@ -7952,7 +8109,8 @@
       168,
       337
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "338": {
     "n": "Tollef Jensen Baksaas",
@@ -7994,7 +8152,8 @@
       169,
       338
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "339": {
     "n": "Anna Jensdatter",
@@ -8041,7 +8200,8 @@
       169,
       339
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "340": {
     "n": "Bjørn Halvorssøn",
@@ -8084,7 +8244,8 @@
       170,
       340
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "341": {
     "n": "Christine Danielsdatter Wolf",
@@ -8127,7 +8288,8 @@
       170,
       341
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "342": {
     "n": "Jon Torkildsen",
@@ -8170,7 +8332,8 @@
       171,
       342
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "343": {
     "n": "Tore Olsdatter",
@@ -8210,7 +8373,8 @@
       171,
       343
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "344": {
     "n": "Simon Torbjørnsen Klovedahl",
@@ -8254,7 +8418,8 @@
       172,
       344
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "345": {
     "n": "Karen Kjøstolsdatter",
@@ -8297,7 +8462,8 @@
       172,
       345
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "348": {
     "n": "Søren Larsen Roen",
@@ -8337,7 +8503,8 @@
       174,
       348
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "349": {
     "n": "Taran Torstensdatter",
@@ -8377,7 +8544,8 @@
       174,
       349
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "352": {
     "n": "Halvor Thorsen Baxaas",
@@ -8420,7 +8588,8 @@
       176,
       352
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "353": {
     "n": "Aslaug Stenersdatter",
@@ -8463,7 +8632,8 @@
       176,
       353
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "354": {
     "n": "Claus Nilsmundsen Romnæs",
@@ -8505,7 +8675,8 @@
       177,
       354
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "355": {
     "n": "Anna Isaksdatter",
@@ -8548,7 +8719,8 @@
       177,
       355
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "356": {
     "n": "Augustinus Jensen Graver",
@@ -8595,7 +8767,8 @@
       178,
       356
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "357": {
     "n": "Aaste Tygesdatter",
@@ -8637,7 +8810,8 @@
       178,
       357
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "359": {
     "n": "Kirsten Haraldsdatter",
@@ -8682,7 +8856,8 @@
       179,
       359
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "368": {
     "n": "Steen Andersen Hotved",
@@ -8725,7 +8900,8 @@
       184,
       368
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "369": {
     "n": "Anne Nilsdatter",
@@ -8770,7 +8946,8 @@
       184,
       369
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "370": {
     "n": "Hans Evensen Wibeto",
@@ -8813,7 +8990,8 @@
       185,
       370
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "371": {
     "n": "Karen Halvorsdatter",
@@ -8858,7 +9036,8 @@
       185,
       371
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "374": {
     "n": "Mogens Olsen Kaasa",
@@ -8900,7 +9079,8 @@
       187,
       374
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "375": {
     "n": "Anna Tronsdatter",
@@ -8945,7 +9125,8 @@
       187,
       375
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "376": {
     "n": "Søren Sivertsen Fæn",
@@ -8988,7 +9169,8 @@
       188,
       376
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "377": {
     "n": "Gunhild Olsdatter",
@@ -9031,7 +9213,8 @@
       188,
       377
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "378": {
     "n": "Jon Endresen",
@@ -9071,7 +9254,8 @@
       189,
       378
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "379": {
     "n": "Kari Tollefsdatter",
@@ -9111,7 +9295,8 @@
       189,
       379
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "380": {
     "n": "Johannes Nilsen Namløs",
@@ -9156,7 +9341,8 @@
       190,
       380
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "381": {
     "n": "Marthe Haraldsdatter",
@@ -9201,7 +9387,8 @@
       190,
       381
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "382": {
     "n": "Ole Halvorsen",
@@ -9246,7 +9433,8 @@
       191,
       382
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "383": {
     "n": "Berthe Hansdatter",
@@ -9289,7 +9477,8 @@
       191,
       383
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "640": {
     "n": "Anders Stenulfsen",
@@ -9333,7 +9522,8 @@
       320,
       640
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "641": {
     "n": "Kirsten Tollefsdatter",
@@ -9377,7 +9567,8 @@
       320,
       641
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "642": {
     "n": "Jens Johannesen Graver",
@@ -9426,7 +9617,8 @@
       321,
       642
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "643": {
     "n": "Anna Pedersdatter",
@@ -9475,7 +9667,8 @@
       321,
       643
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "646": {
     "n": "Knud Torgersen",
@@ -9516,7 +9709,8 @@
       323,
       646
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "647": {
     "n": "Kirsten Gunnesdatter",
@@ -9560,7 +9754,8 @@
       323,
       647
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "656": {
     "n": "Tron Kjøstolsen",
@@ -9602,7 +9797,8 @@
       328,
       656
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "657": {
     "n": "Kirsten Pedersdatter",
@@ -9649,7 +9845,8 @@
       328,
       657
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "658": {
     "n": "Christen Sørensen Hanæs",
@@ -9690,7 +9887,8 @@
       329,
       658
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "666": {
     "n": "Peder Jørgensen",
@@ -9731,7 +9929,8 @@
       333,
       666
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "667": {
     "n": "Maren Gundersdatter",
@@ -9772,7 +9971,8 @@
       333,
       667
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "668": {
     "n": "Peder Tygesen Naas",
@@ -9813,7 +10013,8 @@
       334,
       668
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "670": {
     "n": "Thor Biørnsen Holte",
@@ -9854,7 +10055,8 @@
       335,
       670
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "672": {
     "n": "Arve Jonsen Wale",
@@ -9895,7 +10097,8 @@
       336,
       672
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "673": {
     "n": "Anne Nilsdatter",
@@ -9936,7 +10139,8 @@
       336,
       673
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "674": {
     "n": "Ole Nilsen Gvaala",
@@ -9978,7 +10182,8 @@
       337,
       674
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "675": {
     "n": "Karen Halvorsdatter",
@@ -10020,7 +10225,8 @@
       337,
       675
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "676": {
     "n": "Jens Jespersen Eie",
@@ -10061,7 +10267,8 @@
       338,
       676
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "680": {
     "n": "Halvor Nilsen Svalestuen",
@@ -10102,7 +10309,8 @@
       340,
       680
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "681": {
     "n": "Aslaug Bjørnsdatter",
@@ -10143,7 +10351,8 @@
       340,
       681
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "682": {
     "n": "Daniel Mikkelsen Wolf",
@@ -10184,7 +10393,8 @@
       341,
       682
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "683": {
     "n": "Maria Zachariasdatter Skanke",
@@ -10225,7 +10435,8 @@
       341,
       683
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "684": {
     "n": "Torkild Jonsen",
@@ -10266,7 +10477,8 @@
       342,
       684
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "685": {
     "n": "Torbjørg Jonsdatter",
@@ -10307,7 +10519,8 @@
       342,
       685
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "688": {
     "n": "Torbjørn Olsen Løite",
@@ -10348,7 +10561,8 @@
       344,
       688
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "689": {
     "n": "Anne Simonsdatter",
@@ -10389,7 +10603,8 @@
       344,
       689
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "690": {
     "n": "Kjøstol Meelaas",
@@ -10430,7 +10645,8 @@
       345,
       690
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "704": {
     "n": "Thor Olavson Østenaa",
@@ -10471,7 +10687,8 @@
       352,
       704
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "705": {
     "n": "Marte Jørgensdatter Bøe",
@@ -10512,7 +10729,8 @@
       352,
       705
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "706": {
     "n": "Stener Thorsson Fjaagesund",
@@ -10553,7 +10771,8 @@
       353,
       706
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "707": {
     "n": "Birgit Taraldsdatter",
@@ -10594,7 +10813,8 @@
       353,
       707
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "708": {
     "n": "Nilsmund Ellingsen Voje",
@@ -10635,7 +10855,8 @@
       354,
       708
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "710": {
     "n": "Isak Tomassen",
@@ -10676,7 +10897,8 @@
       355,
       710
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "711": {
     "n": "Aase Nilsdatter Ausland",
@@ -10717,7 +10939,8 @@
       355,
       711
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "714": {
     "n": "Tyge Tollefsen",
@@ -10758,7 +10981,8 @@
       357,
       714
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "718": {
     "n": "Harald Svennungsen",
@@ -10803,7 +11027,8 @@
       359,
       718
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "719": {
     "n": "Karen Andersdatter",
@@ -10850,7 +11075,8 @@
       359,
       719
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "736": {
     "n": "Anders Steensen Haatvedt",
@@ -10894,7 +11120,8 @@
       368,
       736
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "737": {
     "n": "Marthe Gundersdatter",
@@ -10937,7 +11164,8 @@
       368,
       737
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "738": {
     "n": "Nils Olsen Nambløs",
@@ -10982,7 +11210,8 @@
       369,
       738
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "739": {
     "n": "Marthe Johannesdatter",
@@ -11029,7 +11258,8 @@
       369,
       739
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "740": {
     "n": "Even Torjersen Wibeto",
@@ -11073,7 +11303,8 @@
       370,
       740
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "741": {
     "n": "Ragnhild Hansdatter",
@@ -11117,7 +11348,8 @@
       370,
       741
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "742": {
     "n": "Halvor Olsen Waløen",
@@ -11164,7 +11396,8 @@
       371,
       742
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "743": {
     "n": "Karen Gundersdatter",
@@ -11209,7 +11442,8 @@
       371,
       743
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "748": {
     "n": "Ole Nilsen",
@@ -11252,7 +11486,8 @@
       374,
       748
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "752": {
     "n": "Sivert Olsen Brenne",
@@ -11298,7 +11533,8 @@
       376,
       752
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "753": {
     "n": "Maren Olsdatter",
@@ -11342,7 +11578,8 @@
       376,
       753
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "754": {
     "n": "Ole Johannesen Stuen",
@@ -11383,7 +11620,8 @@
       377,
       754
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "755": {
     "n": "Maren Jacobsdatter",
@@ -11424,7 +11662,8 @@
       377,
       755
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "766": {
     "n": "Hans Rasmussen Jentved",
@@ -11467,7 +11706,8 @@
       383,
       766
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "767": {
     "n": "Karen Ditlevsdatter",
@@ -11508,7 +11748,8 @@
       383,
       767
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1280": {
     "n": "Stenulf Torgrimsen",
@@ -11550,7 +11791,8 @@
       640,
       1280
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1283": {
     "n": "Kirsten Tygesdatter",
@@ -11596,7 +11838,8 @@
       641,
       1283
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1284": {
     "n": "Johannes Svendsen",
@@ -11642,7 +11885,8 @@
       642,
       1284
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1285": {
     "n": "Gunhild Gulliksdatter",
@@ -11687,7 +11931,8 @@
       642,
       1285
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1286": {
     "n": "Peder Jonsen Heisholt",
@@ -11730,7 +11975,8 @@
       643,
       1286
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1287": {
     "n": "Ingeborg Gunnersdatter",
@@ -11779,7 +12025,8 @@
       643,
       1287
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1294": {
     "n": "Gunne Sørensen Fæhn",
@@ -11821,7 +12068,8 @@
       647,
       1294
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1295": {
     "n": "Ingerid Gundersdatter",
@@ -11869,7 +12117,8 @@
       647,
       1295
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1436": {
     "n": "Svennung Haraldsen Fosse",
@@ -11911,7 +12160,8 @@
       718,
       1436
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1437": {
     "n": "Maren Nilsdatter",
@@ -11953,7 +12203,8 @@
       718,
       1437
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1472": {
     "n": "Steen Evensen Haatvedt",
@@ -11997,7 +12248,8 @@
       736,
       1472
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1473": {
     "n": "Børte Bertelsdatter",
@@ -12039,7 +12291,8 @@
       736,
       1473
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1474": {
     "n": "Gunder Madsen Lunde",
@@ -12081,7 +12334,8 @@
       737,
       1474
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1476": {
     "n": "Ole Brynildsen Wibetoe",
@@ -12126,7 +12380,8 @@
       738,
       1476
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1477": {
     "n": "Maren Gundersdatter",
@@ -12174,7 +12429,8 @@
       738,
       1477
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1480": {
     "n": "Tarjeir Tarjeirson",
@@ -12216,7 +12472,8 @@
       740,
       1480
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1481": {
     "n": "Signe Halvorsdatter",
@@ -12258,7 +12515,8 @@
       740,
       1481
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1482": {
     "n": "Hans Hansen Aamaas",
@@ -12300,7 +12558,8 @@
       741,
       1482
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1483": {
     "n": "Aase Tormodsdatter Kolltveit",
@@ -12342,7 +12601,8 @@
       741,
       1483
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1486": {
     "n": "Gunder Tolfsen Rommenæs",
@@ -12387,7 +12647,8 @@
       743,
       1486
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1487": {
     "n": "Gjertrud Olsdatter",
@@ -12434,7 +12695,8 @@
       743,
       1487
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1496": {
     "n": "Niels Olsen",
@@ -12476,7 +12738,8 @@
       748,
       1496
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1504": {
     "n": "Ole Svendsen Rull",
@@ -12519,7 +12782,8 @@
       752,
       1504
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1505": {
     "n": "Birthe Jacobsdatter",
@@ -12562,7 +12826,8 @@
       752,
       1505
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1506": {
     "n": "Ole Stokkan",
@@ -12604,7 +12869,8 @@
       753,
       1506
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1507": {
     "n": "Anne Iversdatter",
@@ -12646,7 +12912,8 @@
       753,
       1507
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1532": {
     "n": "Rasmus Thomassen Jentved",
@@ -12688,7 +12955,8 @@
       766,
       1532
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2566": {
     "n": "Tyge Andersen Wibetoe",
@@ -12738,7 +13006,8 @@
       1283,
       2566
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2568": {
     "n": "Svend Augustinusen Lunde",
@@ -12781,7 +13050,8 @@
       1284,
       2568
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2569": {
     "n": "Marthe Olsdatter",
@@ -12824,7 +13094,8 @@
       1284,
       2569
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "2570": {
     "n": "Gullik Thygesen Sannæs",
@@ -12871,7 +13142,8 @@
       1285,
       2570
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2574": {
     "n": "Gunner Jonsen Wibetaa",
@@ -12916,7 +13188,8 @@
       1287,
       2574
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2575": {
     "n": "Kirsti Nilsdatter",
@@ -12961,7 +13234,8 @@
       1287,
       2575
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "2944": {
     "n": "Even Haatvedt",
@@ -13004,7 +13278,8 @@
       1472,
       2944
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2952": {
     "n": "Brynild Ellefsen Jentved",
@@ -13047,7 +13322,8 @@
       1476,
       2952
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2953": {
     "n": "Ragne Helgesdatter",
@@ -13090,7 +13366,8 @@
       1476,
       2953
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "2972": {
     "n": "Tolf Carlsen Romnes",
@@ -13133,7 +13410,8 @@
       1486,
       2972
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2973": {
     "n": "Mariken Berntsdatter",
@@ -13176,7 +13454,8 @@
       1486,
       2973
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10001": {
     "n": "Berit Nytrøen",
@@ -13237,7 +13516,8 @@
     "shared": [
       6,
       7
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10002": {
     "n": "Odd Nytrøen",
@@ -13299,7 +13579,7 @@
     "d": "",
     "y": "",
     "b": "",
-    "note": "Anne’s maternal half-brother. Anders confirmed that Einar was his father. Hild, Gunhild and Ola planned a children’s summer camp at Syringa in 1993. The article explicitly calls Gunhild and Ola Hild’s cousins.",
+    "note": "Anne’s maternal half-brother. Anders confirmed that Einar was his father. Hild, Gunhild and Ola planned a children’s summer camp at Syringa in 1993. The article explicitly calls Gunhild and Ola Hild’s cousins. In 2002, Siri Stokkeland and Ola Høye announced the birth of a daughter. The notice does not name her.",
     "pa": [
       10004,
       7
@@ -13341,6 +13621,14 @@
       [
         "Hamar Arbeiderblad · 1 Jul 1969 · p. 9",
         "https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690701_45_147_1-1_009_null"
+      ],
+      [
+        "Østlendingen · 21 Aug 2002 · p. 34",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20020821_102_191_1-1_034_null"
+      ],
+      [
+        "Hamar Dagblad · 21 Aug 2002 · p. 26",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_20020821_32_191_1-1_026_null"
       ]
     ],
     "route": [
@@ -13351,7 +13639,8 @@
     ],
     "shared": [
       7
-    ]
+    ],
+    "asParent": "Father"
   },
   "10004": {
     "n": "Einar Høye",
@@ -13409,7 +13698,8 @@
       7,
       10004
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10005": {
     "n": "Christine Turid Rolsted",
@@ -13477,17 +13767,18 @@
       10001,
       10006
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10007": {
-    "n": "Simen",
+    "n": "Simen Nytrøen Sagbakken",
     "r": "1st cousin",
     "a": false,
     "t": "Family account",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Son of Berit and Stein. First cousin of Anders. Given name from the family.",
+    "note": "Anders identifies Simen as a son of Berit Nytrøen and Stein Sagbakken. Arbeidets Rett lists both brothers by their full names.",
     "pa": [
       10006,
       10001
@@ -13505,6 +13796,10 @@
       [
         "Østlendingen · 21 May 1990 · p. 32",
         "https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null"
+      ],
+      [
+        "Arbeidets Rett · 30 Sep 1994 · p. 15",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_arbeidetsrett_null_null_19940930_88_116_1-1_015_null"
       ]
     ],
     "route": [
@@ -13520,14 +13815,14 @@
     ]
   },
   "10008": {
-    "n": "Odd",
+    "n": "Odd Nytrøen Sagbakken",
     "r": "1st cousin",
     "a": false,
     "t": "Family account",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Son of Berit and Stein. First cousin of Anders. Distinct from Anne’s twin and from her grandfather.",
+    "note": "Anders identifies Odd as a son of Berit Nytrøen and Stein Sagbakken. Arbeidets Rett lists both brothers by their full names. He is distinct from Anne’s twin and Anne’s grandfather.",
     "pa": [
       10006,
       10001
@@ -13545,6 +13840,10 @@
       [
         "Østlendingen · 21 May 1990 · p. 32",
         "https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null"
+      ],
+      [
+        "Arbeidets Rett · 30 Sep 1994 · p. 15",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_arbeidetsrett_null_null_19940930_88_116_1-1_015_null"
       ]
     ],
     "route": [
@@ -13683,7 +13982,8 @@
     "shared": [
       14,
       15
-    ]
+    ],
+    "asParent": "Father"
   },
   "10011": {
     "n": "Meta-Kari Brændvang",
@@ -13729,7 +14029,8 @@
       10010,
       10011
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10012": {
     "n": "Sigrid Nytrøen",
@@ -13795,7 +14096,8 @@
     "shared": [
       14,
       15
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10013": {
     "n": "Jon-Erik Brun",
@@ -13837,7 +14139,8 @@
       10012,
       10013
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10014": {
     "n": "Hild Nytrøen",
@@ -13907,7 +14210,8 @@
     "shared": [
       14,
       15
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10015": {
     "n": "Kari Nytrøen",
@@ -13972,7 +14276,8 @@
     "shared": [
       14,
       15
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10016": {
     "n": "Astri Brun",
@@ -14037,7 +14342,8 @@
     "shared": [
       14,
       15
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10017": {
     "n": "Gunhild Brun",
@@ -14271,7 +14577,8 @@
     "shared": [
       12,
       13
-    ]
+    ],
+    "asParent": "Father"
   },
   "10021": {
     "n": "Julie Elide Breivik",
@@ -14310,7 +14617,8 @@
       10020,
       10021
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10022": {
     "n": "Robert Christensen",
@@ -14460,7 +14768,8 @@
     "shared": [
       12,
       13
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10025": {
     "n": "Arne Langbakk",
@@ -14506,7 +14815,8 @@
       10024,
       10025
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10026": {
     "n": "Christopher Langbakk",
@@ -14614,7 +14924,8 @@
     "shared": [
       12,
       13
-    ]
+    ],
+    "asParent": "Father"
   },
   "10028": {
     "n": "Bjarne Håkon Christensen",
@@ -14670,7 +14981,8 @@
     "shared": [
       12,
       13
-    ]
+    ],
+    "asParent": "Father"
   },
   "10029": {
     "n": "Reidun Christensen",
@@ -14844,7 +15156,8 @@
     "shared": [
       8,
       9
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10100": {
     "n": "Halvor A. Fehn",
@@ -14911,7 +15224,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Father"
   },
   "10101": {
     "n": "Kristen A. Fehn",
@@ -15037,7 +15351,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Father"
   },
   "10103": {
     "n": "Helene Fehn",
@@ -15212,7 +15527,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10106": {
     "n": "Maren Esther Fehn",
@@ -15341,7 +15657,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10108": {
     "n": "Martha Fehn",
@@ -15427,7 +15744,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10109": {
     "n": "Gunhild Marie Fehn",
@@ -15561,7 +15879,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10111": {
     "n": "Ebba Dortea Løken",
@@ -15599,7 +15918,8 @@
       10100,
       10111
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10112": {
     "n": "Ingrid Fehn",
@@ -15658,7 +15978,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10113": {
     "n": "Bernt Anders Fehn",
@@ -15712,7 +16033,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Father"
   },
   "10114": {
     "n": "Fridtjov Barth-Larsen",
@@ -15754,7 +16076,8 @@
       10105,
       10114
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10115": {
     "n": "Bjørn Barth-Larsen",
@@ -15869,7 +16192,8 @@
       10031,
       10120
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10121": {
     "n": "Joachim Hafreager",
@@ -15941,7 +16265,8 @@
     "shared": [
       16,
       17
-    ]
+    ],
+    "asParent": "Father"
   },
   "10122": {
     "n": "Sigrid Berg",
@@ -15987,7 +16312,8 @@
       10121,
       10122
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10123": {
     "n": "Jorunn Hafreager",
@@ -16047,7 +16373,8 @@
     "shared": [
       16,
       17
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10124": {
     "n": "Leif Reidar Rygh",
@@ -16090,7 +16417,8 @@
       10123,
       10124
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10125": {
     "n": "Tone Karoline Hafreager",
@@ -16745,7 +17073,8 @@
       64,
       128
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "129": {
     "n": "Anne Torbjørnsdatter Garstad",
@@ -16804,7 +17133,8 @@
       64,
       129
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "135": {
     "n": "Maria Rasmusdatter",
@@ -16847,7 +17177,8 @@
       67,
       135
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10138": {
     "n": "Judith",
@@ -17056,7 +17387,8 @@
     "shared": [
       12,
       13
-    ]
+    ],
+    "asParent": "Mother"
   },
   "10144": {
     "n": "Frank Christensen",
@@ -17116,7 +17448,8 @@
     "shared": [
       12,
       13
-    ]
+    ],
+    "asParent": "Father"
   },
   "10145": {
     "n": "Karl-Ludvik",
@@ -17243,7 +17576,8 @@
       10004,
       10147
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10148": {
     "n": "Petrine Fredriksdatter",
@@ -17294,7 +17628,8 @@
       10004,
       10148
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10150": {
     "n": "Simon Bernhardt Eriksen Høye",
@@ -17346,7 +17681,8 @@
       10147,
       10150
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10151": {
     "n": "Goro Severine Sevatsdatter",
@@ -17394,7 +17730,8 @@
       10147,
       10151
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10152": {
     "n": "Fredrik Olsen",
@@ -17435,7 +17772,8 @@
       10148,
       10152
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10153": {
     "n": "Pauline Semingsdatter",
@@ -17476,7 +17814,8 @@
       10148,
       10153
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10154": {
     "n": "Erik Simensen",
@@ -17518,7 +17857,8 @@
       10150,
       10154
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10155": {
     "n": "Ingeborg Christine Nielsdatter",
@@ -17560,7 +17900,8 @@
       10150,
       10155
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10156": {
     "n": "Sevat Jensen",
@@ -17602,7 +17943,8 @@
       10151,
       10156
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10157": {
     "n": "Maren Johnsdatter",
@@ -17644,7 +17986,8 @@
       10151,
       10157
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10160": {
     "n": "Annelise Herzog",
@@ -17774,7 +18117,8 @@
       128,
       256
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "257": {
     "n": "Sara Jacobsdatter Klepp",
@@ -17830,7 +18174,8 @@
       128,
       257
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "258": {
     "n": "Torbjørn Gundersen Garstad",
@@ -17882,7 +18227,8 @@
       129,
       258
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "259": {
     "n": "Inger Ellefsdatter",
@@ -17930,7 +18276,8 @@
       129,
       259
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "512": {
     "n": "Jon Christoffersen Nenseth",
@@ -17990,7 +18337,8 @@
       256,
       512
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "513": {
     "n": "Karen Larsdatter Rørholt",
@@ -18039,7 +18387,8 @@
       256,
       513
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "514": {
     "n": "Jacob Hansen Klepp",
@@ -18080,7 +18429,8 @@
       257,
       514
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "515": {
     "n": "Anne Hansdatter Klepp",
@@ -18128,7 +18478,8 @@
       257,
       515
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1024": {
     "n": "Christoffer Amundsen Nenset",
@@ -18177,7 +18528,8 @@
       512,
       1024
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1025": {
     "n": "Anne Findal",
@@ -18219,7 +18571,8 @@
       512,
       1025
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "2048": {
     "n": "Amund Jørgensen Hafreaker",
@@ -18266,7 +18619,8 @@
       1024,
       2048
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2049": {
     "n": "Maren",
@@ -18309,7 +18663,8 @@
       1024,
       2049
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10161": {
     "n": "Ove Martin Martinsen",
@@ -18356,7 +18711,8 @@
       10014,
       10161
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10162": {
     "n": "Ingrid",
@@ -18502,7 +18858,8 @@
       10015,
       10164
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10165": {
     "n": "Kaia",
@@ -18584,7 +18941,8 @@
       10016,
       10166
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10167": {
     "n": "Siri",
@@ -18672,7 +19030,8 @@
       10143,
       10168
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10169": {
     "n": "Thomas",
@@ -18848,7 +19207,8 @@
       10144,
       10172
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10173": {
     "n": "Maria",
@@ -19001,7 +19361,8 @@
       65,
       130
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "131": {
     "n": "Kirstine Simonsdatter",
@@ -19063,7 +19424,8 @@
       65,
       131
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1030": {
     "n": "Hans Sørensen Klep",
@@ -19105,7 +19467,8 @@
       515,
       1030
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1031": {
     "n": "Else Joensdatter",
@@ -19159,7 +19522,8 @@
       515,
       1031
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10200": {
     "n": "Simon Sørensen",
@@ -19422,7 +19786,8 @@
       130,
       10205
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10210": {
     "n": "Gunder",
@@ -19832,7 +20197,8 @@
       10107,
       10220
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10221": {
     "n": "Georg Låbakk",
@@ -19888,7 +20254,8 @@
       10112,
       10221
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10222": {
     "n": "Anne Lise Oksum",
@@ -19935,7 +20302,8 @@
       10113,
       10222
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10223": {
     "n": "Sigrid",
@@ -19974,7 +20342,8 @@
       10102,
       10223
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10224": {
     "n": "Taran",
@@ -20555,7 +20924,8 @@
       10108,
       10237
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10238": {
     "n": "Stig Hatlo",
@@ -20660,7 +21030,8 @@
     "shared": [
       10,
       11
-    ]
+    ],
+    "asParent": "Father"
   },
   "10240": {
     "n": "Anders Christian Hatlo",
@@ -20831,7 +21202,8 @@
       10239,
       10243
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10244": {
     "n": "Einar Olav",
@@ -21002,7 +21374,8 @@
       131,
       262
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "263": {
     "n": "Anne Zachariasdatter",
@@ -21057,7 +21430,8 @@
       131,
       263
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "524": {
     "n": "Lars Simonsen",
@@ -21105,7 +21479,8 @@
       262,
       524
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "525": {
     "n": "Jøran Jonsdatter",
@@ -21152,7 +21527,8 @@
       262,
       525
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1050": {
     "n": "Joen Larsen",
@@ -21198,7 +21574,8 @@
       525,
       1050
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "224": {
     "n": "Jon Eriksen",
@@ -21241,7 +21618,8 @@
       112,
       224
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "225": {
     "n": "Ane Halvorsdatter",
@@ -21280,7 +21658,8 @@
       112,
       225
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "226": {
     "n": "Jon Rasmusen",
@@ -21319,7 +21698,8 @@
       113,
       226
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "227": {
     "n": "Eli Andersdatter",
@@ -21358,7 +21738,8 @@
       113,
       227
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "228": {
     "n": "Halvor Pedersen",
@@ -21404,7 +21785,8 @@
       114,
       228
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "229": {
     "n": "Sigrid Olsdatter",
@@ -21447,7 +21829,8 @@
       114,
       229
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "230": {
     "n": "Jon Jonsen Qveberg",
@@ -21497,7 +21880,8 @@
       115,
       230
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "231": {
     "n": "Kari Andersdatter",
@@ -21544,7 +21928,8 @@
       115,
       231
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "526": {
     "n": "Zacharias Evensen Stokke",
@@ -21595,7 +21980,8 @@
       263,
       526
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "527": {
     "n": "Tore Torsdatter",
@@ -21647,7 +22033,8 @@
       263,
       527
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1048": {
     "n": "Simen Nielsen Trosby",
@@ -21696,7 +22083,8 @@
       524,
       1048
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1049": {
     "n": "Marie Larsdatter",
@@ -21738,7 +22126,8 @@
       524,
       1049
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1052": {
     "n": "Even Lycksen Flåtten",
@@ -21784,7 +22173,8 @@
       526,
       1052
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1054": {
     "n": "Thor Tostensen Rogn",
@@ -21832,7 +22222,8 @@
       527,
       1054
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1055": {
     "n": "Anne Jonsdatter Finnmark",
@@ -21874,7 +22265,8 @@
       527,
       1055
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "2096": {
     "n": "Niels Jostsen",
@@ -21921,7 +22313,8 @@
       1048,
       2096
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "2097": {
     "n": "Anne Ennersdatter",
@@ -21968,7 +22361,8 @@
       1048,
       2097
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "2109": {
     "n": "Tore Torsdatter",
@@ -22027,7 +22421,8 @@
       1054,
       2109
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "99": {
     "n": "Boletha Andrea Pilegaard",
@@ -22080,7 +22475,8 @@
       49,
       99
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "198": {
     "n": "Erich Nielsen Pilegaard",
@@ -22127,7 +22523,8 @@
       99,
       198
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "199": {
     "n": "Boletha Andrea Bøyesen",
@@ -22172,7 +22569,8 @@
       99,
       199
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "399": {
     "n": "Abrahamina Bøyesen",
@@ -22212,7 +22610,8 @@
       199,
       399
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "204": {
     "n": "Einar Hybert Hardie",
@@ -22287,7 +22686,8 @@
       102,
       204
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "205": {
     "n": "Peternilla Christiana Nicolaisdatter Kaufman",
@@ -22373,7 +22773,8 @@
       102,
       205
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "206": {
     "n": "Even Olsen",
@@ -22416,7 +22817,8 @@
       103,
       206
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "207": {
     "n": "Berithe Olsdatter",
@@ -22459,7 +22861,8 @@
       103,
       207
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "460": {
     "n": "Jon Simensen",
@@ -22499,7 +22902,8 @@
       230,
       460
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "461": {
     "n": "Ingri Olsdatter",
@@ -22539,7 +22943,8 @@
       230,
       461
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "456": {
     "n": "Peder Halvorsen",
@@ -22579,7 +22984,8 @@
       228,
       456
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "457": {
     "n": "Kirsti Pedersdatter",
@@ -22619,7 +23025,8 @@
       228,
       457
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "240": {
     "n": "Peder Pedersen Lombnæs",
@@ -22665,7 +23072,8 @@
       120,
       240
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "242": {
     "n": "Sevald Helgesen Hannestad",
@@ -22712,7 +23120,8 @@
       121,
       242
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "244": {
     "n": "Seming Semingsen",
@@ -22766,7 +23175,8 @@
       122,
       244
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "246": {
     "n": "Gudmund Nielsen",
@@ -22813,7 +23223,8 @@
       123,
       246
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "241": {
     "n": "Gunnild Christina Hermanna Mariana Tollefsdatter",
@@ -22856,7 +23267,8 @@
       120,
       241
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "243": {
     "n": "Gorrho Simensdatter",
@@ -22902,7 +23314,8 @@
       121,
       243
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "245": {
     "n": "Marit Simonsdatter",
@@ -22968,7 +23381,8 @@
       122,
       245
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "247": {
     "n": "Siri Carlsdatter",
@@ -23011,7 +23425,8 @@
       123,
       247
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "480": {
     "n": "Peder Larsen",
@@ -23051,7 +23466,8 @@
       240,
       480
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "481": {
     "n": "Jertrue Andersdatter",
@@ -23091,7 +23507,8 @@
       240,
       481
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "486": {
     "n": "Simen Semmingsen",
@@ -23131,7 +23548,8 @@
       243,
       486
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "487": {
     "n": "Gurrhe Olsdatter",
@@ -23171,7 +23589,8 @@
       243,
       487
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "488": {
     "n": "Semming Bersvendssen",
@@ -23213,7 +23632,8 @@
       244,
       488
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "489": {
     "n": "Ragnild Tollevsdatter",
@@ -23253,7 +23673,8 @@
       244,
       489
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "977": {
     "n": "Jøran Evensdatter",
@@ -23294,7 +23715,8 @@
       488,
       977
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "490": {
     "n": "Simon Olsen",
@@ -23340,7 +23762,8 @@
       245,
       490
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "491": {
     "n": "Marith Halvorsdatter",
@@ -23384,7 +23807,8 @@
       245,
       491
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "980": {
     "n": "Ole Simonsen",
@@ -23425,7 +23849,8 @@
       490,
       980
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "408": {
     "n": "Joseph Hardie",
@@ -23469,7 +23894,8 @@
       204,
       408
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "409": {
     "n": "Dorothea Catharina Løvaas",
@@ -23513,7 +23939,8 @@
       204,
       409
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "410": {
     "n": "Nicolai Conrad Kaufman",
@@ -23572,7 +23999,8 @@
       205,
       410
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "411": {
     "n": "Johanna Margrethe Iversdatter Lech",
@@ -23639,7 +24067,8 @@
       205,
       411
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10247": {
     "n": "Ola Nordby",
@@ -23669,17 +24098,18 @@
       3,
       10247
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "10248": {
-    "n": "Astri",
+    "n": "Astri Nytrøen Nordby",
     "r": "Sister · shared mother",
     "a": false,
     "t": "Family account",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Anders’s sister through their mother Anne. Her father is Ola Nordby. Anders confirmed the relationship.",
+    "note": "Anders identifies Astri as his sister through their mother, Anne Nytrøen. Her father is Ola Nordby. Hamar Arbeiderblad lists both sisters by their full names.",
     "pa": [
       10247,
       3
@@ -23695,6 +24125,10 @@
       [
         "Østlendingen · 7 Dec 2006 · p. 45",
         "https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null"
+      ],
+      [
+        "Hamar Arbeiderblad · 15 Aug 2009 · p. 64",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20090815_85_187_1-1_064_null"
       ]
     ],
     "route": [
@@ -23707,14 +24141,14 @@
     ]
   },
   "10249": {
-    "n": "Oda",
+    "n": "Oda Nytrøen Nordby",
     "r": "Sister · shared mother",
     "a": false,
     "t": "Family account",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Anders’s sister through their mother Anne. Her father is Ola Nordby. Anders confirmed the relationship.",
+    "note": "Anders identifies Oda as his sister through their mother, Anne Nytrøen. Her father is Ola Nordby. Hamar Arbeiderblad lists both sisters by their full names.",
     "pa": [
       10247,
       3
@@ -23730,6 +24164,10 @@
       [
         "Østlendingen · 7 Dec 2006 · p. 45",
         "https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null"
+      ],
+      [
+        "Hamar Arbeiderblad · 15 Aug 2009 · p. 64",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20090815_85_187_1-1_064_null"
       ]
     ],
     "route": [
@@ -23749,7 +24187,7 @@
     "d": "",
     "y": "",
     "b": "",
-    "note": "Mother of Mari and Maren with Ola Nytrøen Høye, as Anders confirmed.",
+    "note": "Mother of Kari and Maren with Ola Nytrøen Høye, as Anders confirmed. In 2002, Siri Stokkeland and Ola Høye announced the birth of a daughter. The notice does not name her.",
     "pa": [],
     "sib": [],
     "half": [],
@@ -23763,7 +24201,16 @@
         ""
       ]
     ],
-    "src": [],
+    "src": [
+      [
+        "Østlendingen · 21 Aug 2002 · p. 34",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20020821_102_191_1-1_034_null"
+      ],
+      [
+        "Hamar Dagblad · 21 Aug 2002 · p. 26",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_20020821_32_191_1-1_026_null"
+      ]
+    ],
     "route": [
       1,
       3,
@@ -23771,7 +24218,8 @@
       10003,
       10250
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10251": {
     "n": "Kari",
@@ -23878,17 +24326,18 @@
       2,
       10253
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "10254": {
-    "n": "Eline",
+    "n": "Eline Andersen Hafreager",
     "r": "Sister · shared father",
     "a": false,
     "t": "Family account",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Anders’s sister through their father Jan Jakob Hafreager. Her mother is Bente Bang Andersen.",
+    "note": "Anders identifies Eline as his sister through Jan Jakob Hafreager and names Bente Bang Andersen as her mother. Family greetings in 2004 and 2007 give Eline’s full name and list Mikael, Anders and Erle.",
     "pa": [
       2,
       10253
@@ -23901,7 +24350,20 @@
       10256
     ],
     "fam": [],
-    "src": [],
+    "src": [
+      [
+        "Varden · 8 May 2004 · p. 32",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20040508_130_106_1-1_032_null"
+      ],
+      [
+        "Telemarksavisa · 8 May 2007 · p. 23",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_20070508_85_105_1-1_023_null"
+      ],
+      [
+        "Varden · 4 Mar 2015 · p. 20",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20150304_140_53_1-1_020_null"
+      ]
+    ],
     "route": [
       1,
       2,
@@ -23912,14 +24374,14 @@
     ]
   },
   "10255": {
-    "n": "Erle",
+    "n": "Erle Andersen Hafreager",
     "r": "Sister · shared father",
     "a": false,
     "t": "Family account",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Anders’s sister through their father Jan Jakob Hafreager. Her mother is Bente Bang Andersen.",
+    "note": "Anders identifies Erle as his sister through Jan Jakob Hafreager and names Bente Bang Andersen as her mother. Family greetings in 1999 and 2001 give Erle’s full name and list Mikael, Anders and Eline.",
     "pa": [
       2,
       10253
@@ -23932,7 +24394,20 @@
       10256
     ],
     "fam": [],
-    "src": [],
+    "src": [
+      [
+        "Telemarksavisa · 5 Jul 1999 · p. 20",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_19990705_77_151_1-1_020_null"
+      ],
+      [
+        "Telemarksavisa · 5 Jul 2001 · p. 24",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_20010705_79_152_1-1_024_null"
+      ],
+      [
+        "Varden · 4 Mar 2015 · p. 20",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20150304_140_53_1-1_020_null"
+      ]
+    ],
     "route": [
       1,
       2,
@@ -23950,7 +24425,7 @@
     "d": "",
     "y": "",
     "b": "",
-    "note": "Son of Bente Bang Andersen and Geir. Eline and Erle’s brother through Bente. Anders recalled that Mikael died of cancer. The exact date is unknown.",
+    "note": "Anders identifies Mikael as the son of Bente Bang Andersen and Geir and as Eline and Erle’s brother through Bente. Both sisters’ family greetings mention Mikael. The newspaper index places his full name and the names Bente, Geir, Eline and Erle on the same page of Varden. Anders recalled that Mikael died of cancer. The exact date is unknown.",
     "pa": [
       10257,
       10253
@@ -23961,7 +24436,20 @@
       10255
     ],
     "fam": [],
-    "src": [],
+    "src": [
+      [
+        "Telemarksavisa · 5 Jul 1999 · p. 20",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_19990705_77_151_1-1_020_null"
+      ],
+      [
+        "Telemarksavisa · 8 May 2007 · p. 23",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_20070508_85_105_1-1_023_null"
+      ],
+      [
+        "Varden · 3 Jan 2026 · p. 27",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1-1_027_hovedavis"
+      ]
+    ],
     "route": [
       1,
       2,
@@ -23998,7 +24486,8 @@
       10253,
       10257
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "822": {
     "n": "Iver Edissen Lech",
@@ -24041,7 +24530,8 @@
       411,
       822
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "823": {
     "n": "Kirsten Axelsdatter",
@@ -24096,7 +24586,8 @@
       411,
       823
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "1646": {
     "n": "Axel Axelsen",
@@ -24139,7 +24630,8 @@
       823,
       1646
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "1647": {
     "n": "Anne Knudsdatter Aas",
@@ -24185,7 +24677,8 @@
       823,
       1647
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "3294": {
     "n": "Knud Ingebrigtsen Aas",
@@ -24231,7 +24724,8 @@
       1647,
       3294
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "3295": {
     "n": "Kirsten Pedersdatter Braad",
@@ -24274,7 +24768,8 @@
       1647,
       3295
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "6588": {
     "n": "Ingebrigt Olsen Aas",
@@ -24318,7 +24813,8 @@
       3294,
       6588
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "6589": {
     "n": "Anne Larsdatter",
@@ -24362,7 +24858,8 @@
       3294,
       6589
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "20022": {
     "n": "Abelone Axelsdatter",
@@ -24413,7 +24910,8 @@
     "shared": [
       1646,
       1647
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20051": {
     "n": "Axel Axelsen",
@@ -24464,7 +24962,8 @@
     "shared": [
       1646,
       1647
-    ]
+    ],
+    "asParent": "Father"
   },
   "20096": {
     "n": "Abelone Axelsdatter",
@@ -24605,7 +25104,8 @@
     ],
     "shared": [
       823
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20054": {
     "n": "Edis Iversen Lech",
@@ -24658,7 +25158,8 @@
     "shared": [
       822,
       823
-    ]
+    ],
+    "asParent": "Father"
   },
   "20055": {
     "n": "Kirsten Maria Iversdatter Lech",
@@ -24751,7 +25252,8 @@
     ],
     "shared": [
       823
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20178": {
     "n": "Ane Marie Oline Johnsdatter",
@@ -24800,7 +25302,8 @@
     ],
     "shared": [
       823
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20412": {
     "n": "Johan Adolf Johnsen",
@@ -24852,7 +25355,8 @@
     ],
     "shared": [
       823
-    ]
+    ],
+    "asParent": "Father"
   },
   "20901": {
     "n": "Borghild (Boja) Johnsen",
@@ -24998,7 +25502,8 @@
     ],
     "shared": [
       823
-    ]
+    ],
+    "asParent": "Father"
   },
   "21180": {
     "n": "Karl Erik Harr",
@@ -25144,7 +25649,8 @@
     "shared": [
       410,
       411
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20102": {
     "n": "Iverina Lech Kaufman",
@@ -25245,7 +25751,8 @@
     "shared": [
       410,
       411
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20413": {
     "n": "Bergitte Kirstine Johnsdatter",
@@ -25301,7 +25808,8 @@
     "shared": [
       410,
       411
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20414": {
     "n": "Jacob Bertheussen",
@@ -25643,7 +26151,8 @@
     "shared": [
       410,
       411
-    ]
+    ],
+    "asParent": "Mother"
   },
   "21181": {
     "n": "Guttorm Friis",
@@ -25702,7 +26211,8 @@
     "shared": [
       410,
       411
-    ]
+    ],
+    "asParent": "Father"
   },
   "21182": {
     "n": "Søren Hielm Friis",
@@ -26141,7 +26651,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20182": {
     "n": "Dorthea Jonetta Hardie",
@@ -26301,7 +26812,8 @@
     "shared": [
       204,
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20185": {
     "n": "Margrete Christine Caroline Hardie",
@@ -26459,7 +26971,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "20421": {
     "n": "Anna Kirstine Marthiniusdatter",
@@ -26518,7 +27031,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20422": {
     "n": "Petra Hardine Marthiniusdatter",
@@ -26576,7 +27090,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20423": {
     "n": "Marianne Petrikke Marthiniusdatter",
@@ -26632,7 +27147,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20905": {
     "n": "Berteus Meier Henriksen",
@@ -26775,7 +27291,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "21186": {
     "n": "Arnvid Marion Henriksen",
@@ -27068,7 +27585,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20912": {
     "n": "Marthine Rode Haavardsdatter",
@@ -27131,7 +27649,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20913": {
     "n": "Hardine Amanda Haavardsdatter",
@@ -27193,7 +27712,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20914": {
     "n": "Anna Emilie Haavardsdatter",
@@ -27254,7 +27774,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20915": {
     "n": "Josefine Marie Strøm Haavardsdatter",
@@ -27311,7 +27832,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20916": {
     "n": "Sandra Kaspara Haavardsdatter",
@@ -27380,7 +27902,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20917": {
     "n": "Rakel Haavardsdatter",
@@ -27440,7 +27963,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "21188": {
     "n": "Anna Elisa Martinussen",
@@ -27633,7 +28157,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "21192": {
     "n": "Erling Martinussen",
@@ -28378,7 +28903,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "21206": {
     "n": "Roald Anker Olsen",
@@ -29304,7 +29830,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "20919": {
     "n": "Kristian Magnus Pettersen",
@@ -29519,7 +30046,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "20923": {
     "n": "Eide Johan Pettersen",
@@ -29579,7 +30107,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "20924": {
     "n": "Petter Hilberg Pettersen",
@@ -29686,7 +30215,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20926": {
     "n": "Anton Kildal Pettersen",
@@ -29982,7 +30512,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "21229": {
     "n": "Marit Henriette Seines",
@@ -30480,7 +31011,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Mother"
   },
   "21239": {
     "n": "Magne Andreas Emil Pedersen",
@@ -30539,7 +31071,8 @@
     ],
     "shared": [
       205
-    ]
+    ],
+    "asParent": "Father"
   },
   "21240": {
     "n": "Olav Johan Petter Pedersen",
@@ -31697,7 +32230,8 @@
     "shared": [
       102,
       103
-    ]
+    ],
+    "asParent": "Father"
   },
   "20429": {
     "n": "Nicolai Edvard Hardie",
@@ -32008,7 +32542,8 @@
     "shared": [
       822,
       823
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20187": {
     "n": "Hanna Schønning",
@@ -32061,7 +32596,8 @@
     "shared": [
       822,
       823
-    ]
+    ],
+    "asParent": "Mother"
   },
   "20188": {
     "n": "Edvard Christopher Schønning",
@@ -32238,7 +32774,8 @@
       20022,
       23001
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23002": {
     "n": "Axel Olsen",
@@ -32280,7 +32817,8 @@
       823,
       23002
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23003": {
     "n": "Berit Marie Hartvigsdatter Aas",
@@ -32326,7 +32864,8 @@
       20051,
       23003
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23004": {
     "n": "Ole Knudsen",
@@ -32369,7 +32908,8 @@
       20052,
       23004
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23005": {
     "n": "Marlena Hansdatter Berg",
@@ -32412,7 +32952,8 @@
       20054,
       23005
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23006": {
     "n": "John Nilsen",
@@ -32456,7 +32997,8 @@
       20098,
       23006
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23007": {
     "n": "Jacob Andersen",
@@ -32498,7 +33040,8 @@
       20100,
       23007
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23008": {
     "n": "Hans Petter Nicolaisen Harder",
@@ -32538,7 +33081,8 @@
       205,
       23008
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23009": {
     "n": "Mons Jentoft Schønning",
@@ -32584,7 +33128,8 @@
       20103,
       23009
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23010": {
     "n": "John Olsen",
@@ -32629,7 +33174,8 @@
       20178,
       23010
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23011": {
     "n": "John Bertheussen",
@@ -32678,7 +33224,8 @@
       20179,
       23011
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23012": {
     "n": "Marthinius Rhode Kristensen",
@@ -32722,7 +33269,8 @@
       20180,
       23012
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23013": {
     "n": "Joachim Kirsebom Raanes",
@@ -32765,7 +33313,8 @@
       20184,
       23013
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23014": {
     "n": "Theodor Holst",
@@ -32810,7 +33359,8 @@
       20187,
       23014
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23015": {
     "n": "Magdalene Elisabeth Markusdatter",
@@ -32858,7 +33408,8 @@
       20412,
       23015
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23016": {
     "n": "Hans Andreas Beck",
@@ -32902,7 +33453,8 @@
       20413,
       23016
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23017": {
     "n": "Udna Kathrine Eilertsdatter",
@@ -32945,7 +33497,8 @@
       20420,
       23017
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23018": {
     "n": "Kristine Helene Nilsdatter",
@@ -32987,7 +33540,8 @@
       20420,
       23018
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23019": {
     "n": "Haavard Amundsen",
@@ -33038,7 +33592,8 @@
       20421,
       23019
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23020": {
     "n": "Peter Martin Pedersen",
@@ -33088,7 +33643,8 @@
       20422,
       23020
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23021": {
     "n": "Jørgen Friis Olsen",
@@ -33136,7 +33692,8 @@
       20423,
       23021
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23022": {
     "n": "Ingeborg Andrine Raanes",
@@ -33176,7 +33733,8 @@
       20428,
       23022
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23023": {
     "n": "Randi Heitmann",
@@ -33223,7 +33781,8 @@
       20903,
       23023
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23024": {
     "n": "Jacob Berg Friis",
@@ -33272,7 +33831,8 @@
       20904,
       23024
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23025": {
     "n": "Laura Konstanse Liset",
@@ -33315,7 +33875,8 @@
       20907,
       23025
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23026": {
     "n": "Anna Ivarsen Kvitnes",
@@ -33358,7 +33919,8 @@
       20907,
       23026
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23027": {
     "n": "Gabriel Nikolai Martinussen",
@@ -33406,7 +33968,8 @@
       20911,
       23027
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23028": {
     "n": "Magnus Lind Hansen",
@@ -33455,7 +34018,8 @@
       20912,
       23028
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23029": {
     "n": "Jørgen Lund Olsen",
@@ -33503,7 +34067,8 @@
       20913,
       23029
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23030": {
     "n": "Iver Theodor Kristiansen Kleppen",
@@ -33550,7 +34115,8 @@
       20914,
       23030
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23031": {
     "n": "Ulrik Hansen",
@@ -33593,7 +34159,8 @@
       20915,
       23031
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23032": {
     "n": "Olaf Naftali Hansen",
@@ -33636,7 +34203,8 @@
       20916,
       23032
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23033": {
     "n": "Kristian Alfred Kristiansen Øines",
@@ -33684,7 +34252,8 @@
       20916,
       23033
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23034": {
     "n": "Jentoft Andreas Jakobsen",
@@ -33730,7 +34299,8 @@
       20917,
       23034
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23035": {
     "n": "Karoline Johansen",
@@ -33780,7 +34350,8 @@
       20918,
       23035
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23036": {
     "n": "Anna Marie Petersen",
@@ -33823,7 +34394,8 @@
       20922,
       23036
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23037": {
     "n": "Petra Antonette Julie Johnsen",
@@ -33874,7 +34446,8 @@
       20922,
       23037
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23038": {
     "n": "Kirsten Ebrikke Hansdatter",
@@ -33921,7 +34494,8 @@
       20923,
       23038
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23039": {
     "n": "Nils Reinholt Larsen",
@@ -33967,7 +34541,8 @@
       20925,
       23039
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23040": {
     "n": "Sigrid Petersen",
@@ -34016,7 +34591,8 @@
       21181,
       23040
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23041": {
     "n": "Knut Arnulf Øien",
@@ -34061,7 +34637,8 @@
       21191,
       23041
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23042": {
     "n": "Lilly Ovidia Mikkelsen",
@@ -34105,7 +34682,8 @@
       21205,
       23042
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23043": {
     "n": "Signe Elfrida Johansen",
@@ -34149,7 +34727,8 @@
       21228,
       23043
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   },
   "23044": {
     "n": "Magnus Kalvik",
@@ -34193,7 +34772,8 @@
       21238,
       23044
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Father"
   },
   "23045": {
     "n": "Sigrun Eugenie Nilssen",
@@ -34237,6 +34817,7 @@
       21239,
       23045
     ],
-    "shared": []
+    "shared": [],
+    "asParent": "Mother"
   }
 }

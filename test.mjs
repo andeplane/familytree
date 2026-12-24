@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { arrange, W, H } from './layout.js';
+import { arrange, W, H, STEP, GAP, GROUP_GAP } from './layout.js';
 
 const people = JSON.parse(readFileSync(new URL('./people.json', import.meta.url), 'utf8'));
 const ids = Object.keys(people).map(Number);
 assert.equal(ids.length, 718, 'Unexpected number of profiles');
+assert.ok(STEP > H && GROUP_GAP > GAP && GAP > 0, 'Invalid layout spacing');
 
 for (const id of ids) {
   const p = people[id];
@@ -32,18 +33,65 @@ for (const direct of [true, false]) {
   for (const [id, node] of primary) assert.ok(cards.has(node) && node.id === id, `Bad card for ${id}`);
   for (const link of links) for (const id of link.ids) assert.ok(primary.has(id), `Missing endpoint ${id}`);
 
-  // One person can occur at multiple depths, but only once in a given row.
-  const seen = new Set();
-  for (const [i, n] of nodes.entries()) {
-    const key = `${n.id}@${n.g}`;
-    assert.ok(!seen.has(key), `Duplicate card ${key}`);
-    seen.add(key);
-    assert.ok(Number.isFinite(n.x) && Number.isFinite(n.y), `Invalid coordinates for ${key}`);
-    for (let j = 0; j < i; j++) {
-      const m = nodes[j];
-      if (m.g === n.g) assert.ok(Math.abs(m.x - n.x) >= W || Math.abs(m.y - n.y) >= H,
-        `Overlapping cards ${m.id} and ${n.id} in generation ${n.g}`);
+  const rows = new Map();
+  for (const n of nodes) {
+    assert.ok(Number.isFinite(n.x) && Number.isFinite(n.y), `Invalid coordinates for ${n.id}`);
+    if (!rows.has(n.g)) rows.set(n.g, []);
+    rows.get(n.g).push(n);
+  }
+  for (const [g, row] of rows) {
+    const members = new Set(row.map(n => n.id));
+    assert.equal(members.size, row.length, `Duplicate card in generation ${g}`);
+    const y = row[0].y;
+    assert.ok(row.every(n => n.y === y), `Misaligned generation ${g}`);
+    if (rows.has(g + 1)) assert.ok(y - rows.get(g + 1)[0].y >= STEP, `Short row gap above ${g}`);
+
+    // All partners connected within this row form one household.
+    const house = new Map();
+    function visit(id, root) {
+      if (!members.has(id) || house.has(id)) return;
+      house.set(id, root);
+      for (const [partner] of people[id].fam) visit(partner, root);
+    }
+    for (const id of members) visit(id, id);
+    row.sort((a, b) => a.x - b.x);
+    for (let i = 1; i < row.length; i++) {
+      const a = row[i - 1], b = row[i];
+      const gap = house.get(a.id) === house.get(b.id) ? GAP : GROUP_GAP;
+      assert.ok(b.x - a.x >= W + gap, `${mode} gap below ${gap} between ${a.id} and ${b.id} at ${g}`);
     }
   }
   console.log(`${mode} passed with ${primary.size} people and ${nodes.length} cards`);
 }
+
+// Anne's view must clearly distinguish Bodil's parents from Karl's.
+for(const direct of [true,false]){
+  const {focus:anne}=arrange(people,direct,{id:3});
+  assert.deepEqual(anne.parents.map(p=>p.id),[6,7]);
+  for(const p of anne.parents){
+    assert.equal(p.x,(p.parents[0].x+p.parents[1].x)/2,'Grandparents centred over their child');
+    assert.equal(p.y-p.parents[0].y,STEP);
+  }
+  const bodil=anne.parents[1];
+  assert.deepEqual(bodil.parents.map(p=>p.id),[14,15]);
+  assert.deepEqual(bodil.parents.map(p=>people[p.id].asParent),['Father','Mother']);
+  const narrow=arrange(people,direct,{id:7,wide:false}).focus;
+  assert.equal(narrow.parents[1].x-narrow.parents[0].x,W+GAP);
+  assert.equal(narrow.x,(narrow.parents[0].x+narrow.parents[1].x)/2);
+}
+// The same ID may have more than one position. Exercise every card as the root.
+for(const {id,g} of arrange(people,false).nodes){
+  const {focus,nodes}=arrange(people,false,{id,generation:g});
+  assert.equal(focus.id,id);
+  assert.equal(focus.g,g);
+  assert.ok(nodes.every(n=>Number.isFinite(n.x)&&Number.isFinite(n.y)));
+  if(!focus.parents.length)continue;
+  assert.deepEqual(focus.parents.map(p=>p.id),people[id].pa);
+  const middle=focus.parents.reduce((sum,p)=>sum+p.x,0)/focus.parents.length;
+  assert.equal(focus.x,middle,`Parents not centred above ${id}`);
+  for(const p of focus.parents){
+    assert.ok(people[p.id].asParent);
+    assert.equal(focus.y-p.y,STEP);
+  }
+}
+console.log('Selected-person layouts passed');

@@ -1,12 +1,13 @@
 // One row per generation, with the oldest records at the top.
 // A person reached at two depths gets two cards, linked to the same profile.
-export const W = 196, H = 102, STEP = 151, GAP = 16;
+// Give households more separation than two partners in the same household.
+export const W = 224, H = 118, STEP = 208, GAP = 36, GROUP_GAP = 68;
 const mean = xs => xs.reduce((a,b) => a+b, 0) / xs.length;
 const edge = (a,b) => Math.min(a,b) + ':' + Math.max(a,b);
 const partners = p => p.fam.map(f => f[0]).filter(Boolean);
 const children = p => p.fam.flatMap(f => f[1]);
 
-export function arrange(people, directOnly) {
+export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
   const depth = new Map([[1,0]]);
   const queue = [1];
   // Breadth first assignment keeps the closest occurrence on the shortest route.
@@ -62,9 +63,35 @@ export function arrange(people, directOnly) {
     const key=rank.get(previous) ?? side;
     rank.set(id,key + side/2**(Math.max(0,g)+1) * (partners(people[id]).includes(previous) ? .1 : 1));
   }
+  // Fan out from the selected card, including when it is a cousin or a
+  // repeated ancestor. The family data and generation numbers never change.
+  const focus=layers[generation]?.get(id) ?? layers[depth.get(id)].get(id);
+  focus.branch=0;
+  for(let g=focus.g;g<layers.length;g++){
+    for(const v of layers[g].values()){
+      if(v.branch===undefined)continue;
+      v.parents.forEach((p,i)=>{
+        const side=v.parents.length===1 ? 0 : i===0 ? -1 : 1;
+        const key=v.branch+side/2**(p.g-focus.g);
+        if(p.branch===undefined || Math.abs(key)<Math.abs(p.branch))p.branch=key;
+      });
+    }
+  }
+  // Keep descendants together even if their co-parents come from the
+  // other end of the tree.
+  focus.descendant=true;
+  for(let g=focus.g;g>0;g--){
+    for(const v of layers[g].values())if(v.descendant){
+      for(const child of v.children)child.descendant=true;
+    }
+  }
   const primary=new Map();
   let min=0,max=0;
-  for (const row of layers) {
+  // Work outwards from the selected generation, then put children in the
+  // same left-to-right order as their parents.
+  const orderOfRows=[...layers.slice(focus.g),...layers.slice(0,focus.g).reverse()];
+  for (const row of orderOfRows) {
+    const g=row.values().next().value.g, offset=g-focus.g;
     const remaining=new Set(row.keys());
     const groups=[];
     for (const v of row.values()) {
@@ -74,8 +101,6 @@ export function arrange(people, directOnly) {
       for (const n of group) {
         for (const id of partners(people[n.id])) if (remaining.delete(id)) group.push(row.get(id));
       }
-      const anchor=group.filter(n=>n.key!==undefined);
-      const key=mean((anchor.length?anchor:group).map(n=>n.key ?? rank.get(n.id)));
       const order=n=>n.key ?? rank.get(n.id);
       group.sort((a,b)=>order(a)-order(b));
       // Keep a serial chain of partners together in the correct order.
@@ -91,27 +116,56 @@ export function arrange(people, directOnly) {
           if(chain.length===group.length) group.splice(0,group.length,...chain);
         }
       }
-      groups.push({group,key: anchor.length ? key : ((key<0?-1:1)*2+key)});
+      const anchors=group.filter(n=>n.branch!==undefined);
+      if(anchors.length>1 && anchors[0].branch>anchors.at(-1).branch)group.reverse();
+      const fallback=mean(group.map(order));
+      const descendants=offset<0?group.filter(n=>n.descendant):[];
+      const preferred=descendants.length ? descendants : group;
+      const attached=preferred.flatMap(n=>offset<0?n.parents:n.children).filter(n=>n.x!==undefined);
+      const target=attached.length ? mean(attached.map(n=>n.x)) : null;
+      // Each ancestor pair stays together in the centre. Collateral
+      // families occupy the wings, ordered by their closest generation.
+      const side=Math.sign(target)||Math.sign(fallback)||1;
+      const key=anchors.length ? mean(anchors.map(n=>n.branch)) :
+        (descendants.length ? target : side*100000+(target??fallback*10000));
+      groups.push({group,key,target});
     }
     groups.sort((a,b)=>a.key-b.key);
     let cursor=0;
     for (const {group} of groups) {
       for (const node of group) {
+        // On desktop, leave enough room for two grandparents over each
+        // parent. On a phone the parents fit together at the initial zoom.
+        const both=focus.parents.length===2 && focus.parents.includes(node);
+        if(wide && both && node===focus.parents[1])cursor+=W+GROUP_GAP;
         node.x=cursor;
         cursor+=W+GAP;
       }
-      cursor+=14;
+      cursor+=GROUP_GAP-GAP;
     }
-    const direct=[...row.values()].filter(n=>n.key!==undefined);
-    const left=direct.filter(n=>n.key<0),right=direct.filter(n=>n.key>0);
-    const centre=left.length&&right.length ?
+    const direct=[...row.values()].filter(n=>n.branch!==undefined);
+    const left=direct.filter(n=>n.branch<0),right=direct.filter(n=>n.branch>0);
+    const aligned=groups.filter(q=>q.target!==null);
+    let centre=left.length&&right.length ?
       (Math.max(...left.map(n=>n.x))+Math.min(...right.map(n=>n.x)))/2 :
-      direct.length ? mean(direct.map(n=>n.x)) : cursor/2;
+      direct.length ? mean(direct.map(n=>n.x)) :
+      aligned.length ? mean(aligned.map(q=>mean(q.group.map(n=>n.x))-q.target)) : cursor/2;
+    if(offset<0){
+      const family=[...row.values()].filter(n=>n.descendant);
+      const line=family.filter(n=>n.key!==undefined);
+      const span=Math.max(...family.map(n=>n.x))-Math.min(...family.map(n=>n.x));
+      const children=span>3*(W+GROUP_GAP) && line.length ? line : family;
+      if(children.length)centre=mean(children.map(c=>c.x-mean(c.parents.map(p=>p.x))));
+    }
+    if(offset===2){
+      const known=focus.parents.filter(p=>p.parents.length);
+      if(known.length)centre=mean(known.map(p=>mean(p.parents.map(q=>q.x))-p.x));
+    }
     for(const v of row.values()){
-      v.x-=centre;
+      v.x-=Math.round(centre);
       min=Math.min(min,v.x);
       max=Math.max(max,v.x);
-      if(!primary.has(v.id)) primary.set(v.id,v);
+      if(!primary.has(v.id)||v.g<primary.get(v.id).g) primary.set(v.id,v);
     }
   }
   const nodes=layers.flatMap(row=>[...row.values()]);
@@ -121,28 +175,52 @@ export function arrange(people, directOnly) {
   for(const v of nodes) {
     v.x+=bound-min; v.y=bound+(layers.length-1-v.g)*STEP;
   }
-  for(const v of nodes){
-    const {x,y,parents,id,g}=v;
-    if(parents.length) {
-      const [a,b]=parents;
-      const from=b?(a.x+b.x)/2:a.x;
-      const near=b&&Math.abs(a.x-b.x)<W+GAP+2;
-      const start=a.y+(near?0:H/2);
-      // Distinguish lines from different households in the same gutter.
-      const lane=(Math.min(...parents.map(n=>n.id))*7 % 13)-6;
-      const bend=y-STEP/2 + lane*2.6;
-      let path='M'+from+' '+start+' V'+bend+' H'+x+' V'+(y-H/2);
-      if (b&&!near) path+=' M'+a.x+' '+start+' v7 H'+b.x+' v-7';
-      links.push({ids:[id,...parents.map(n=>n.id)],path,possible:!!people[id].t.match(/Probable|lead/)});
+  for(const row of layers){
+    // Siblings share a branching point. Separate overlapping family spans
+    // into different horizontal lanes, leaving room at the card edges.
+    const families=new Map();
+    for(const v of row.values()){
+      for(const other of partners(people[v.id])){
+        const u=row.get(other);
+        const pair=edge(v.id,other)+'@'+v.g;
+        if(!u||connected.has(pair))continue;
+        connected.add(pair);
+        links.push({ids:[v.id,other],path:'M'+v.x+' '+v.y+' H'+u.x,partners:true});
+      }
+      if(!v.parents.length)continue;
+      const key=v.parents.map(p=>p.id).join(':');
+      const from=mean(v.parents.map(p=>p.x));
+      const f=families.get(key)??{from,left:from,right:from,kids:[]};
+      f.left=Math.min(f.left,v.x);
+      f.right=Math.max(f.right,v.x);
+      f.kids.push(v);
+      families.set(key,f);
     }
-    for (const other of partners(people[id])) {
-      const pair=edge(id,other)+'@'+g;
-      if(connected.has(pair)) continue;
-      connected.add(pair);
-      const u=layers[g].get(other);
-      if(!u)continue;
-      if (Math.abs(x-u.x)<=W+GAP+1) links.push({ids:[id,other],path:'M'+x+' '+y+' H'+u.x});
+    const lanes=[];
+    for(const f of [...families.values()].sort((a,b)=>a.left-b.left)){
+      let lane=lanes.findIndex(end=>end+16<f.left);
+      if(lane===-1)lane=lanes.length;
+      f.lane=lane;
+      lanes[lane]=f.right;
+    }
+    for(const f of families.values()){
+      for(const v of f.kids){
+        const {x,y,parents,id}=v, [a,b]=parents;
+        const start=a.y+(b?0:H/2);
+        const end=y-H/2;
+        const delta=f.lane-(lanes.length-1)/2;
+        const bend=y-STEP/2+delta*Math.min(12,(STEP-H-32)/Math.max(1,lanes.length-1));
+        const depth=v.branch===undefined ? null : v.g-focus.g;
+        const join=b?'M'+a.x+' '+a.y+' H'+b.x+' ':'';
+        // The two parents, their junction and the child are one traceable path.
+        const stem='M'+f.from+' '+start;
+        const path=join+stem+(x===f.from?' V'+end:
+          depth!==null ? ' V'+(a.y+H/2)+' C'+f.from+' '+(end-18)+' '+x+' '+(a.y+H/2+18)+' '+x+' '+end :
+          ' V'+bend+' H'+x+' V'+end);
+        links.push({ids:[id,...parents.map(n=>n.id)],child:v,path,depth,
+          joint:b?[f.from,start]:null,possible:!!people[id].t.match(/Probable|lead/)});
+      }
     }
   }
-  return {nodes,links,primary,width:max-min+2*bound,height:(layers.length-1)*STEP+2*bound};
+  return {focus,nodes,links,primary,width:max-min+2*bound,height:(layers.length-1)*STEP+2*bound};
 }

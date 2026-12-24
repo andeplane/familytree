@@ -27,6 +27,7 @@ Her parents, Odd Nytrøen and Brynhild Lomnes, appear in the [1932 marriage regi
 - **Family account** means relatives supplied the information. Family knowledge can explain nicknames and identify whose children appear together in a notice. Some notes also combine family recollections with records. Karl’s exact death date remains unverified.
 - **Probable link** marks a proposed connection. Check the names, ages, places and relatives together. A relationship that depends on this link shares its uncertainty.
 - **Compiled history** draws on earlier researchers’ work, such as the [Lunde farm history](https://www.gamlevalebo.no/Bygdebok/34_LundeNedre/LundeNedre1.htm). Dates marked **c.** are approximate.
-- **Single-source lead** marks an extension drawn from [Berntsen’s Aas genealogy](https://vestraat.net/ettersl/aas0001.htm). Choose **Exclude single-source leads** in the directory to hide these entries from search results.
+- **Removed** counts the difference in generations between cousins. For example, a first cousin of your mother is your first cousin once removed.
+- **One source** (single-source lead) marks an extension drawn from [Berntsen’s Aas genealogy](https://vestraat.net/ettersl/aas0001.htm). Choose **Exclude unverified single-source entries** in the directory to hide these entries from search results.
 
 Digitalarkivet transcriptions can differ from the handwritten page. Where a scan is available, compare both. Some National Library of Norway books and newspapers require access through a library.
