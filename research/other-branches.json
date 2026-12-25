@@ -1,0 +1,4680 @@
+[
+  {
+    "id": 51000,
+    "n": "Julie Bordevik Christensen",
+    "pa": [],
+    "sex": "F",
+    "y": "b. 1922  ·  d. 1999",
+    "refs": [
+      "ref-901",
+      "ref-902",
+      "ref-479",
+      "ref-489"
+    ],
+    "nb": "Dødsannonsen nevner ektemannen Bjarne og barna Karl Ludvik, Liv Anne og Randi.",
+    "en": "Her death notice names her husband Bjarne and their children Karl Ludvik, Liv Anne and Randi.",
+    "partner": 10028,
+    "children": [
+      10145,
+      10146
+    ],
+    "citations": [
+      [
+        "Nordlands Framtid · 5 Oct 1999 · p. 16",
+        "references/nb/ref-901.pdf",
+        "ref-901"
+      ],
+      [
+        "Nordlands Framtid · 26 Oct 2000 · p. 12",
+        "references/nb/ref-902.pdf",
+        "ref-902"
+      ]
+    ]
+  },
+  {
+    "id": 51001,
+    "n": "Randi Christensen",
+    "pa": [
+      10028,
+      51000
+    ],
+    "sex": "F",
+    "y": "b. 1962  ·  d. 2000",
+    "refs": [
+      "ref-902",
+      "ref-901"
+    ],
+    "nb": "Annonsen om Randi oppgir Bjarne som far og Karl-Ludvik og Liv som søsken. Hun står også blant barna i morens dødsannonse.",
+    "en": "Randi’s notice identifies Bjarne as her father and Karl-Ludvik and Liv as her siblings. Her mother’s notice also lists her among the children.",
+    "citations": [
+      [
+        "Nordlands Framtid · 26 Oct 2000 · p. 12",
+        "references/nb/ref-902.pdf",
+        "ref-902"
+      ],
+      [
+        "Nordlands Framtid · 5 Oct 1999 · p. 16",
+        "references/nb/ref-901.pdf",
+        "ref-901"
+      ]
+    ]
+  },
+  {
+    "id": 51002,
+    "n": "Karl Magnus Vold Christensen",
+    "pa": [
+      10145
+    ],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-903",
+      "ref-904",
+      "ref-461",
+      "ref-901",
+      "ref-902"
+    ],
+    "nb": "Lofotposten omtaler Karl-Magnus som sønn av Karl-Ludvik. Begge står med fullt navn i samme avis året etter.",
+    "en": "Lofotposten identifies Karl-Magnus as Karl-Ludvik’s son. The same newspaper gives both full names the following year.",
+    "citations": [
+      [
+        "Lofotposten · 7 Aug 2007 · p. 10",
+        "references/nb/ref-903.pdf",
+        "ref-903"
+      ],
+      [
+        "Lofotposten · 28 Jun 2008 · p. 8",
+        "references/nb/ref-904.pdf",
+        "ref-904"
+      ],
+      [
+        "Nordlands Framtid · 5 Oct 1999 · p. 16",
+        "references/nb/ref-901.pdf",
+        "ref-901"
+      ],
+      [
+        "Nordlands Framtid · 26 Oct 2000 · p. 12",
+        "references/nb/ref-902.pdf",
+        "ref-902"
+      ]
+    ]
+  },
+  {
+    "id": 51003,
+    "n": "Kent",
+    "pa": [],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-486"
+    ],
+    "nb": "Oppført som svigerbarn ved siden av Turid i familiens dødsannonse. Etternavnet står åpent.",
+    "en": "Named as an in-law alongside Turid in the family death notice. Surname unconfirmed.",
+    "partner": 10140
+  },
+  {
+    "id": 51004,
+    "n": "Randi",
+    "pa": [],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-486"
+    ],
+    "nb": "Oppført som svigerbarn ved siden av Kjell i familiens dødsannonse. Etternavnet står åpent.",
+    "en": "Named as an in-law alongside Kjell in the family death notice. Surname unconfirmed.",
+    "partner": 10141
+  },
+  {
+    "id": 51005,
+    "n": "Geir",
+    "pa": [],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-901",
+      "ref-902"
+    ],
+    "nb": "Oppført som svigerbarn ved siden av Liv Anne i familiens dødsannonse. Etternavnet står åpent.",
+    "en": "Named as an in-law alongside Liv Anne in the family death notice. Surname unconfirmed.",
+    "partner": 10146,
+    "citations": [
+      [
+        "Nordlands Framtid · 5 Oct 1999 · p. 16",
+        "references/nb/ref-901.pdf",
+        "ref-901"
+      ],
+      [
+        "Nordlands Framtid · 26 Oct 2000 · p. 12",
+        "references/nb/ref-902.pdf",
+        "ref-902"
+      ]
+    ]
+  },
+  {
+    "id": 51006,
+    "n": "Wiggo",
+    "pa": [],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-479",
+      "ref-489"
+    ],
+    "nb": "Oppført som svigerbarn ved siden av Reidun i familiens dødsannonse. Etternavnet står åpent.",
+    "en": "Named as an in-law alongside Reidun in the family death notice. Surname unconfirmed.",
+    "partner": 10029
+  },
+  {
+    "id": 51007,
+    "n": "Aslaug Amalie Hansen",
+    "pa": [
+      26,
+      27
+    ],
+    "sex": "F",
+    "y": "b. 1909",
+    "refs": [
+      "ref-905",
+      "ref-099",
+      "ref-906"
+    ],
+    "nb": "Lillesøster til Konstanse. I 1920 er hun ført som Aslaug Amalie Rovik, pleiedatter. Fødselsdatoen er den samme som ved dåpen.",
+    "en": "Konstanse’s younger sister. The 1920 census lists Aslaug Amalie Rovik as a foster daughter with the same birth date as in her baptism record.",
+    "citations": [
+      [
+        "Aslaug Amalie · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003384257.html",
+        "ref-905"
+      ],
+      [
+        "002 Anna Bolete Katrine Nikolaisen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000681.html",
+        "ref-906"
+      ]
+    ]
+  },
+  {
+    "id": 51008,
+    "n": "Anna Bolette Kathrine Johansen",
+    "pa": [
+      54,
+      55
+    ],
+    "sex": "F",
+    "y": "b. 1891",
+    "refs": [
+      "ref-907",
+      "ref-099",
+      "ref-908"
+    ],
+    "nb": "Søster til Beret Kristine. I 1910 er hun tjenestepike og bor hos foreldrene. Ved vielsen i 1912 er navnet skrevet Anna Bolette Katrine Johansen.",
+    "en": "Beret Kristine’s sister. She lived with her parents and worked as a domestic servant in 1910. At her 1912 wedding her name was recorded as Anna Bolette Katrine Johansen.",
+    "citations": [
+      [
+        "Anna Bolette Kathrine · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003392868.html",
+        "ref-907"
+      ],
+      [
+        "Anna Bolette Katrine Johansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844021.html",
+        "ref-908"
+      ]
+    ]
+  },
+  {
+    "id": 51009,
+    "n": "Evine Johanna Vold Kristensen",
+    "pa": [
+      54,
+      55
+    ],
+    "sex": "F",
+    "y": "b. 1897",
+    "refs": [
+      "ref-909",
+      "ref-099",
+      "ref-910"
+    ],
+    "nb": "Søster til Beret Kristine. Hun står som Evine Johansen i 1910 og med fullt navn ved vielsen første juledag 1919.",
+    "en": "Beret Kristine’s sister. Listed as Evine Johansen in 1910 and under her full name at her wedding on Christmas Day 1919.",
+    "citations": [
+      [
+        "Evine Johanna Vold · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394077.html",
+        "ref-909"
+      ],
+      [
+        "Evine Johanna Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844169.html",
+        "ref-910"
+      ]
+    ]
+  },
+  {
+    "id": 51010,
+    "n": "Marianna Johansen",
+    "pa": [
+      54,
+      55
+    ],
+    "sex": "F",
+    "y": "b. 1903",
+    "refs": [
+      "ref-099",
+      "ref-363"
+    ],
+    "nb": "Yngst av de tre døtrene som bodde hos Johan og Kirsten på Sørland i 1910.",
+    "en": "Youngest of the three daughters living with Johan and Kirsten at Sørland in 1910."
+  },
+  {
+    "id": 51011,
+    "n": "Andor Bernhard Nikolaisen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1891",
+    "refs": [
+      "ref-908",
+      "ref-906"
+    ],
+    "nb": "Gift med Anna Bolette Katrine Johansen i 1912.",
+    "en": "Married Anna Bolette Katrine Johansen in 1912.",
+    "partner": 51008,
+    "citations": [
+      [
+        "Anna Bolette Katrine Johansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844021.html",
+        "ref-908"
+      ],
+      [
+        "002 Anna Bolete Katrine Nikolaisen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000681.html",
+        "ref-906"
+      ]
+    ]
+  },
+  {
+    "id": 51012,
+    "n": "Alfred Frithjof Bek Nikolaisen",
+    "pa": [
+      51011,
+      51008
+    ],
+    "sex": "M",
+    "y": "b. 1913",
+    "refs": [
+      "ref-906"
+    ],
+    "nb": "Sønn av Andor og Anna i folketellingen på Værøy i 1920.",
+    "en": "Son of Andor and Anna in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Anna Bolete Katrine Nikolaisen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000681.html",
+        "ref-906"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-906"
+      }
+    ]
+  },
+  {
+    "id": 51013,
+    "n": "Aagot Amalie Nikolaisen",
+    "pa": [
+      51011,
+      51008
+    ],
+    "sex": "F",
+    "y": "b. 1915",
+    "refs": [
+      "ref-906",
+      "ref-911"
+    ],
+    "nb": "Datter av Andor og Anna i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Andor and Anna in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Anna Bolete Katrine Nikolaisen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000681.html",
+        "ref-906"
+      ],
+      [
+        "Anna Bolette Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266061.html",
+        "ref-911"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-906"
+      }
+    ]
+  },
+  {
+    "id": 51014,
+    "n": "Johan Kristian Nikolaisen",
+    "pa": [
+      51011,
+      51008
+    ],
+    "sex": "M",
+    "y": "b. 1920",
+    "refs": [
+      "ref-906"
+    ],
+    "nb": "Sønn av Andor og Anna i folketellingen på Værøy i 1920.",
+    "en": "Son of Andor and Anna in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Anna Bolete Katrine Nikolaisen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000681.html",
+        "ref-906"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-906"
+      }
+    ]
+  },
+  {
+    "id": 51015,
+    "n": "Johan Edvard",
+    "pa": [
+      51011,
+      51008
+    ],
+    "sex": "M",
+    "y": "b. 1918",
+    "refs": [
+      "ref-912"
+    ],
+    "nb": "Johan Edvard er ført som barn av Andor Bernhard Nikolaisen og Anna Bolette Kristensen i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Johan Edvard as the child of Andor Bernhard Nikolaisen and Anna Bolette Kristensen.",
+    "citations": [
+      [
+        "Anna Bolette f. Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266424.html",
+        "ref-912"
+      ]
+    ]
+  },
+  {
+    "id": 51016,
+    "n": "Jacob Lauritz Jacobsen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1898",
+    "refs": [
+      "ref-910",
+      "ref-913"
+    ],
+    "nb": "Gift med Evine Johanna Vold Kristensen i 1919.",
+    "en": "Married Evine Johanna Vold Kristensen in 1919.",
+    "partner": 51009,
+    "citations": [
+      [
+        "Evine Johanna Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844169.html",
+        "ref-910"
+      ],
+      [
+        "009 Evine Johanna Vold Jakobssen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000701.html",
+        "ref-913"
+      ]
+    ]
+  },
+  {
+    "id": 51017,
+    "n": "Konstanse Johanna Jakobsen",
+    "pa": [
+      51016,
+      51009
+    ],
+    "sex": "F",
+    "y": "b. 1920",
+    "refs": [
+      "ref-913",
+      "ref-914"
+    ],
+    "nb": "Datter av Jakob og Evine i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Jakob and Evine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "009 Evine Johanna Vold Jakobssen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000701.html",
+        "ref-913"
+      ],
+      [
+        "Evine Johanna Vold f. Christensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266604.html",
+        "ref-914"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-913"
+      }
+    ]
+  },
+  {
+    "id": 51018,
+    "n": "Einar",
+    "pa": [
+      51016,
+      51009
+    ],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-915"
+    ],
+    "nb": "Einar er ført som barn av Jakob Jakobsen og Evine Johanna Vold i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Einar as the child of Jakob Jakobsen and Evine Johanna Vold.",
+    "citations": [
+      [
+        "Evine Johanna Vold f. Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266751.html",
+        "ref-915"
+      ]
+    ]
+  },
+  {
+    "id": 51019,
+    "n": "Hanna Jensine",
+    "pa": [
+      51016,
+      51009
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-916"
+    ],
+    "nb": "Hanna Jensine er ført som barn av Jakob Jakobsen og Evine Johanna Vold i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Hanna Jensine as the child of Jakob Jakobsen and Evine Johanna Vold.",
+    "citations": [
+      [
+        "Evine Johanna Vold Jakobsen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266913.html",
+        "ref-916"
+      ]
+    ]
+  },
+  {
+    "id": 51020,
+    "n": "Kristian Marius Vold Kristensen",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "M",
+    "y": "b. 1895",
+    "refs": [
+      "ref-171",
+      "ref-917",
+      "ref-918"
+    ],
+    "nb": "Storebror til Karl Johan. Både han og broren fisket med motorbåt i 1920.",
+    "en": "Karl Johan’s older brother. Both brothers fished from motorboats in 1920.",
+    "citations": [
+      [
+        "Kristian Marius Vold · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003393567.html",
+        "ref-917"
+      ],
+      [
+        "Kristian Marius Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844260.html",
+        "ref-918"
+      ]
+    ]
+  },
+  {
+    "id": 51021,
+    "n": "Hilda Evine Kristine Westerman",
+    "pa": [],
+    "sex": "F",
+    "y": "b. 1892",
+    "refs": [
+      "ref-918"
+    ],
+    "nb": "Gift med Kristian Marius Vold Kristensen i 1924.",
+    "en": "Married Kristian Marius Vold Kristensen in 1924.",
+    "partner": 51020,
+    "citations": [
+      [
+        "Kristian Marius Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844260.html",
+        "ref-918"
+      ]
+    ]
+  },
+  {
+    "id": 51022,
+    "n": "Laura Nikoline Vold Andreassen",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "F",
+    "y": "b. 1896",
+    "refs": [
+      "ref-919",
+      "ref-920",
+      "ref-921",
+      "ref-067"
+    ],
+    "nb": "Datter av Ludvig og Nanna. Hun er nevnt ved vielsen som Laura Nikoline Vold Kristensen og i 1920 som Laura Nikoline Andreassen.",
+    "en": "Daughter of Ludvig and Nanna. Named as Laura Nikoline Vold Kristensen at her wedding and Laura Nikoline Andreassen in 1920.",
+    "citations": [
+      [
+        "Laura Nikoline Vold · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003393881.html",
+        "ref-919"
+      ],
+      [
+        "Laura Nikoline Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844049.html",
+        "ref-920"
+      ],
+      [
+        "009 Laura Nikoline Andreassen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000574.html",
+        "ref-921"
+      ]
+    ]
+  },
+  {
+    "id": 51023,
+    "n": "Ole Astrup Andreassen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1896",
+    "refs": [
+      "ref-920",
+      "ref-921"
+    ],
+    "nb": "Gift med Laura Nikoline Vold Kristensen i 1915.",
+    "en": "Married Laura Nikoline Vold Kristensen in 1915.",
+    "partner": 51022,
+    "citations": [
+      [
+        "Laura Nikoline Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844049.html",
+        "ref-920"
+      ],
+      [
+        "009 Laura Nikoline Andreassen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000574.html",
+        "ref-921"
+      ]
+    ]
+  },
+  {
+    "id": 51024,
+    "n": "Bjarne Vollert Andreassen",
+    "pa": [
+      51023,
+      51022
+    ],
+    "sex": "M",
+    "y": "b. 1916",
+    "refs": [
+      "ref-921",
+      "ref-922"
+    ],
+    "nb": "Sønn av Ole Astrup og Laura Nikoline i folketellingen på Værøy i 1920.",
+    "en": "Son of Ole Astrup and Laura Nikoline in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "009 Laura Nikoline Andreassen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000574.html",
+        "ref-921"
+      ],
+      [
+        "Laura Nikoline f. Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266187.html",
+        "ref-922"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-921"
+      }
+    ]
+  },
+  {
+    "id": 51025,
+    "n": "Axel Leif Andreassen",
+    "pa": [
+      51023,
+      51022
+    ],
+    "sex": "M",
+    "y": "b. 1918",
+    "refs": [
+      "ref-921",
+      "ref-923"
+    ],
+    "nb": "Sønn av Ole Astrup og Laura Nikoline i folketellingen på Værøy i 1920.",
+    "en": "Son of Ole Astrup and Laura Nikoline in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "009 Laura Nikoline Andreassen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000574.html",
+        "ref-921"
+      ],
+      [
+        "Laura Nikoline f. Christensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266391.html",
+        "ref-923"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-921"
+      }
+    ]
+  },
+  {
+    "id": 51026,
+    "n": "Bernhart Andreassen",
+    "pa": [
+      51023,
+      51022
+    ],
+    "sex": "M",
+    "y": "b. 1919",
+    "refs": [
+      "ref-921",
+      "ref-924"
+    ],
+    "nb": "Sønn av Ole Astrup og Laura Nikoline i folketellingen på Værøy i 1920.",
+    "en": "Son of Ole Astrup and Laura Nikoline in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "009 Laura Nikoline Andreassen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000574.html",
+        "ref-921"
+      ],
+      [
+        "Laura Nikoline Vold Christensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266526.html",
+        "ref-924"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-921"
+      }
+    ]
+  },
+  {
+    "id": 51027,
+    "n": "Nancy Johanna",
+    "pa": [
+      51023,
+      51022
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-925"
+    ],
+    "nb": "Nancy Johanna er ført som barn av Ole Astrup Andreassen og Laura Nikoline Kristensen i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Nancy Johanna as the child of Ole Astrup Andreassen and Laura Nikoline Kristensen.",
+    "citations": [
+      [
+        "Laura Nikoline f. Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266742.html",
+        "ref-925"
+      ]
+    ]
+  },
+  {
+    "id": 51028,
+    "n": "Aase Andreassen",
+    "pa": [
+      51023,
+      51022
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-926"
+    ],
+    "nb": "Aase Andreassen er ført som barn av Ole Astrup Andreassen og Laura Nikoline Kristensen i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Aase Andreassen as the child of Ole Astrup Andreassen and Laura Nikoline Kristensen.",
+    "citations": [
+      [
+        "Laura Andreassen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266871.html",
+        "ref-926"
+      ]
+    ]
+  },
+  {
+    "id": 51029,
+    "n": "Birger Konrad Vold Kristensen",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "M",
+    "y": "b. 1898",
+    "refs": [
+      "ref-171",
+      "ref-927"
+    ],
+    "nb": "Bror til Karl Johan. Dåpsboka og folketellingen i 1920 oppgir samme fødselsdato.",
+    "en": "Karl Johan’s brother. His birth date agrees in the baptism register and the 1920 census.",
+    "citations": [
+      [
+        "Birger Konrad Vold · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394108.html",
+        "ref-927"
+      ]
+    ]
+  },
+  {
+    "id": 51030,
+    "n": "Dagny Oline Vold Christensen",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "F",
+    "y": "b. 1900",
+    "refs": [
+      "ref-928",
+      "ref-929",
+      "ref-171",
+      "ref-930"
+    ],
+    "nb": "Søster til Karl Johan. Hun bodde sammen med familien i 1910 og hadde egen husholdning på Spælen i 1920.",
+    "en": "Karl Johan’s sister. She lived with her family in 1910 and had her own household at Spælen in 1920.",
+    "citations": [
+      [
+        "Dagny Oline Vold · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394565.html",
+        "ref-928"
+      ],
+      [
+        "Dagny Oline Vold Christensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844173.html",
+        "ref-929"
+      ],
+      [
+        "006 Dagny Ludvigsen · Folketelling 1910 for 1857 Værøy herred",
+        "references/da/pf01036933000292.html",
+        "ref-930"
+      ]
+    ]
+  },
+  {
+    "id": 51031,
+    "n": "Arne Jarl Kristiansen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1899",
+    "refs": [
+      "ref-929",
+      "ref-171"
+    ],
+    "nb": "Gift med Dagny Oline Vold Christensen i 1920.",
+    "en": "Married Dagny Oline Vold Christensen in 1920.",
+    "partner": 51030,
+    "citations": [
+      [
+        "Dagny Oline Vold Christensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844173.html",
+        "ref-929"
+      ]
+    ]
+  },
+  {
+    "id": 51032,
+    "n": "Lockert",
+    "pa": [
+      51031,
+      51030
+    ],
+    "sex": "M",
+    "y": "b. 1920",
+    "refs": [
+      "ref-931",
+      "ref-171"
+    ],
+    "nb": "Gutten står uten fornavn i tellingen på Spælen. I kirkeboka fra året etter står det Lockert og begge foreldrenes navn.",
+    "en": "The boy has no given name in the Spælen census. The following year’s baptism register gives the name Lockert and identifies both parents.",
+    "citations": [
+      [
+        "Dagny Oline Vold f. Christensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266622.html",
+        "ref-931"
+      ]
+    ]
+  },
+  {
+    "id": 51033,
+    "n": "Lilly Elida",
+    "pa": [
+      51031,
+      51030
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-932"
+    ],
+    "nb": "Lilly Elida er ført som barn av Arne Kristiansen og Dagny Kristiansen i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Lilly Elida as the child of Arne Kristiansen and Dagny Kristiansen.",
+    "citations": [
+      [
+        "Dagny Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266916.html",
+        "ref-932"
+      ]
+    ]
+  },
+  {
+    "id": 51034,
+    "n": "Sverre Petter",
+    "pa": [
+      51031,
+      51030
+    ],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-933"
+    ],
+    "nb": "Sverre Petter er ført som barn av Arne Kristiansen og Dagny Kristiansen i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Sverre Petter as the child of Arne Kristiansen and Dagny Kristiansen.",
+    "citations": [
+      [
+        "Dagny Oline Vold · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024267039.html",
+        "ref-933"
+      ]
+    ]
+  },
+  {
+    "id": 51035,
+    "n": "Nordal Henry Vold Kristensen",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "M",
+    "y": "b. 1906",
+    "refs": [
+      "ref-934",
+      "ref-171",
+      "ref-935"
+    ],
+    "nb": "Bror til Karl Johan. I folketellingen i 1920 står det Nordahl Hendry. Kirkeboka gir fornavnene Nordal Henry.",
+    "en": "Karl Johan’s brother. The 1920 census reads Nordahl Hendry. The parish register gives his names as Nordal Henry.",
+    "citations": [
+      [
+        "Nordal Henry Vold · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003383322.html",
+        "ref-934"
+      ],
+      [
+        "Nordal Henry Voll Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844360.html",
+        "ref-935"
+      ]
+    ]
+  },
+  {
+    "id": 51036,
+    "n": "Anna Oline Jakobsen",
+    "pa": [],
+    "sex": "F",
+    "y": "b. 1905",
+    "refs": [
+      "ref-935"
+    ],
+    "nb": "Gift med Nordal Henry Voll Kristensen i 1928.",
+    "en": "Married Nordal Henry Voll Kristensen in 1928.",
+    "partner": 51035,
+    "citations": [
+      [
+        "Nordal Henry Voll Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844360.html",
+        "ref-935"
+      ]
+    ]
+  },
+  {
+    "id": 51037,
+    "n": "Johan Ingberg Vold Kristensen",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "M",
+    "y": "b. 1911",
+    "refs": [
+      "ref-171",
+      "ref-936",
+      "ref-937"
+    ],
+    "nb": "Bror til Karl Johan. Faren Ludvig står i dåpsboka og er også nevnt da Johan Ingberg giftet seg i 1931.",
+    "en": "Karl Johan’s brother. His father Ludvig is named at his baptism and at Johan Ingberg’s wedding in 1931.",
+    "citations": [
+      [
+        "Johan Ingberg Vold · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265660.html",
+        "ref-936"
+      ],
+      [
+        "Johan Ingberg Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844461.html",
+        "ref-937"
+      ]
+    ]
+  },
+  {
+    "id": 51038,
+    "n": "Mary Elide Vold Kristensen",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "F",
+    "y": "b. 1913",
+    "refs": [
+      "ref-171",
+      "ref-938"
+    ],
+    "nb": "Søster til Karl Johan. Dåpsboka har Elide, mens folketellingen i 1920 har Elida.",
+    "en": "Karl Johan’s sister. Her middle name is Elide at her baptism and Elida in the 1920 census.",
+    "citations": [
+      [
+        "Mary Elide Vold · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265909.html",
+        "ref-938"
+      ]
+    ]
+  },
+  {
+    "id": 51039,
+    "n": "Nanna Louise",
+    "pa": [
+      24,
+      25
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-939"
+    ],
+    "nb": "Foreldrene er oppført som Johannes Ludvig Markus Christensen og Nanna Indianne, født Olsen. Kirkeboka har Louise som andre fornavn.",
+    "en": "Her parents are recorded as Johannes Ludvig Markus Christensen and Nanna Indianne, née Olsen. The parish register gives Louise as her second name.",
+    "citations": [
+      [
+        "Nanna Louise · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266677.html",
+        "ref-939"
+      ]
+    ]
+  },
+  {
+    "id": 51040,
+    "n": "Nils Eriksen",
+    "pa": [],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-367",
+      "ref-940"
+    ],
+    "nb": "Gift med Ingeborg Marthe Evensdatter i 1856.",
+    "en": "Married Ingeborg Marthe Evensdatter in 1856.",
+    "partner": 103,
+    "citations": [
+      [
+        "003 Nikolai Hardi · Folketelling 1875 for 1857P Værøy prestegjeld",
+        "references/da/pf01052433000166.html",
+        "ref-940"
+      ]
+    ]
+  },
+  {
+    "id": 51041,
+    "n": "Johan Bertrand Eriksen",
+    "pa": [
+      51040,
+      103
+    ],
+    "sex": "M",
+    "y": "b. 1868",
+    "refs": [
+      "ref-941",
+      "ref-942",
+      "ref-137",
+      "ref-610",
+      "ref-943",
+      "ref-940"
+    ],
+    "nb": "Sønn av Ingeborg og hennes andre mann, Nils Eriksen. Han giftet seg med Christine Birgitte 13. juni 1888. Vielsen oppgir 1866 som hennes fødselsår, mens dåpen og tellingen i 1920 har 1865.",
+    "en": "Son of Ingeborg and her second husband, Nils Eriksen. He married Christine Birgitte on 13 June 1888. Her birth year is 1866 in the marriage entry and 1865 in both her baptism record and the 1920 census.",
+    "partner": 24002,
+    "citations": [
+      [
+        "Johan Bertrand · Ministerialbok for Værøy prestegjeld 1846-1879 (1857P)",
+        "references/da/pd00000003013184.html",
+        "ref-941"
+      ],
+      [
+        "Johan Bertrand Eriksen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622326.html",
+        "ref-942"
+      ],
+      [
+        "001 Johan Bertran Eriksen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000291.html",
+        "ref-943"
+      ],
+      [
+        "003 Nikolai Hardi · Folketelling 1875 for 1857P Værøy prestegjeld",
+        "references/da/pf01052433000166.html",
+        "ref-940"
+      ]
+    ]
+  },
+  {
+    "id": 51042,
+    "n": "Nordahl Eriksen",
+    "pa": [
+      51040,
+      103
+    ],
+    "sex": "M",
+    "y": "b. 1859",
+    "refs": [
+      "ref-940"
+    ],
+    "nb": "Sønn i husholdningen til Nils og Ingeborg i 1875. Halvbroren Nikolai Hardi er ført som sønn av husmoren.",
+    "en": "Listed as a son in the household of Nils and Ingeborg in 1875. His half-brother Nikolai Hardi is identified as the wife’s son.",
+    "citations": [
+      [
+        "003 Nikolai Hardi · Folketelling 1875 for 1857P Værøy prestegjeld",
+        "references/da/pf01052433000166.html",
+        "ref-940"
+      ]
+    ]
+  },
+  {
+    "id": 51043,
+    "n": "Nils Ingmar Eriksen",
+    "pa": [
+      51041,
+      24002
+    ],
+    "sex": "M",
+    "y": "b. 1899",
+    "refs": [
+      "ref-943",
+      "ref-944"
+    ],
+    "nb": "Sønn av Johan Bertrand og Christine Birgitte i folketellingen på Værøy i 1920.",
+    "en": "Son of Johan Bertrand and Christine Birgitte in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Johan Bertran Eriksen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000291.html",
+        "ref-943"
+      ],
+      [
+        "Johan Bertrand Eriksen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394328.html",
+        "ref-944"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-943"
+      }
+    ]
+  },
+  {
+    "id": 51044,
+    "n": "Gunnar Johan Eriksen",
+    "pa": [
+      51041,
+      24002
+    ],
+    "sex": "M",
+    "y": "b. 1901",
+    "refs": [
+      "ref-943",
+      "ref-945"
+    ],
+    "nb": "Sønn av Johan Bertrand og Christine Birgitte i folketellingen på Værøy i 1920.",
+    "en": "Son of Johan Bertrand and Christine Birgitte in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Johan Bertran Eriksen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000291.html",
+        "ref-943"
+      ],
+      [
+        "Johan Bertrand Eriksen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394647.html",
+        "ref-945"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-943"
+      }
+    ]
+  },
+  {
+    "id": 51045,
+    "n": "Bergliot Eriksen",
+    "pa": [
+      51041,
+      24002
+    ],
+    "sex": "F",
+    "y": "b. 1906",
+    "refs": [
+      "ref-943"
+    ],
+    "nb": "Datter av Johan Bertrand og Christine Birgitte i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Johan Bertrand and Christine Birgitte in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Johan Bertran Eriksen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000291.html",
+        "ref-943"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-943"
+      }
+    ]
+  },
+  {
+    "id": 51046,
+    "n": "Evine Vold",
+    "pa": [
+      51041,
+      24002
+    ],
+    "sex": "F",
+    "y": "b. 1896",
+    "refs": [
+      "ref-946"
+    ],
+    "nb": "Evine Vold er ført som barn av Johan Bertrand Eriksen og Kristine Birgitte i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Evine Vold as the child of Johan Bertrand Eriksen and Kristine Birgitte.",
+    "citations": [
+      [
+        "Johan bertrand Eriksen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003393855.html",
+        "ref-946"
+      ]
+    ]
+  },
+  {
+    "id": 51047,
+    "n": "Bjarne Kristofer Vold",
+    "pa": [
+      51041,
+      24002
+    ],
+    "sex": "M",
+    "y": "b. 1901",
+    "refs": [
+      "ref-947"
+    ],
+    "nb": "Bjarne Kristofer Vold er ført som barn av Johan Bertrand Eriksen og Kristine Birgitte i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Bjarne Kristofer Vold as the child of Johan Bertrand Eriksen and Kristine Birgitte.",
+    "citations": [
+      [
+        "Johan Bertrand Eriksen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394628.html",
+        "ref-947"
+      ]
+    ]
+  },
+  {
+    "id": 51048,
+    "n": "Julie Berntine Eriksen",
+    "pa": [
+      51041,
+      24002
+    ],
+    "sex": "F",
+    "y": "b. 1889",
+    "refs": [
+      "ref-137",
+      "ref-948",
+      "ref-949",
+      "ref-950"
+    ],
+    "nb": "Julie Berntine bodde sammen med foreldrene og farmoren Ingeborg i 1891. I 1920 står hun som Julie Berntine Olausen.",
+    "en": "Julie Berntine shared a home with her parents and paternal grandmother Ingeborg in 1891. She appears as Julie Berntine Olausen in 1920.",
+    "citations": [
+      [
+        "Julie Berntine · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003392180.html",
+        "ref-948"
+      ],
+      [
+        "Julie Berntine Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pv00000000221470.html",
+        "ref-949"
+      ],
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ]
+    ]
+  },
+  {
+    "id": 51049,
+    "n": "Peder Hilmar Olausen",
+    "pa": [],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-949",
+      "ref-950"
+    ],
+    "nb": "Gift med Julie Berntine Eriksen i 1910.",
+    "en": "Married Julie Berntine Eriksen in 1910.",
+    "partner": 51048,
+    "citations": [
+      [
+        "Julie Berntine Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pv00000000221470.html",
+        "ref-949"
+      ],
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ]
+    ]
+  },
+  {
+    "id": 51050,
+    "n": "Hjørdis Kristine Olausen",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "F",
+    "y": "b. 1912",
+    "refs": [
+      "ref-950",
+      "ref-951"
+    ],
+    "nb": "Datter av Peder Hilmar og Julie Berntine i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Peder Hilmar and Julie Berntine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ],
+      [
+        "Julie Berntine Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265734.html",
+        "ref-951"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-950"
+      }
+    ]
+  },
+  {
+    "id": 51051,
+    "n": "Petra Henriette Olausen",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "F",
+    "y": "b. 1913",
+    "refs": [
+      "ref-950",
+      "ref-952"
+    ],
+    "nb": "Datter av Peder Hilmar og Julie Berntine i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Peder Hilmar and Julie Berntine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ],
+      [
+        "Julie Berntine Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265869.html",
+        "ref-952"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-950"
+      }
+    ]
+  },
+  {
+    "id": 51052,
+    "n": "Anna Lovise Nikoline Olausen",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "F",
+    "y": "b. 1914",
+    "refs": [
+      "ref-950",
+      "ref-953"
+    ],
+    "nb": "Datter av Peder Hilmar og Julie Berntine i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Peder Hilmar and Julie Berntine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ],
+      [
+        "Julie Berntine f. Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265977.html",
+        "ref-953"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-950"
+      }
+    ]
+  },
+  {
+    "id": 51053,
+    "n": "Bjarne Olausen",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "M",
+    "y": "b. 1916",
+    "refs": [
+      "ref-950",
+      "ref-954"
+    ],
+    "nb": "Sønn av Peder Hilmar og Julie Berntine i folketellingen på Værøy i 1920.",
+    "en": "Son of Peder Hilmar and Julie Berntine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ],
+      [
+        "Julie Berntine Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266151.html",
+        "ref-954"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-950"
+      }
+    ]
+  },
+  {
+    "id": 51054,
+    "n": "Pareli Johan Olausen",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "M",
+    "y": "b. 1918",
+    "refs": [
+      "ref-950"
+    ],
+    "nb": "Sønn av Peder Hilmar og Julie Berntine i folketellingen på Værøy i 1920.",
+    "en": "Son of Peder Hilmar and Julie Berntine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-950"
+      }
+    ]
+  },
+  {
+    "id": 51055,
+    "n": "Ingeborg Marta Olausen",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "F",
+    "y": "b. 1919",
+    "refs": [
+      "ref-950",
+      "ref-955"
+    ],
+    "nb": "Datter av Peder Hilmar og Julie Berntine i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Peder Hilmar and Julie Berntine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ],
+      [
+        "Julie Berntine Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266493.html",
+        "ref-955"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-950"
+      }
+    ]
+  },
+  {
+    "id": 51056,
+    "n": "Bolette Oline Olausen",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "F",
+    "y": "b. 1920",
+    "refs": [
+      "ref-950"
+    ],
+    "nb": "Datter av Peder Hilmar og Julie Berntine i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Peder Hilmar and Julie Berntine in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Julie Berntine Olausen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000234.html",
+        "ref-950"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-950"
+      }
+    ]
+  },
+  {
+    "id": 51057,
+    "n": "Olivia Lund",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "F",
+    "y": "b. 1910",
+    "refs": [
+      "ref-956"
+    ],
+    "nb": "Olivia Lund er ført som barn av Peder Olausen og Julie i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Olivia Lund as the child of Peder Olausen and Julie.",
+    "citations": [
+      [
+        "Julie Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265587.html",
+        "ref-956"
+      ]
+    ]
+  },
+  {
+    "id": 51058,
+    "n": "Asbjørn",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-957"
+    ],
+    "nb": "Asbjørn er ført som barn av Peder Olausen og Julie i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Asbjørn as the child of Peder Olausen and Julie.",
+    "citations": [
+      [
+        "Julie Bernthine f. Eriksen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266712.html",
+        "ref-957"
+      ]
+    ]
+  },
+  {
+    "id": 51059,
+    "n": "Charles",
+    "pa": [
+      51049,
+      51048
+    ],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-958"
+    ],
+    "nb": "Charles er ført som barn av Peder Olausen og Julie i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Charles as the child of Peder Olausen and Julie.",
+    "citations": [
+      [
+        "Julie · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266796.html",
+        "ref-958"
+      ]
+    ]
+  },
+  {
+    "id": 51060,
+    "n": "Christine Alette Johanne Arntsen",
+    "pa": [],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-959",
+      "ref-960",
+      "ref-940"
+    ],
+    "nb": "Gift med Nicolai Edvard Hardi i 1877.",
+    "en": "Married Nicolai Edvard Hardi in 1877.",
+    "partner": 20429,
+    "citations": [
+      [
+        "Nicolai Edvard Hardi · Ministerialbok for Værøy prestegjeld 1846-1879 (1857P)",
+        "references/da/pv00000001045135.html",
+        "ref-959"
+      ],
+      [
+        "001 Nicolai Hardi · Folketelling 1900 for 1857 Værøy herred",
+        "references/da/pf01037535000338.html",
+        "ref-960"
+      ],
+      [
+        "003 Nikolai Hardi · Folketelling 1875 for 1857P Værøy prestegjeld",
+        "references/da/pf01052433000166.html",
+        "ref-940"
+      ]
+    ]
+  },
+  {
+    "id": 51061,
+    "n": "Adolf Konrad Hardi",
+    "pa": [
+      20429,
+      51060
+    ],
+    "sex": "M",
+    "y": "b. 1880",
+    "refs": [
+      "ref-961",
+      "ref-960",
+      "ref-962",
+      "ref-137"
+    ],
+    "nb": "Konrad Nicolaisen i 1900 og Adolf Konrad Hardy i 1920. I 1891 står en Konrad Adolf Hardi, født samme år, som pleiesønn hos Johan Bertrand Eriksen.",
+    "en": "Listed as Konrad Nicolaisen in 1900 and Adolf Konrad Hardy in 1920. In 1891 a Konrad Adolf Hardi of the same birth year appears as a foster son in Johan Bertrand Eriksen’s home.",
+    "citations": [
+      [
+        "Adolf Konrad · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003390144.html",
+        "ref-961"
+      ],
+      [
+        "001 Nicolai Hardi · Folketelling 1900 for 1857 Værøy herred",
+        "references/da/pf01037535000338.html",
+        "ref-960"
+      ],
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ]
+    ]
+  },
+  {
+    "id": 51062,
+    "n": "Einar Nicolaisen",
+    "pa": [
+      20429,
+      51060
+    ],
+    "sex": "M",
+    "y": "b. 1878",
+    "refs": [
+      "ref-960"
+    ],
+    "nb": "Sønn av Nicolai og Kristine i folketellingen på Værøy i 1900.",
+    "en": "Son of Nicolai and Kristine in the 1900 census of Værøy.",
+    "citations": [
+      [
+        "001 Nicolai Hardi · Folketelling 1900 for 1857 Værøy herred",
+        "references/da/pf01037535000338.html",
+        "ref-960"
+      ]
+    ]
+  },
+  {
+    "id": 51063,
+    "n": "Nordahl Nicolaisen",
+    "pa": [
+      20429,
+      51060
+    ],
+    "sex": "M",
+    "y": "b. 1883",
+    "refs": [
+      "ref-960"
+    ],
+    "nb": "Sønn av Nicolai og Kristine i folketellingen på Værøy i 1900.",
+    "en": "Son of Nicolai and Kristine in the 1900 census of Værøy.",
+    "citations": [
+      [
+        "001 Nicolai Hardi · Folketelling 1900 for 1857 Værøy herred",
+        "references/da/pf01037535000338.html",
+        "ref-960"
+      ]
+    ]
+  },
+  {
+    "id": 51064,
+    "n": "Ingebor Nicolaisen",
+    "pa": [
+      20429,
+      51060
+    ],
+    "sex": "F",
+    "y": "b. 1885",
+    "refs": [
+      "ref-960"
+    ],
+    "nb": "Datter av Nicolai og Kristine i folketellingen på Værøy i 1900.",
+    "en": "Daughter of Nicolai and Kristine in the 1900 census of Værøy.",
+    "citations": [
+      [
+        "001 Nicolai Hardi · Folketelling 1900 for 1857 Værøy herred",
+        "references/da/pf01037535000338.html",
+        "ref-960"
+      ]
+    ]
+  },
+  {
+    "id": 51065,
+    "n": "Anna Marie Kristine Nicolaisen",
+    "pa": [
+      20429,
+      51060
+    ],
+    "sex": "F",
+    "y": "b. 1890",
+    "refs": [
+      "ref-960",
+      "ref-963"
+    ],
+    "nb": "Datter av Nicolai og Kristine i folketellingen på Værøy i 1900.",
+    "en": "Daughter of Nicolai and Kristine in the 1900 census of Værøy.",
+    "citations": [
+      [
+        "001 Nicolai Hardi · Folketelling 1900 for 1857 Værøy herred",
+        "references/da/pf01037535000338.html",
+        "ref-960"
+      ],
+      [
+        "Nikolai Edvard Hardi · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003392590.html",
+        "ref-963"
+      ]
+    ]
+  },
+  {
+    "id": 51066,
+    "n": "Anna Nikoline",
+    "pa": [
+      20429,
+      51060
+    ],
+    "sex": "F",
+    "y": "b. 1889",
+    "refs": [
+      "ref-964"
+    ],
+    "nb": "Anna Nikoline er ført som barn av Nikolai Edvard Hardi og Kristine Alette Arntsen i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Anna Nikoline as the child of Nikolai Edvard Hardi and Kristine Alette Arntsen.",
+    "citations": [
+      [
+        "Nikolai Edvard Hardi · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003392207.html",
+        "ref-964"
+      ]
+    ]
+  },
+  {
+    "id": 51067,
+    "n": "Sagda Martine Andrea Olausdatter",
+    "pa": [],
+    "sex": "F",
+    "y": "b. 1876",
+    "refs": [
+      "ref-965",
+      "ref-962",
+      "ref-966"
+    ],
+    "nb": "I dåpsboka for sønnen Ingolf står hun som Olausdatter. Familien brukte Hardi i 1910 og Hardy i 1920.",
+    "en": "She is listed as Olausdatter at her son Ingolf’s baptism. The family name appears as Hardi in 1910 and Hardy in 1920.",
+    "partner": 51061,
+    "citations": [
+      [
+        "Adolf Konrad Hardi · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394751.html",
+        "ref-965"
+      ],
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ],
+      [
+        "001 Konrad Hardi · Folketelling 1910 for 1857 Værøy herred",
+        "references/da/pf01036933000368.html",
+        "ref-966"
+      ]
+    ]
+  },
+  {
+    "id": 51068,
+    "n": "Konstanse Alise Hardi",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "F",
+    "y": "b. 1911",
+    "refs": [
+      "ref-967",
+      "ref-962",
+      "ref-937"
+    ],
+    "nb": "Konstance Alice ved dåpen. Hun giftet seg med Johan Ingberg Vold Kristensen 28. desember 1931. I vielsen står fedrene som fisker Conrad Hardi og ordfører Ludvig Cristensen.",
+    "en": "Recorded as Konstance Alice at baptism. She married Johan Ingberg Vold Kristensen on 28 December 1931. The marriage entry names the two fathers as fisherman Conrad Hardi and mayor Ludvig Cristensen.",
+    "partner": 51037,
+    "citations": [
+      [
+        "Konrad Hardi · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265724.html",
+        "ref-967"
+      ],
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ],
+      [
+        "Johan Ingberg Vold Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006844461.html",
+        "ref-937"
+      ]
+    ]
+  },
+  {
+    "id": 51069,
+    "n": "Ingolf Marius Hardy",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "M",
+    "y": "b. 1901",
+    "refs": [
+      "ref-962",
+      "ref-965"
+    ],
+    "nb": "Sønn av Adolf Konrad og Sagda i folketellingen på Værøy i 1920.",
+    "en": "Son of Adolf Konrad and Sagda in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ],
+      [
+        "Adolf Konrad Hardi · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394751.html",
+        "ref-965"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-962"
+      }
+    ]
+  },
+  {
+    "id": 51070,
+    "n": "Nordal Edvard Bertram Hardy",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "M",
+    "y": "b. 1907",
+    "refs": [
+      "ref-962",
+      "ref-968"
+    ],
+    "nb": "Sønn av Adolf Konrad og Sagda i folketellingen på Værøy i 1920.",
+    "en": "Son of Adolf Konrad and Sagda in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ],
+      [
+        "Adolf Konrad Hardie · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003383547.html",
+        "ref-968"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-962"
+      }
+    ]
+  },
+  {
+    "id": 51071,
+    "n": "Heiberg Peder Hardy",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "M",
+    "y": "b. 1914",
+    "refs": [
+      "ref-962",
+      "ref-969"
+    ],
+    "nb": "Sønn av Adolf Konrad og Sagda i folketellingen på Værøy i 1920.",
+    "en": "Son of Adolf Konrad and Sagda in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ],
+      [
+        "Adolf Konrad Hardi · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265967.html",
+        "ref-969"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-962"
+      }
+    ]
+  },
+  {
+    "id": 51072,
+    "n": "Anna Magdalene Hardy",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "F",
+    "y": "b. 1916",
+    "refs": [
+      "ref-962",
+      "ref-970"
+    ],
+    "nb": "Datter av Adolf Konrad og Sagda i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Adolf Konrad and Sagda in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ],
+      [
+        "Konrad Adolf Hardi · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266165.html",
+        "ref-970"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-962"
+      }
+    ]
+  },
+  {
+    "id": 51073,
+    "n": "Konrad Ove Hardy",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "M",
+    "y": "b. 1918",
+    "refs": [
+      "ref-962"
+    ],
+    "nb": "Sønn av Adolf Konrad og Sagda i folketellingen på Værøy i 1920.",
+    "en": "Son of Adolf Konrad and Sagda in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-962"
+      }
+    ]
+  },
+  {
+    "id": 51074,
+    "n": "Oluf Birger Hardy",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "M",
+    "y": "b. 1920",
+    "refs": [
+      "ref-962",
+      "ref-971"
+    ],
+    "nb": "Sønn av Adolf Konrad og Sagda i folketellingen på Værøy i 1920.",
+    "en": "Son of Adolf Konrad and Sagda in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "005 Konstanse Alise Hardy · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000311.html",
+        "ref-962"
+      ],
+      [
+        "Adolf Konrad Hardi · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266534.html",
+        "ref-971"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-962"
+      }
+    ]
+  },
+  {
+    "id": 51075,
+    "n": "Edit Kristine Olea Hardi",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "F",
+    "y": "b. 1903",
+    "refs": [
+      "ref-966",
+      "ref-972"
+    ],
+    "nb": "Datter av Konrad og Sagda i folketellingen på Værøy i 1910.",
+    "en": "Daughter of Konrad and Sagda in the 1910 census of Værøy.",
+    "citations": [
+      [
+        "001 Konrad Hardi · Folketelling 1910 for 1857 Værøy herred",
+        "references/da/pf01036933000368.html",
+        "ref-966"
+      ],
+      [
+        "Adolf Konrad Hardie · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003382716.html",
+        "ref-972"
+      ]
+    ]
+  },
+  {
+    "id": 51076,
+    "n": "Inga Hardi",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "F",
+    "y": "b. 1905",
+    "refs": [
+      "ref-966"
+    ],
+    "nb": "Datter av Konrad og Sagda i folketellingen på Værøy i 1910.",
+    "en": "Daughter of Konrad and Sagda in the 1910 census of Værøy.",
+    "citations": [
+      [
+        "001 Konrad Hardi · Folketelling 1910 for 1857 Værøy herred",
+        "references/da/pf01036933000368.html",
+        "ref-966"
+      ]
+    ]
+  },
+  {
+    "id": 51077,
+    "n": "Helberg Hardi",
+    "pa": [
+      51061,
+      51067
+    ],
+    "sex": "M",
+    "y": "b. 1909",
+    "refs": [
+      "ref-966"
+    ],
+    "nb": "Sønn av Konrad og Sagda i folketellingen på Værøy i 1910.",
+    "en": "Son of Konrad and Sagda in the 1910 census of Værøy.",
+    "citations": [
+      [
+        "001 Konrad Hardi · Folketelling 1910 for 1857 Værøy herred",
+        "references/da/pf01036933000368.html",
+        "ref-966"
+      ]
+    ]
+  },
+  {
+    "id": 51078,
+    "n": "Hanna Marie Kristiansdatter",
+    "pa": [],
+    "sex": "F",
+    "y": "b. 1881",
+    "refs": [
+      "ref-973",
+      "ref-974",
+      "ref-094"
+    ],
+    "nb": "Gift med Nils Anton Hardi i 1899.",
+    "en": "Married Nils Anton Hardi in 1899.",
+    "partner": 20934,
+    "citations": [
+      [
+        "Nils Anton Hardi · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622667.html",
+        "ref-973"
+      ],
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ]
+    ]
+  },
+  {
+    "id": 51079,
+    "n": "Jenny Alfilde Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "F",
+    "y": "b. 1902",
+    "refs": [
+      "ref-974",
+      "ref-975"
+    ],
+    "nb": "Datter av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ],
+      [
+        "Nils Anton Hardi · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394966.html",
+        "ref-975"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51080,
+    "n": "Kristian Hagen Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "M",
+    "y": "b. 1904",
+    "refs": [
+      "ref-974",
+      "ref-976"
+    ],
+    "nb": "Sønn av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Son of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ],
+      [
+        "Nils Anton Hardie · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003382872.html",
+        "ref-976"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51081,
+    "n": "Axel Pareli Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "M",
+    "y": "b. 1907",
+    "refs": [
+      "ref-974"
+    ],
+    "nb": "Sønn av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Son of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51082,
+    "n": "Fredrik Alf Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "M",
+    "y": "b. 1909",
+    "refs": [
+      "ref-974",
+      "ref-977"
+    ],
+    "nb": "Sønn av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Son of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ],
+      [
+        "Nils Anton Hardie · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003384203.html",
+        "ref-977"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51083,
+    "n": "Birgit Amanda Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "F",
+    "y": "b. 1912",
+    "refs": [
+      "ref-974",
+      "ref-978"
+    ],
+    "nb": "Datter av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ],
+      [
+        "Nils Anton Hardi · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265727.html",
+        "ref-978"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51084,
+    "n": "Edle Pauline Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "F",
+    "y": "b. 1914",
+    "refs": [
+      "ref-974",
+      "ref-979"
+    ],
+    "nb": "Datter av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ],
+      [
+        "Nils Anton Hardi · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266015.html",
+        "ref-979"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51085,
+    "n": "Otto Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "M",
+    "y": "b. 1917",
+    "refs": [
+      "ref-974",
+      "ref-980"
+    ],
+    "nb": "Sønn av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Son of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ],
+      [
+        "Nils Anton Hardy · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266267.html",
+        "ref-980"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51086,
+    "n": "Johan Krands Hardy",
+    "pa": [
+      20934,
+      51078
+    ],
+    "sex": "M",
+    "y": "b. 1919",
+    "refs": [
+      "ref-974"
+    ],
+    "nb": "Sønn av Nils Anton og Hanna Marie i folketellingen på Værøy i 1920.",
+    "en": "Son of Nils Anton and Hanna Marie in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-974"
+      }
+    ]
+  },
+  {
+    "id": 51087,
+    "n": "Johan Jørgen Olsen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1875",
+    "refs": [
+      "ref-981",
+      "ref-982",
+      "ref-613"
+    ],
+    "nb": "Gift med Jensine Ofredia Kristensdatter i 1897.",
+    "en": "Married Jensine Ofredia Kristensdatter in 1897.",
+    "partner": 24005,
+    "citations": [
+      [
+        "Jensine Ofredia Kristensdatter · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622627.html",
+        "ref-981"
+      ],
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ]
+    ]
+  },
+  {
+    "id": 51088,
+    "n": "Karen Inga Andrea Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1899",
+    "refs": [
+      "ref-982"
+    ],
+    "nb": "Datter av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51089,
+    "n": "Frithjof Valdemar Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "M",
+    "y": "b. 1903",
+    "refs": [
+      "ref-982"
+    ],
+    "nb": "Sønn av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Son of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51090,
+    "n": "Berte Kristinne Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1906",
+    "refs": [
+      "ref-982",
+      "ref-983"
+    ],
+    "nb": "Datter av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ],
+      [
+        "Jensine Ofredia Kristoffersen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003383487.html",
+        "ref-983"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51091,
+    "n": "Anna Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1908",
+    "refs": [
+      "ref-982"
+    ],
+    "nb": "Datter av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51092,
+    "n": "Ole Marius Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "M",
+    "y": "b. 1909",
+    "refs": [
+      "ref-982"
+    ],
+    "nb": "Sønn av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Son of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51093,
+    "n": "Olea Marie Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1911",
+    "refs": [
+      "ref-982",
+      "ref-984"
+    ],
+    "nb": "Datter av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ],
+      [
+        "Jensine Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265647.html",
+        "ref-984"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51094,
+    "n": "Johanna Jensinne Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1913",
+    "refs": [
+      "ref-982"
+    ],
+    "nb": "Datter av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51095,
+    "n": "Julie Elide Luise Olsen",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1916",
+    "refs": [
+      "ref-982",
+      "ref-985"
+    ],
+    "nb": "Datter av Johan Jørgen og Jensine Ofredia i folketellingen på Værøy i 1920.",
+    "en": "Daughter of Johan Jørgen and Jensine Ofredia in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
+      ],
+      [
+        "Jensine Ofredia Kristensen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266214.html",
+        "ref-985"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-982"
+      }
+    ]
+  },
+  {
+    "id": 51096,
+    "n": "Olea Berntine",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1898",
+    "refs": [
+      "ref-986"
+    ],
+    "nb": "Olea Berntine er ført som barn av Johan Jørgen Olsen og Jensine Ofredia Kristensdatter i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Olea Berntine as the child of Johan Jørgen Olsen and Jensine Ofredia Kristensdatter.",
+    "citations": [
+      [
+        "Jensine Ofredia Kristensdatter · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394167.html",
+        "ref-986"
+      ]
+    ]
+  },
+  {
+    "id": 51097,
+    "n": "Marie Kristofa",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "F",
+    "y": "b. 1902",
+    "refs": [
+      "ref-987"
+    ],
+    "nb": "Marie Kristofa er ført som barn av Johan Jørgen Olsen og Jensine Ofredia Kristensdatter i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Marie Kristofa as the child of Johan Jørgen Olsen and Jensine Ofredia Kristensdatter.",
+    "citations": [
+      [
+        "Jensine Ofredia Kristensdatter · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003395006.html",
+        "ref-987"
+      ]
+    ]
+  },
+  {
+    "id": 51098,
+    "n": "Oskar Johan",
+    "pa": [
+      51087,
+      24005
+    ],
+    "sex": "M",
+    "y": "b. 1901",
+    "refs": [
+      "ref-988"
+    ],
+    "nb": "En senere merknad i dåpsboka forteller at han i januar 1952 fikk lov til å ta Løland som etternavn.",
+    "en": "A later note in his baptism record says he received permission in January 1952 to take Løland as his surname.",
+    "citations": [
+      [
+        "Jensine Ofredria kristensdatter · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394661.html",
+        "ref-988"
+      ]
+    ]
+  },
+  {
+    "id": 51099,
+    "n": "Oluffa Karine Olsen",
+    "pa": [
+      50,
+      51
+    ],
+    "sex": "F",
+    "y": "b. 1877",
+    "refs": [
+      "ref-989",
+      "ref-990"
+    ],
+    "nb": "Datter av Kristian Maas Olsen og Dorthea Ovidia Hardi. Ved vielsen står hun som Oluffa Karine Olsen.",
+    "en": "Daughter of Kristian Maas Olsen and Dorthea Ovidia Hardi. The marriage register names her as Oluffa Karine Olsen.",
+    "citations": [
+      [
+        "Oluffa Karine · Ministerialbok for Værøy prestegjeld 1846-1879 (1857P)",
+        "references/da/pd00000003014566.html",
+        "ref-989"
+      ],
+      [
+        "Oluffa Karine Olsen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622692.html",
+        "ref-990"
+      ]
+    ]
+  },
+  {
+    "id": 51100,
+    "n": "Hans Herman Hansen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1874",
+    "refs": [
+      "ref-990"
+    ],
+    "nb": "Gift med Oluffa Karine Olsen i 1901.",
+    "en": "Married Oluffa Karine Olsen in 1901.",
+    "partner": 51099,
+    "citations": [
+      [
+        "Oluffa Karine Olsen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622692.html",
+        "ref-990"
+      ]
+    ]
+  },
+  {
+    "id": 51101,
+    "n": "Kristian Maas",
+    "pa": [
+      51100,
+      51099
+    ],
+    "sex": "M",
+    "y": "b. 1902",
+    "refs": [
+      "ref-991"
+    ],
+    "nb": "Kristian Maas er ført som barn av Hans Herman og Oluffa Karine i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Kristian Maas as the child of Hans Herman and Oluffa Karine.",
+    "citations": [
+      [
+        "Oluffa Karine Olsen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003394838.html",
+        "ref-991"
+      ]
+    ]
+  },
+  {
+    "id": 51102,
+    "n": "Olav Emil",
+    "pa": [
+      51100,
+      51099
+    ],
+    "sex": "M",
+    "y": "b. 1912",
+    "refs": [
+      "ref-992",
+      "ref-171"
+    ],
+    "nb": "Ludvig Kristensen hjemmedøpte Olav Emil. I 1920 står Olaf Emil Hansen fra Stamnes som pleiesønn hos Ludvig og Nanna. Fødselsdatoen stemmer med dåpsboka.",
+    "en": "Ludvig Kristensen baptised Olav Emil at home. In 1920 Olaf Emil Hansen from Stamnes is listed as a foster son of Ludvig and Nanna. His birth date matches the baptism record.",
+    "citations": [
+      [
+        "Olav Emil · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265816.html",
+        "ref-992"
+      ]
+    ]
+  },
+  {
+    "id": 51103,
+    "n": "Hardine Eline Kristiansdatter",
+    "pa": [
+      50,
+      51
+    ],
+    "sex": "F",
+    "y": "b. 1879",
+    "refs": [
+      "ref-993",
+      "ref-994"
+    ],
+    "nb": "Datter av Kristian Maas Olsen og Dorthea Ovidia Hardi. Ved vielsen står hun som Hardine Eline Kristiansdatter.",
+    "en": "Daughter of Kristian Maas Olsen and Dorthea Ovidia Hardi. The marriage register names her as Hardine Eline Kristiansdatter.",
+    "citations": [
+      [
+        "Hardine Eline · Ministerialbok for Værøy prestegjeld 1846-1879 (1857P)",
+        "references/da/pd00000003014994.html",
+        "ref-993"
+      ],
+      [
+        "Hardine Eline Kristiansdatter · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622747.html",
+        "ref-994"
+      ]
+    ]
+  },
+  {
+    "id": 51104,
+    "n": "Johan Peter Kristensen Stensland",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1877",
+    "refs": [
+      "ref-994"
+    ],
+    "nb": "Gift med Hardine Eline Kristiansdatter i 1902.",
+    "en": "Married Hardine Eline Kristiansdatter in 1902.",
+    "partner": 51103,
+    "citations": [
+      [
+        "Hardine Eline Kristiansdatter · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622747.html",
+        "ref-994"
+      ]
+    ]
+  },
+  {
+    "id": 51105,
+    "n": "Aagot Karoline",
+    "pa": [
+      51104,
+      51103
+    ],
+    "sex": "F",
+    "y": "b. 1902",
+    "refs": [
+      "ref-995"
+    ],
+    "nb": "Aagot Karoline er ført som barn av Johan Peter og Hardine Eline i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Aagot Karoline as the child of Johan Peter and Hardine Eline.",
+    "citations": [
+      [
+        "Hardine Eline Olsen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003382560.html",
+        "ref-995"
+      ]
+    ]
+  },
+  {
+    "id": 51106,
+    "n": "Harald Jentoft",
+    "pa": [
+      51104,
+      51103
+    ],
+    "sex": "M",
+    "y": "b. 1914",
+    "refs": [
+      "ref-996"
+    ],
+    "nb": "Harald Jentoft er ført som barn av Johan Peter og Hardine Eline i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Harald Jentoft as the child of Johan Peter and Hardine Eline.",
+    "citations": [
+      [
+        "Hardine Eline Kristiansdtr · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266001.html",
+        "ref-996"
+      ]
+    ]
+  },
+  {
+    "id": 51107,
+    "n": "Kristine Ovedia",
+    "pa": [
+      50,
+      51
+    ],
+    "sex": "F",
+    "y": "b. 1881",
+    "refs": [
+      "ref-997"
+    ],
+    "nb": "Kristine Ovedia er ført som barn av Kristian Maas og Dorthea Ovedia Hardi i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Kristine Ovedia as the child of Kristian Maas and Dorthea Ovedia Hardi.",
+    "citations": [
+      [
+        "Kristine Ovedia · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003390442.html",
+        "ref-997"
+      ]
+    ]
+  },
+  {
+    "id": 51108,
+    "n": "Johan Ingberg",
+    "pa": [
+      50,
+      51
+    ],
+    "sex": "M",
+    "y": "b. 1886",
+    "refs": [
+      "ref-998"
+    ],
+    "nb": "Johan Ingberg er ført som barn av Kristian Maas og Dorthea Ovedia Hardi i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Johan Ingberg as the child of Kristian Maas and Dorthea Ovedia Hardi.",
+    "citations": [
+      [
+        "Johan Ingberg · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003391503.html",
+        "ref-998"
+      ]
+    ]
+  },
+  {
+    "id": 51109,
+    "n": "Julie Birgitte Olsen",
+    "pa": [
+      50,
+      51
+    ],
+    "sex": "F",
+    "y": "b. 1889",
+    "refs": [
+      "ref-999",
+      "ref-1000"
+    ],
+    "nb": "Datter av Kristian Maas Olsen og Dorthea Ovidia Hardi. Ved vielsen står hun som Julie Birgitte Olsen.",
+    "en": "Daughter of Kristian Maas Olsen and Dorthea Ovidia Hardi. The marriage register names her as Julie Birgitte Olsen.",
+    "citations": [
+      [
+        "Julie Birgitte · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003392155.html",
+        "ref-999"
+      ],
+      [
+        "Julie Birgitte Olsen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006843965.html",
+        "ref-1000"
+      ]
+    ]
+  },
+  {
+    "id": 51110,
+    "n": "Søren Olaf Sørensen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1890",
+    "refs": [
+      "ref-1000"
+    ],
+    "nb": "Gift med Julie Birgitte Olsen i 1910.",
+    "en": "Married Julie Birgitte Olsen in 1910.",
+    "partner": 51109,
+    "citations": [
+      [
+        "Julie Birgitte Olsen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006843965.html",
+        "ref-1000"
+      ]
+    ]
+  },
+  {
+    "id": 51111,
+    "n": "Anna Karoline Kristiansen",
+    "pa": [
+      50,
+      51
+    ],
+    "sex": "F",
+    "y": "b. 1891  ·  d. 1934",
+    "refs": [
+      "ref-1001",
+      "ref-1002",
+      "ref-1010",
+      "ref-1003"
+    ],
+    "nb": "Datter av Kristian Maas Olsen og Dorthea Ovidia Hardi. Hun står som Kristiansen ved vielsen og Bensvik da hun døde i 1934. Fødselsdatoen i dødsregisteret stemmer med dåpsboka.",
+    "en": "Daughter of Kristian Maas Olsen and Dorthea Ovidia Hardi. Listed as Kristiansen at her wedding and Bensvik at her death in 1934. The death register gives the same birth date as her baptism record.",
+    "citations": [
+      [
+        "Anna Karoline · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pd00000003392752.html",
+        "ref-1001"
+      ],
+      [
+        "Anna Karoline Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006843969.html",
+        "ref-1002"
+      ],
+      [
+        "Anna Karoline Bensvik · Statistisk Sentralbyrå, Folkemengdens bevegelse (Serie FB) 1934, nr. 42: Nordland",
+        "references/da/pc00000004581645.html",
+        "ref-1010"
+      ],
+      [
+        "002 Anna Karolinne Bensvik · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000449.html",
+        "ref-1003"
+      ]
+    ]
+  },
+  {
+    "id": 51112,
+    "n": "Kristian Adolf Torstensen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1887",
+    "refs": [
+      "ref-1002",
+      "ref-1003"
+    ],
+    "nb": "Gift med Anna Karoline Kristiansen i 1910.",
+    "en": "Married Anna Karoline Kristiansen in 1910.",
+    "partner": 51111,
+    "citations": [
+      [
+        "Anna Karoline Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pv00000006843969.html",
+        "ref-1002"
+      ],
+      [
+        "002 Anna Karolinne Bensvik · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000449.html",
+        "ref-1003"
+      ]
+    ]
+  },
+  {
+    "id": 51113,
+    "n": "Thorleif Kristian Bensvik",
+    "pa": [
+      51112,
+      51111
+    ],
+    "sex": "M",
+    "y": "b. 1911",
+    "refs": [
+      "ref-1003",
+      "ref-1004"
+    ],
+    "nb": "Sønn av Kristian Adolf og Anna Karoline i folketellingen på Værøy i 1920.",
+    "en": "Son of Kristian Adolf and Anna Karoline in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Anna Karolinne Bensvik · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000449.html",
+        "ref-1003"
+      ],
+      [
+        "Anna Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265605.html",
+        "ref-1004"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-1003"
+      }
+    ]
+  },
+  {
+    "id": 51114,
+    "n": "Alf Kristoffer Bensvik",
+    "pa": [
+      51112,
+      51111
+    ],
+    "sex": "M",
+    "y": "b. 1915  ·  d. 1993",
+    "refs": [
+      "ref-1003",
+      "ref-1005",
+      "ref-1013"
+    ],
+    "nb": "Dåpsboka og familiens dødsannonse oppgir begge 8. august 1915. I folketellingen står 8. november. Annonsen nevner Anna som hustru og fem barn.",
+    "en": "The baptism entry and family death notice agree on 8 August 1915. The census reads 8 November. The notice names his wife Anna and five children.",
+    "citations": [
+      [
+        "002 Anna Karolinne Bensvik · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000449.html",
+        "ref-1003"
+      ],
+      [
+        "Alf Kristoffer · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266071.html",
+        "ref-1005"
+      ],
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51115,
+    "n": "Erling Ingberg Bensvik",
+    "pa": [
+      51112,
+      51111
+    ],
+    "sex": "M",
+    "y": "b. 1917",
+    "refs": [
+      "ref-1003",
+      "ref-1006"
+    ],
+    "nb": "Sønn av Kristian Adolf og Anna Karoline i folketellingen på Værøy i 1920.",
+    "en": "Son of Kristian Adolf and Anna Karoline in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Anna Karolinne Bensvik · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000449.html",
+        "ref-1003"
+      ],
+      [
+        "Anna Karoline Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266271.html",
+        "ref-1006"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-1003"
+      }
+    ]
+  },
+  {
+    "id": 51116,
+    "n": "Knut Roald Bensvik",
+    "pa": [
+      51112,
+      51111
+    ],
+    "sex": "M",
+    "y": "b. 1919",
+    "refs": [
+      "ref-1003",
+      "ref-1007"
+    ],
+    "nb": "Sønn av Kristian Adolf og Anna Karoline i folketellingen på Værøy i 1920.",
+    "en": "Son of Kristian Adolf and Anna Karoline in the 1920 census of Værøy.",
+    "citations": [
+      [
+        "002 Anna Karolinne Bensvik · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000449.html",
+        "ref-1003"
+      ],
+      [
+        "Anna Karoline Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024266469.html",
+        "ref-1007"
+      ]
+    ],
+    "locations": [
+      {
+        "area": "Værøy",
+        "place": "Værøy",
+        "year": 1920,
+        "type": "home",
+        "key": "ref-1003"
+      }
+    ]
+  },
+  {
+    "id": 51117,
+    "n": "Dorothea Kristine",
+    "pa": [
+      51112,
+      51111
+    ],
+    "sex": "F",
+    "y": "b. 1913",
+    "refs": [
+      "ref-1008"
+    ],
+    "nb": "Dorothea Kristine er ført som barn av Kristian Adolf og Anna Karoline i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Dorothea Kristine as the child of Kristian Adolf and Anna Karoline.",
+    "citations": [
+      [
+        "Anna Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024265824.html",
+        "ref-1008"
+      ]
+    ]
+  },
+  {
+    "id": 51118,
+    "n": "Karen Dorthea",
+    "pa": [
+      51112,
+      51111
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-1009"
+    ],
+    "nb": "Karen Dorthea er ført som barn av Kristian Adolf og Anna Karoline i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Karen Dorthea as the child of Kristian Adolf and Anna Karoline.",
+    "citations": [
+      [
+        "Anna Karoline f. Kristiansen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1910-1935",
+        "references/da/pd00000024267012.html",
+        "ref-1009"
+      ]
+    ]
+  },
+  {
+    "id": 51119,
+    "n": "Elide Birgitte Olsen",
+    "pa": [
+      50,
+      51
+    ],
+    "sex": "F",
+    "y": "b. 1882",
+    "refs": [
+      "ref-1011",
+      "ref-1012",
+      "ref-067"
+    ],
+    "nb": "Konfirmant på Værøy i 1898. Foreldrene er ført som Kristian Maas Olsen og Dortea Ovidia Hardi. I datterens dåpsbok står det Elide Bergitte Olsen.",
+    "en": "Confirmed on Værøy in 1898. Her parents are listed as Kristian Maas Olsen and Dortea Ovidia Hardi. Her daughter’s baptism entry spells her name Elide Bergitte Olsen.",
+    "citations": [
+      [
+        "Elide Birgitte Olsen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pk00000000441657.html",
+        "ref-1011"
+      ],
+      [
+        "Elide Bergitte Olsen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003382894.html",
+        "ref-1012"
+      ]
+    ]
+  },
+  {
+    "id": 51120,
+    "n": "Oluf Bernhard Olsen",
+    "pa": [],
+    "sex": "M",
+    "y": "b. 1881",
+    "refs": [
+      "ref-1012"
+    ],
+    "nb": "Fisker på Sørland og far til Bergljot Katrine. Moren Elide er oppført som hustru.",
+    "en": "A fisherman at Sørland and father of Bergljot Katrine. Her mother Elide is listed as his wife.",
+    "partner": 51119,
+    "citations": [
+      [
+        "Elide Bergitte Olsen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003382894.html",
+        "ref-1012"
+      ]
+    ]
+  },
+  {
+    "id": 51121,
+    "n": "Bergljot Katrine",
+    "pa": [
+      51120,
+      51119
+    ],
+    "sex": "F",
+    "y": "b. 1904",
+    "refs": [
+      "ref-1012"
+    ],
+    "nb": "Bergljot Katrine er ført som barn av Oluf Bernhard Olsen og Elide Bergitte Olsen i dåpsboka for Værøy.",
+    "en": "The Værøy baptism register lists Bergljot Katrine as the child of Oluf Bernhard Olsen and Elide Bergitte Olsen.",
+    "citations": [
+      [
+        "Elide Bergitte Olsen · Klokkerbok for Værøy prestegjeld, Værøy sokn 1884-1910 (1857P)",
+        "references/da/pd00000003382894.html",
+        "ref-1012"
+      ]
+    ]
+  },
+  {
+    "id": 51122,
+    "n": "Anna",
+    "pa": [],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Oppført som hustru i dødsannonsen til Alf Kristoffer Bensvik. Annonsen sier ikke hvem som var mor til barna.",
+    "en": "Named as the wife of Alf Kristoffer Bensvik in his death notice. The notice does not identify the children’s mother.",
+    "partner": 51114,
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51123,
+    "n": "Aud",
+    "pa": [
+      51114
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Nevnt blant barna i dødsannonsen til Alf Kristoffer Bensvik. Etternavnet står åpent.",
+    "en": "Named among the children in the death notice for Alf Kristoffer Bensvik. Surname unconfirmed.",
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51124,
+    "n": "Jann",
+    "pa": [],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Ført som svigerbarn ved siden av Aud i dødsannonsen til Alf Kristoffer Bensvik.",
+    "en": "Listed as an in-law alongside Aud in the death notice for Alf Kristoffer Bensvik.",
+    "partner": 51123,
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51125,
+    "n": "Kirsten",
+    "pa": [
+      51114
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Nevnt blant barna i dødsannonsen til Alf Kristoffer Bensvik. Etternavnet står åpent.",
+    "en": "Named among the children in the death notice for Alf Kristoffer Bensvik. Surname unconfirmed.",
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51126,
+    "n": "Torleif",
+    "pa": [
+      51114
+    ],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Nevnt blant barna i dødsannonsen til Alf Kristoffer Bensvik. Etternavnet står åpent.",
+    "en": "Named among the children in the death notice for Alf Kristoffer Bensvik. Surname unconfirmed.",
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51127,
+    "n": "Karin",
+    "pa": [],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Ført som svigerbarn ved siden av Torleif i dødsannonsen til Alf Kristoffer Bensvik.",
+    "en": "Listed as an in-law alongside Torleif in the death notice for Alf Kristoffer Bensvik.",
+    "partner": 51126,
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51128,
+    "n": "Kristian",
+    "pa": [
+      51114
+    ],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Nevnt blant barna i dødsannonsen til Alf Kristoffer Bensvik. Etternavnet står åpent.",
+    "en": "Named among the children in the death notice for Alf Kristoffer Bensvik. Surname unconfirmed.",
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51129,
+    "n": "Rigmor",
+    "pa": [],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Ført som svigerbarn ved siden av Kristian i dødsannonsen til Alf Kristoffer Bensvik.",
+    "en": "Listed as an in-law alongside Kristian in the death notice for Alf Kristoffer Bensvik.",
+    "partner": 51128,
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51130,
+    "n": "Turid",
+    "pa": [
+      51114
+    ],
+    "sex": "F",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Nevnt blant barna i dødsannonsen til Alf Kristoffer Bensvik. Etternavnet står åpent.",
+    "en": "Named among the children in the death notice for Alf Kristoffer Bensvik. Surname unconfirmed.",
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 51131,
+    "n": "Randulf",
+    "pa": [],
+    "sex": "M",
+    "y": "",
+    "refs": [
+      "ref-1013"
+    ],
+    "nb": "Ført som svigerbarn ved siden av Turid i dødsannonsen til Alf Kristoffer Bensvik.",
+    "en": "Listed as an in-law alongside Turid in the death notice for Alf Kristoffer Bensvik.",
+    "partner": 51130,
+    "citations": [
+      [
+        "Nordlands Framtid · 20 Sep 1993 · p. 10",
+        "references/nb/ref-1013.pdf",
+        "ref-1013"
+      ]
+    ]
+  },
+  {
+    "id": 52000,
+    "sex": "M",
+    "n": "Magne Nordby",
+    "y": "b. 1922  ·  d. 2014",
+    "pa": [],
+    "children": [
+      10247
+    ],
+    "ancestor": true,
+    "t": "Probable link",
+    "nb": "I januar 1990 fortalte Østlendingen om Gunhild og Magne Nordby, og sønnen Ola på en vintergolfbane i Elverum. Dødsregisteret oppgir fødselsdato 4. august 1922 og dødsdato 19. februar 2014 for Magne. Navnene Ola, Anne, Astri og Oda forekommer sammen i avissøk fra både 2012 og 2014. Det er derfor sannsynlig at sønnen er far til Astri og Oda. Hele annonsene er ennå ikke kontrollert.",
+    "en": "In January 1990 Østlendingen reported on Gunhild and Magne Nordby with their son Ola at a winter golf game in Elverum. The death index records Magne’s birth on 4 August 1922 and his death on 19 February 2014. Newspaper searches from both 2012 and 2014 bring up the names Ola, Anne, Astri and Oda together. This makes it likely that the couple’s son was Astri and Oda’s father. The full notices have yet to be checked.",
+    "refs": [
+      "ref-1100",
+      "ref-1103",
+      "ref-1101",
+      "ref-1102",
+      "ref-1105",
+      "ref-1106",
+      "ref-1110",
+      "ref-1111"
+    ],
+    "citations": [
+      [
+        "Østlendingen · 8 Jan 1990 · p. 40",
+        "references/nb/ref-1100.pdf",
+        "ref-1100"
+      ],
+      [
+        "Magne Nordby · Døde 1951-2017, årene 2013-2014",
+        "references/da/pc00000003706990.html",
+        "ref-1103"
+      ],
+      [
+        "Hamar Arbeiderblad · 12 Oct 2012 · p. 52",
+        "references/nb/ref-1101.txt",
+        "ref-1101"
+      ],
+      [
+        "Østlendingen · 21 Feb 2014 · p. 37",
+        "references/nb/ref-1102.txt",
+        "ref-1102"
+      ],
+      [
+        "Østlendingen · 21 Aug 1999 · p. 33",
+        "references/nb/ref-1105.pdf",
+        "ref-1105"
+      ],
+      [
+        "Østlendingen · 8 Nov 2000 · p. 35",
+        "references/nb/ref-1106.pdf",
+        "ref-1106"
+      ],
+      [
+        "Magne · Ministerialbok for Trysil prestegjeld, Trysil sokn 1913-1934 (0428P)",
+        "references/da/pd00000034474834.html",
+        "ref-1110"
+      ],
+      [
+        "Magne · Ministerialbok for Trysil prestegjeld, Ljørdal, Plassen, Tørberget sokn 1918-1936 (0428P)",
+        "references/da/pd00000035221459.html",
+        "ref-1111"
+      ]
+    ]
+  },
+  {
+    "id": 52001,
+    "sex": "F",
+    "n": "Gunhild Nordby",
+    "y": "b. 1923  ·  d. 2012",
+    "pa": [],
+    "children": [
+      10247
+    ],
+    "ancestor": true,
+    "t": "Probable link",
+    "nb": "I januar 1990 fortalte Østlendingen om Gunhild og Magne Nordby, og sønnen Ola på en vintergolfbane i Elverum. Dødsregisteret oppgir fødselsdato 19. november 1923 og dødsdato 5. oktober 2012 for Gunhild. Navnene Ola, Anne, Astri og Oda forekommer sammen i avissøk fra både 2012 og 2014. Det er derfor sannsynlig at sønnen er far til Astri og Oda. Hele annonsene er ennå ikke kontrollert.",
+    "en": "In January 1990 Østlendingen reported on Gunhild and Magne Nordby with their son Ola at a winter golf game in Elverum. The death index records Gunhild’s birth on 19 November 1923 and her death on 5 October 2012. Newspaper searches from both 2012 and 2014 bring up the names Ola, Anne, Astri and Oda together. This makes it likely that the couple’s son was Astri and Oda’s father. The full notices have yet to be checked.",
+    "refs": [
+      "ref-1100",
+      "ref-1104",
+      "ref-1101",
+      "ref-1102",
+      "ref-1105",
+      "ref-1106"
+    ],
+    "citations": [
+      [
+        "Østlendingen · 8 Jan 1990 · p. 40",
+        "references/nb/ref-1100.pdf",
+        "ref-1100"
+      ],
+      [
+        "Gunhild Nordby · Døde 1951-2017, årene 2011-2012",
+        "references/da/pc00000003215965.html",
+        "ref-1104"
+      ],
+      [
+        "Hamar Arbeiderblad · 12 Oct 2012 · p. 52",
+        "references/nb/ref-1101.txt",
+        "ref-1101"
+      ],
+      [
+        "Østlendingen · 21 Feb 2014 · p. 37",
+        "references/nb/ref-1102.txt",
+        "ref-1102"
+      ],
+      [
+        "Østlendingen · 21 Aug 1999 · p. 33",
+        "references/nb/ref-1105.pdf",
+        "ref-1105"
+      ],
+      [
+        "Østlendingen · 8 Nov 2000 · p. 35",
+        "references/nb/ref-1106.pdf",
+        "ref-1106"
+      ]
+    ]
+  },
+  {
+    "id": 52002,
+    "n": "Johan Oskar Nordby",
+    "sex": "M",
+    "y": "b. 1870",
+    "pa": [],
+    "children": [
+      52000
+    ],
+    "ancestor": true,
+    "nb": "Johan ble født 30. mars 1870. Han giftet seg med Inga O. Opseth 25. oktober 1910. Tellingen samme år kaller ham Johan Persen Nordby og oppgir at han var herredskasserer og sersjant. I 1920 står han som Johan Oskar Nordby på Storjordet i Trysil. To kirkebøker nevner Johan og Inga som foreldre til Magne, født 4. august 1922.",
+    "en": "Johan was born on 30 March 1870. He married Inga O. Opseth on 25 October 1910. That year’s census calls him Johan Persen Nordby and lists him as municipal treasurer and sergeant. In 1920 he is recorded as Johan Oskar Nordby at Storjordet in Trysil. Two parish registers name Johan and Inga as parents of Magne, born on 4 August 1922.",
+    "refs": [
+      "ref-1110",
+      "ref-1111",
+      "ref-1112",
+      "ref-1113",
+      "ref-1114",
+      "ref-1115"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1113"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1113",
+        "year": 1910
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1111",
+        "year": 1922
+      }
+    ],
+    "citations": [
+      [
+        "Magne · Ministerialbok for Trysil prestegjeld, Trysil sokn 1913-1934 (0428P)",
+        "references/da/pd00000034474834.html",
+        "ref-1110"
+      ],
+      [
+        "Magne · Ministerialbok for Trysil prestegjeld, Ljørdal, Plassen, Tørberget sokn 1918-1936 (0428P)",
+        "references/da/pd00000035221459.html",
+        "ref-1111"
+      ],
+      [
+        "Johan Oskar Nordby · Ministerialbok for Trysil prestegjeld, Trysil sokn 1898-1911 (0428P)",
+        "references/da/pv00000003675153.html",
+        "ref-1112"
+      ],
+      [
+        "003 Johan Persen Nordby · Folketelling 1910 for 0428 Trysil herred",
+        "references/da/pf01036412005084.html",
+        "ref-1113"
+      ],
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ],
+      [
+        "Johan Oscar · Ministerialbok for Trysil prestegjeld 1866-1873 (0428P)",
+        "references/da/pd00000025270459.html",
+        "ref-1115"
+      ]
+    ]
+  },
+  {
+    "id": 52003,
+    "n": "Inga Olsdatter Opseth",
+    "sex": "F",
+    "y": "b. 1884  ·  d. 1960",
+    "pa": [],
+    "children": [
+      52000
+    ],
+    "ancestor": true,
+    "nb": "Inga ble født 6. februar 1884. I 1891 bodde hun på Opseth hos faren, som var enkemann. Hun giftet seg med Johan Oskar Nordby 25. oktober 1910. To kirkebøker oppgir henne som mor til Magne. Dødsregisteret oppgir juli 1960, uten dag. I dåpsavskriften står det feilaktig 1844 som år for dåpen, selv om fødselsåret er 1884.",
+    "en": "Inga was born on 6 February 1884. In 1891 she lived at Opseth with her widowed father. She married Johan Oskar Nordby on 25 October 1910. Two parish registers name her as Magne’s mother. The death register gives July 1960 without a day. The baptism transcription incorrectly gives 1844 as the year of the baptism despite the birth year of 1884.",
+    "refs": [
+      "ref-1110",
+      "ref-1111",
+      "ref-1112",
+      "ref-1113",
+      "ref-1114",
+      "ref-1116",
+      "ref-1117",
+      "ref-1118"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1118"
+      },
+      {
+        "area": "Trysil",
+        "place": "Opseth, Trysil",
+        "type": "home",
+        "key": "ref-1118",
+        "year": 1891
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1113",
+        "year": 1910
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1111",
+        "year": 1922
+      }
+    ],
+    "citations": [
+      [
+        "Magne · Ministerialbok for Trysil prestegjeld, Trysil sokn 1913-1934 (0428P)",
+        "references/da/pd00000034474834.html",
+        "ref-1110"
+      ],
+      [
+        "Magne · Ministerialbok for Trysil prestegjeld, Ljørdal, Plassen, Tørberget sokn 1918-1936 (0428P)",
+        "references/da/pd00000035221459.html",
+        "ref-1111"
+      ],
+      [
+        "Johan Oskar Nordby · Ministerialbok for Trysil prestegjeld, Trysil sokn 1898-1911 (0428P)",
+        "references/da/pv00000003675153.html",
+        "ref-1112"
+      ],
+      [
+        "003 Johan Persen Nordby · Folketelling 1910 for 0428 Trysil herred",
+        "references/da/pf01036412005084.html",
+        "ref-1113"
+      ],
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ],
+      [
+        "Inga · Ministerialbok for Trysil prestegjeld 1881-1897 (0428P)",
+        "references/da/pd00000031153855.html",
+        "ref-1116"
+      ],
+      [
+        "Inga Nordby · Døde 1951-2017, årene 1959-1960",
+        "references/da/pc00000001516463.html",
+        "ref-1117"
+      ],
+      [
+        "009 Inga Olsdatter Opseth · Folketelling 1891 for 0428 Trysil herred",
+        "references/da/pf01052740005059.html",
+        "ref-1118"
+      ]
+    ]
+  },
+  {
+    "id": 52004,
+    "n": "Per Johansen",
+    "sex": "M",
+    "y": "b. 1839  ·  d. 1920",
+    "pa": [],
+    "children": [
+      52002
+    ],
+    "ancestor": true,
+    "nb": "Per var kirketjener og skomaker på Storjordet i Trysil. Han og Karoline står som foreldrene til Johan i tellingen 1. desember 1920. Tolv dager senere døde Per. Kirkeboka oppgir at han var født på Nordby i Trysil 5. oktober 1839.",
+    "en": "Per was a sexton and shoemaker at Storjordet in Trysil. He and Karoline appear as Johan’s parents in the census of 1 December 1920. Per died twelve days later. The parish register says he was born at Nordby in Trysil on 5 October 1839.",
+    "refs": [
+      "ref-1115",
+      "ref-1112",
+      "ref-1113",
+      "ref-1114",
+      "ref-1119"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Nordby, Trysil",
+        "type": "birth",
+        "key": "ref-1119"
+      },
+      {
+        "area": "Trysil",
+        "place": "Sletmoen, Trysil",
+        "type": "home",
+        "key": "ref-1115",
+        "year": 1870
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1113",
+        "year": 1910
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "citations": [
+      [
+        "Johan Oscar · Ministerialbok for Trysil prestegjeld 1866-1873 (0428P)",
+        "references/da/pd00000025270459.html",
+        "ref-1115"
+      ],
+      [
+        "Johan Oskar Nordby · Ministerialbok for Trysil prestegjeld, Trysil sokn 1898-1911 (0428P)",
+        "references/da/pv00000003675153.html",
+        "ref-1112"
+      ],
+      [
+        "003 Johan Persen Nordby · Folketelling 1910 for 0428 Trysil herred",
+        "references/da/pf01036412005084.html",
+        "ref-1113"
+      ],
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ],
+      [
+        "Per Johansen · Ministerialbok for Trysil prestegjeld, Trysil sokn 1912-1923 (0428P)",
+        "references/da/pg00000004139676.html",
+        "ref-1119"
+      ]
+    ]
+  },
+  {
+    "id": 52005,
+    "n": "Karoline Olsdatter",
+    "sex": "F",
+    "y": "b. 1847  ·  d. 1935",
+    "pa": [],
+    "children": [
+      52002
+    ],
+    "ancestor": true,
+    "nb": "Karoline står som mor ved dåpen til Johan Oscar i 1870. I tellingen fra 1910 heter hun Karoline Olsdatter. I 1920 står hun som Karoline Johansen, mor til husfaren. Begge tellingene oppgir 26. november 1847 som fødselsdato. Hun døde 13. februar 1935.",
+    "en": "Karoline is named as Johan Oscar’s mother at his baptism in 1870. The 1910 census calls her Karoline Olsdatter. In 1920 she appears as Karoline Johansen, the mother of the head of household. Both censuses give her date of birth as 26 November 1847. She died on 13 February 1935.",
+    "refs": [
+      "ref-1115",
+      "ref-1113",
+      "ref-1114",
+      "ref-1120"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1113"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1113",
+        "year": 1910
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "citations": [
+      [
+        "Johan Oscar · Ministerialbok for Trysil prestegjeld 1866-1873 (0428P)",
+        "references/da/pd00000025270459.html",
+        "ref-1115"
+      ],
+      [
+        "003 Johan Persen Nordby · Folketelling 1910 for 0428 Trysil herred",
+        "references/da/pf01036412005084.html",
+        "ref-1113"
+      ],
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ],
+      [
+        "Karoline Johansen · Klokkerbok for Trysil prestegjeld, Trysil sokn 1917-1937 (0428P)",
+        "references/da/pg00000003357830.html",
+        "ref-1120"
+      ]
+    ]
+  },
+  {
+    "id": 52006,
+    "n": "Ola Olsen Opseth",
+    "sex": "M",
+    "y": "b. 1842",
+    "pa": [],
+    "children": [
+      52003
+    ],
+    "ancestor": true,
+    "nb": "I 1875 bodde Ole Olsen og Thea Tørrisdatter sammen med fire barn. I 1891 var han enkemann på Opseth. Der står han som Ola Olsen Opseth med blant andre datteren Inga. Ved vielsen hennes i 1910 er faren skrevet Ole O. Opseth.",
+    "en": "In 1875 Ole Olsen and Thea Tørrisdatter lived with four children. In 1891 he was a widower at Opseth, listed as Ola Olsen Opseth with his daughter Inga among the children. Her marriage entry in 1910 names her father as Ole O. Opseth.",
+    "refs": [
+      "ref-1116",
+      "ref-1118",
+      "ref-1121",
+      "ref-1122",
+      "ref-1112"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1118"
+      },
+      {
+        "area": "Trysil",
+        "place": "Hammmersgaard, Trysil",
+        "type": "home",
+        "key": "ref-1121",
+        "year": 1875
+      },
+      {
+        "area": "Trysil",
+        "place": "Opseth, Trysil",
+        "type": "home",
+        "key": "ref-1118",
+        "year": 1891
+      }
+    ],
+    "citations": [
+      [
+        "Inga · Ministerialbok for Trysil prestegjeld 1881-1897 (0428P)",
+        "references/da/pd00000031153855.html",
+        "ref-1116"
+      ],
+      [
+        "009 Inga Olsdatter Opseth · Folketelling 1891 for 0428 Trysil herred",
+        "references/da/pf01052740005059.html",
+        "ref-1118"
+      ],
+      [
+        "002 Thea Tørrisdatter · Folketelling 1875 for 0428P Trysil prestegjeld",
+        "references/da/pf01052074003516.html",
+        "ref-1121"
+      ],
+      [
+        "Thea Tørrisdtr · Ministerialbok for Trysil prestegjeld, Trysil sokn 1881-1897 (0428P)",
+        "references/da/pg00000002939498.html",
+        "ref-1122"
+      ],
+      [
+        "Johan Oskar Nordby · Ministerialbok for Trysil prestegjeld, Trysil sokn 1898-1911 (0428P)",
+        "references/da/pv00000003675153.html",
+        "ref-1112"
+      ]
+    ]
+  },
+  {
+    "id": 52007,
+    "n": "Thea Tørrisdatter",
+    "sex": "F",
+    "y": "b. 1844  ·  d. 1888",
+    "pa": [],
+    "children": [
+      52003
+    ],
+    "ancestor": true,
+    "nb": "Thea og Ola Olsen er oppført som foreldrene til Inga. Da Thea døde 3. november 1888, bodde hun på Opseth i Trysil. Kirkeboka oppgir Sørby som fødested og nevner Ola Olsen som pårørende.",
+    "en": "Thea and Ola Olsen are named as Inga’s parents. Thea lived at Opseth in Trysil when she died on 3 November 1888. The parish register gives Sørby as her birthplace and names Ola Olsen as next of kin.",
+    "refs": [
+      "ref-1116",
+      "ref-1121",
+      "ref-1122"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1121"
+      },
+      {
+        "area": "Trysil",
+        "place": "Hammmersgaard, Trysil",
+        "type": "home",
+        "key": "ref-1121",
+        "year": 1875
+      },
+      {
+        "area": "Trysil",
+        "place": "Opseth, Trysil",
+        "type": "home",
+        "key": "ref-1122",
+        "year": 1888
+      }
+    ],
+    "citations": [
+      [
+        "Inga · Ministerialbok for Trysil prestegjeld 1881-1897 (0428P)",
+        "references/da/pd00000031153855.html",
+        "ref-1116"
+      ],
+      [
+        "002 Thea Tørrisdatter · Folketelling 1875 for 0428P Trysil prestegjeld",
+        "references/da/pf01052074003516.html",
+        "ref-1121"
+      ],
+      [
+        "Thea Tørrisdtr · Ministerialbok for Trysil prestegjeld, Trysil sokn 1881-1897 (0428P)",
+        "references/da/pg00000002939498.html",
+        "ref-1122"
+      ]
+    ]
+  },
+  {
+    "id": 52008,
+    "n": "Johanne Olsdatter Opseth",
+    "sex": "F",
+    "y": "b. 1867",
+    "pa": [
+      52006,
+      52007
+    ],
+    "refs": [
+      "ref-1121",
+      "ref-1118"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1121"
+      },
+      {
+        "area": "Trysil",
+        "place": "Hammmersgaard, Trysil",
+        "type": "home",
+        "key": "ref-1121",
+        "year": 1875
+      },
+      {
+        "area": "Trysil",
+        "place": "Opseth, Trysil",
+        "type": "home",
+        "key": "ref-1118",
+        "year": 1891
+      }
+    ],
+    "nb": "Tellingen i 1875 fører Johanne Olsdatter som datter av Ole Olsen og Thea Tørrisdatter i Trysil. I 1891 står Johanne Olsdatter Opseth med samme fødselsår i husstanden til enkemannen Ola Olsen. Der bor også Inga.",
+    "en": "The 1875 census lists Johanne Olsdatter as the daughter of Ole Olsen and Thea Tørrisdatter in Trysil. In 1891, Johanne Olsdatter Opseth is listed with the same birth year in widower Ola Olsen’s household. Inga also lived there.",
+    "citations": [
+      [
+        "002 Thea Tørrisdatter · Folketelling 1875 for 0428P Trysil prestegjeld",
+        "references/da/pf01052074003516.html",
+        "ref-1121"
+      ],
+      [
+        "009 Inga Olsdatter Opseth · Folketelling 1891 for 0428 Trysil herred",
+        "references/da/pf01052740005059.html",
+        "ref-1118"
+      ]
+    ]
+  },
+  {
+    "id": 52009,
+    "n": "Ingeborg Olsdatter Opseth",
+    "sex": "F",
+    "y": "b. 1869",
+    "pa": [
+      52006,
+      52007
+    ],
+    "refs": [
+      "ref-1121",
+      "ref-1118"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1121"
+      },
+      {
+        "area": "Trysil",
+        "place": "Hammmersgaard, Trysil",
+        "type": "home",
+        "key": "ref-1121",
+        "year": 1875
+      },
+      {
+        "area": "Trysil",
+        "place": "Opseth, Trysil",
+        "type": "home",
+        "key": "ref-1118",
+        "year": 1891
+      }
+    ],
+    "nb": "Tellingen i 1875 fører Ingeborg Olsdatter som datter av Ole Olsen og Thea Tørrisdatter i Trysil. I 1891 står Ingeborg Olsdatter Opseth med samme fødselsår i husstanden til enkemannen Ola Olsen. Der bor også Inga.",
+    "en": "The 1875 census lists Ingeborg Olsdatter as the daughter of Ole Olsen and Thea Tørrisdatter in Trysil. In 1891, Ingeborg Olsdatter Opseth is listed with the same birth year in widower Ola Olsen’s household. Inga also lived there.",
+    "citations": [
+      [
+        "002 Thea Tørrisdatter · Folketelling 1875 for 0428P Trysil prestegjeld",
+        "references/da/pf01052074003516.html",
+        "ref-1121"
+      ],
+      [
+        "009 Inga Olsdatter Opseth · Folketelling 1891 for 0428 Trysil herred",
+        "references/da/pf01052740005059.html",
+        "ref-1118"
+      ]
+    ]
+  },
+  {
+    "id": 52010,
+    "n": "Olaf Olsen Opseth",
+    "sex": "M",
+    "y": "b. 1872",
+    "pa": [
+      52006,
+      52007
+    ],
+    "refs": [
+      "ref-1121",
+      "ref-1118"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1121"
+      },
+      {
+        "area": "Trysil",
+        "place": "Hammmersgaard, Trysil",
+        "type": "home",
+        "key": "ref-1121",
+        "year": 1875
+      },
+      {
+        "area": "Trysil",
+        "place": "Opseth, Trysil",
+        "type": "home",
+        "key": "ref-1118",
+        "year": 1891
+      }
+    ],
+    "nb": "Tellingen i 1875 fører Olaf Olsen som sønn av Ole Olsen og Thea Tørrisdatter i Trysil. I 1891 står Olaf Olsen Opseth med samme fødselsår i husstanden til enkemannen Ola Olsen. Der bor også Inga.",
+    "en": "The 1875 census lists Olaf Olsen as the son of Ole Olsen and Thea Tørrisdatter in Trysil. In 1891, Olaf Olsen Opseth is listed with the same birth year in widower Ola Olsen’s household. Inga also lived there.",
+    "citations": [
+      [
+        "002 Thea Tørrisdatter · Folketelling 1875 for 0428P Trysil prestegjeld",
+        "references/da/pf01052074003516.html",
+        "ref-1121"
+      ],
+      [
+        "009 Inga Olsdatter Opseth · Folketelling 1891 for 0428 Trysil herred",
+        "references/da/pf01052740005059.html",
+        "ref-1118"
+      ]
+    ]
+  },
+  {
+    "id": 52011,
+    "n": "Tørris Olsen Opseth",
+    "sex": "M",
+    "y": "b. 1875",
+    "pa": [
+      52006,
+      52007
+    ],
+    "refs": [
+      "ref-1121",
+      "ref-1118"
+    ],
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1121"
+      },
+      {
+        "area": "Trysil",
+        "place": "Hammmersgaard, Trysil",
+        "type": "home",
+        "key": "ref-1121",
+        "year": 1875
+      },
+      {
+        "area": "Trysil",
+        "place": "Opseth, Trysil",
+        "type": "home",
+        "key": "ref-1118",
+        "year": 1891
+      }
+    ],
+    "nb": "Tellingen i 1875 fører Tørris Olsen som sønn av Ole Olsen og Thea Tørrisdatter i Trysil. I 1891 står Tørris Olsen Opseth med samme fødselsår i husstanden til enkemannen Ola Olsen. Der bor også Inga.",
+    "en": "The 1875 census lists Tørris Olsen as the son of Ole Olsen and Thea Tørrisdatter in Trysil. In 1891, Tørris Olsen Opseth is listed with the same birth year in widower Ola Olsen’s household. Inga also lived there.",
+    "citations": [
+      [
+        "002 Thea Tørrisdatter · Folketelling 1875 for 0428P Trysil prestegjeld",
+        "references/da/pf01052074003516.html",
+        "ref-1121"
+      ],
+      [
+        "009 Inga Olsdatter Opseth · Folketelling 1891 for 0428 Trysil herred",
+        "references/da/pf01052740005059.html",
+        "ref-1118"
+      ]
+    ]
+  },
+  {
+    "id": 52012,
+    "n": "Per Johansen Nordby",
+    "sex": "M",
+    "y": "b. 1911",
+    "pa": [
+      52002,
+      52003
+    ],
+    "refs": [
+      "ref-1114"
+    ],
+    "t": "Single-source lead",
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1114"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "nb": "På Storjordet i 1920 står Per Johansen Nordby som sønn i husholdningen til Johan Oskar og Inga Nordby. Tellingen oppgir Trysil som fødested. Inga er oppført som hustru. Morskapet må bekreftes i en annen kilde.",
+    "en": "At Storjordet in 1920, Per Johansen Nordby is listed as a son in the household of Johan Oskar and Inga Nordby. The census gives Trysil as the birthplace and lists Inga as wife. The maternal link needs independent confirmation.",
+    "citations": [
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ]
+    ]
+  },
+  {
+    "id": 52013,
+    "n": "Ola Johansen Nordby",
+    "sex": "M",
+    "y": "b. 1913",
+    "pa": [
+      52002,
+      52003
+    ],
+    "refs": [
+      "ref-1114"
+    ],
+    "t": "Single-source lead",
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1114"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "nb": "På Storjordet i 1920 står Ola Johansen Nordby som sønn i husholdningen til Johan Oskar og Inga Nordby. Tellingen oppgir Trysil som fødested. Inga er oppført som hustru. Morskapet må bekreftes i en annen kilde.",
+    "en": "At Storjordet in 1920, Ola Johansen Nordby is listed as a son in the household of Johan Oskar and Inga Nordby. The census gives Trysil as the birthplace and lists Inga as wife. The maternal link needs independent confirmation.",
+    "citations": [
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ]
+    ]
+  },
+  {
+    "id": 52014,
+    "n": "Knut Johansen Nordby",
+    "sex": "M",
+    "y": "b. 1914",
+    "pa": [
+      52002,
+      52003
+    ],
+    "refs": [
+      "ref-1114"
+    ],
+    "t": "Single-source lead",
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1114"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "nb": "På Storjordet i 1920 står Knut Johansen Nordby som sønn i husholdningen til Johan Oskar og Inga Nordby. Tellingen oppgir Trysil som fødested. Inga er oppført som hustru. Morskapet må bekreftes i en annen kilde.",
+    "en": "At Storjordet in 1920, Knut Johansen Nordby is listed as a son in the household of Johan Oskar and Inga Nordby. The census gives Trysil as the birthplace and lists Inga as wife. The maternal link needs independent confirmation.",
+    "citations": [
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ]
+    ]
+  },
+  {
+    "id": 52015,
+    "n": "Tora Johansdatter Nordby",
+    "sex": "F",
+    "y": "b. 1916",
+    "pa": [
+      52002,
+      52003
+    ],
+    "refs": [
+      "ref-1114"
+    ],
+    "t": "Single-source lead",
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1114"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "nb": "På Storjordet i 1920 står Tora Johansdatter Nordby som datter i husholdningen til Johan Oskar og Inga Nordby. Tellingen oppgir Trysil som fødested. Inga er oppført som hustru. Morskapet må bekreftes i en annen kilde.",
+    "en": "At Storjordet in 1920, Tora Johansdatter Nordby is listed as a daughter in the household of Johan Oskar and Inga Nordby. The census gives Trysil as the birthplace and lists Inga as wife. The maternal link needs independent confirmation.",
+    "citations": [
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ]
+    ]
+  },
+  {
+    "id": 52016,
+    "n": "John Ingvar Johansen Nordby",
+    "sex": "M",
+    "y": "b. 1917",
+    "pa": [
+      52002,
+      52003
+    ],
+    "refs": [
+      "ref-1114"
+    ],
+    "t": "Single-source lead",
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1114"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "nb": "På Storjordet i 1920 står John Ingvar Johansen Nordby som sønn i husholdningen til Johan Oskar og Inga Nordby. Tellingen oppgir Trysil som fødested. Inga er oppført som hustru. Morskapet må bekreftes i en annen kilde.",
+    "en": "At Storjordet in 1920, John Ingvar Johansen Nordby is listed as a son in the household of Johan Oskar and Inga Nordby. The census gives Trysil as the birthplace and lists Inga as wife. The maternal link needs independent confirmation.",
+    "citations": [
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ]
+    ]
+  },
+  {
+    "id": 52017,
+    "n": "Solveig Johansdatter Nordby",
+    "sex": "F",
+    "y": "b. 1920",
+    "pa": [
+      52002,
+      52003
+    ],
+    "refs": [
+      "ref-1114"
+    ],
+    "t": "Single-source lead",
+    "locations": [
+      {
+        "area": "Trysil",
+        "place": "Trysil",
+        "type": "birth",
+        "key": "ref-1114"
+      },
+      {
+        "area": "Trysil",
+        "place": "Storjordet, Trysil",
+        "type": "home",
+        "key": "ref-1114",
+        "year": 1920
+      }
+    ],
+    "nb": "På Storjordet i 1920 står Solveig Johansdatter Nordby som datter i husholdningen til Johan Oskar og Inga Nordby. Tellingen oppgir Trysil som fødested. Inga er oppført som hustru. Morskapet må bekreftes i en annen kilde.",
+    "en": "At Storjordet in 1920, Solveig Johansdatter Nordby is listed as a daughter in the household of Johan Oskar and Inga Nordby. The census gives Trysil as the birthplace and lists Inga as wife. The maternal link needs independent confirmation.",
+    "citations": [
+      [
+        "001 Johan Oskar Nordby · Folketelling 1920 for 0428 Trysil herred",
+        "references/da/pf01073721004619.html",
+        "ref-1114"
+      ]
+    ]
+  }
+]

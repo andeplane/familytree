@@ -5,14 +5,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-visual">
 <meta name="theme-color" content="#143f3d">
 <title data-en="Hafreager · Family map">Hafreager · Slektskart</title>
-<link rel="stylesheet" href="atlas.css?v=2">
+<link rel="stylesheet" href="atlas.css?v=3">
+<link rel="stylesheet" href="viewer.css">
 <script src="language.js"></script>
-<script type="module" src="atlas.js?v=2"></script>
+<script type="module" src="atlas.js?v=3"></script>
 </head>
 <body>
 <header>
-  <a id="tree" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-en="Family tree">Slektstre</span></a>
+  <a id="tree" href="./" aria-label="Slektstre" data-en-aria-label="Family tree"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-en="Family tree">Slektstre</span></a>
   <h1>Hafreager <i data-en="family map">slektskart</i></h1>
+  <button id="viewer" aria-haspopup="dialog"></button>
+  <label id="scope-box">
+   <span id="scope-title"></span>
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+   <select id="scope" aria-label="Hvem skal vises på kartet?" data-en-aria-label="Who should appear on the map?">
+    <option value="main" data-en="Main tree">Hovedtreet</option>
+    <option value="ancestors" data-en="My ancestors only">Kun mine aner</option>
+    <option value="close" data-en="My close family">Nær familie</option>
+    <option value="descendants" data-en="My descendants">Mine etterkommere</option>
+    <option value="everyone" data-en="Everyone in the register">Alle i registeret</option>
+   </select>
+  </label>
   <button id="language" lang="en">English</button>
   <button id="info" aria-label="Om kartet" data-en-aria-label="About the map"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg></button>
 </header>
@@ -54,14 +67,17 @@
  </aside>
  <section id="timeline" aria-label="Avspilling" data-en-aria-label="Playback">
    <div id="buttons">
-    <output for="year" id="stamp">1801</output>
+    <div id="interval">
+      <div id="ends"><span id="since"></span><i aria-hidden="true">→</i><output for="year phase" id="stamp">1801</output></div>
+      <input id="phase" type="range" min="0" max="1" step="0.001" value="1" aria-label="Spol innenfor året" data-en-aria-label="Scrub within the year">
+    </div>
     <button id="prev" aria-label="Ett år tilbake" data-en-aria-label="Previous year"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
     <button id="play" aria-label="Spill av" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path id="symbol" d="M6 3l14 9L6 21Z"/></svg></button>
     <button id="next" aria-label="Ett år fram" data-en-aria-label="Next year"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
     <button id="speed" aria-label="Avspillingshastighet" data-en-aria-label="Playback speed">1×</button>
    </div>
    <div id="ruler">
-    <input id="year" type="range" min="1590" max="2017" value="1801" step="1" aria-label="År" data-en-aria-label="Year">
+    <input id="year" type="range" min="1590" max="2017" value="1801" step="0.001" aria-label="År" data-en-aria-label="Year">
     <div id="ticks"></div>
    </div>
  </section>
@@ -74,8 +90,10 @@
 <dialog id="about">
  <form method="dialog"><h2 data-en="Reading the map">Slik leser du kartet</h2><button aria-label="Lukk" data-en-aria-label="Close">×</button></form>
  <p data-en="Each circle counts people once. Select it to see their names, dates and records. Drag or pinch to explore.">Hver person telles én gang. Trykk på en sirkel for å se navn, årstall og kilder. Dra med én finger og zoom med to.</p>
+ <h3 data-en="Who is included?">Hvem er med?</h3>
+ <p data-en="Choose your name at the top. Ancestors follows your parents’ lines. Close family includes you, your parents, siblings, partners, children, grandparents and grandchildren. Descendants follows your children’s lines. The main tree keeps added branches hidden until you search. Everyone includes those branches. All years also shows people without dates.">Velg navnet ditt øverst. «Kun mine aner» følger begge foreldrene dine bakover. «Nær familie» tar med deg, foreldre, søsken, partnere, barn, besteforeldre og barnebarn. «Mine etterkommere» følger barna framover. Hovedtreet viser ekstra grener ved søk. «Alle i registeret» tar med alle grenene. «Alle år» viser også personer uten årstall.</p>
  <h3 data-en="What changes each year?">Hva skjer fra år til år?</h3>
- <p data-en="A green + shows people appearing on the map for the first time. A copper line links two recorded places in the year of the later record. The actual route and moving date may be unknown. Zoom in to separate nearby places. Select the summary below the map for names, sources and replay.">Grønt plusstegn viser hvem som dukker opp på kartet for første gang. En kobberfarget bue forbinder to steder i det året den nyeste kilden gjelder. Vi kjenner ikke alltid reiseruten eller flytteåret. Zoom inn for å skille steder som ligger tett. Trykk på oppsummeringen under kartet for å se navn, åpne kilder eller spille året om igjen.</p>
+ <p data-en="The short slider covers one year. Drag to rewind or pause anywhere. Heart bubbles grow over nine months of playback for recorded births. A green + marks other first appearances. The timing is illustrative. A copper line links two recorded places in the year of the later record. The actual route and moving date may be unknown. Zoom in to separate nearby places. Select the summary below the map for names, sources and replay.">Den korte skyveknappen dekker ett år. Dra for å spole eller stoppe underveis. Hjertebobler vokser over ni måneder i avspillingen ved registrerte fødsler. Grønt plusstegn viser andre som dukker opp for første gang. Tidspunktet i animasjonen er illustrerende. En kobberfarget bue forbinder to steder i det året den nyeste kilden gjelder. Vi kjenner ikke alltid reiseruten eller flytteåret. Zoom inn for å skille steder som ligger tett. Trykk på oppsummeringen under kartet for å se navn, åpne kilder eller spille året om igjen.</p>
  <h3 data-en="Who lived at the same time?">Hvem levde samtidig?</h3>
  <p data-en="The timeline spans the first and last recorded years of each life. It uses birth and death dates, including approximate dates, or baptism, burial and dated residences where known. With only one year of evidence a person appears in that year only. All years includes undated profiles.">Tidslinjen går fra første til siste kjente år i hver persons liv. Vi bruker fødsel og død, også omtrentlige år, eller dåp, gravlegging og daterte bosteder der det finnes. Har vi bare ett år, vises personen kun det året. «Alle år» tar også med personer uten årstall.</p>
  <h3 data-en="Where did they live?">Hvor bodde de?</h3>

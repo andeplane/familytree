@@ -7,8 +7,9 @@
 <meta content="#143f3d" name="theme-color"/>
 <title data-en="Hafreager · Family tree">Hafreager · Slektstre</title>
 <meta content="Utforsk slektene Hafreager, Fehn, Christensen og Nytrøen gjennom et slektstre, historiske kilder og familiehistorier." data-en-content="Explore the Hafreager, Fehn, Christensen and Nytrøen families of Norway through a family tree, historical records and personal stories." name="description"/>
-<link href="style.css" rel="stylesheet"/>
-<script src="app.js" type="module"></script>
+<link href="style.css?v=3" rel="stylesheet"/>
+<link rel="stylesheet" href="viewer.css"/>
+<script src="app.js?v=3" type="module"></script>
 <script src="language.js"></script>
 
 </head>
@@ -21,22 +22,31 @@
 </svg><span>Hafreager <i data-en="family tree">slektstre</i></span>
 </a>
 <button aria-haspopup="dialog" aria-label="Finn en person" data-en-aria-label="Find a person" id="directory"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg><span data-en="Find a person">Finn en person</span><kbd>/</kbd></button>
-<nav><a href="map.html" id="atlas-link"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2Z M9 3v15m6-12v15"/></svg><span data-en="Map">Kart</span></a><button aria-label="View in English" id="language" lang="en"><span>English</span><b>EN</b></button><a class="book" data-en="History" data-en-href="history.pdf" href="history.nb.pdf">Historie</a><button aria-haspopup="dialog" data-en="Archive" id="library">Arkiv</button></nav>
+<button id="viewer" aria-haspopup="dialog" aria-label="Hvem er du?" data-en-aria-label="Who are you?"></button>
+<nav><a href="map.html" id="atlas-link" aria-label="Kart" data-en-aria-label="Map"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2Z M9 3v15m6-12v15"/></svg><span data-en="Map">Kart</span></a><button aria-label="View in English" id="language" lang="en"><span>English</span><b>EN</b></button><a class="book" data-en="History" data-en-href="history.pdf" href="history.nb.pdf">Historie</a><button aria-haspopup="dialog" data-en="Archive" id="library">Arkiv</button></nav>
 </header>
 <main>
 <section aria-label="Rullbart slektstre" data-en-aria-label="Scrollable family tree" id="map">
 <div class="controls">
 <div class="mode"><button aria-pressed="true" data-en="Everyone" id="all">Alle</button><button aria-pressed="false" data-en="Ancestors" id="anc">Aner</button></div>
 <span class="lineage" id="lineage" role="status"></span>
+<button id="fit-tree" aria-label="Vis hele treet" data-en-aria-label="Fit tree" title="Vis hele treet (1)" data-en-title="Fit tree (1)">
+  <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6M8 9h8v6H8z"/></svg>
+</button>
 <button aria-label="Sentrer på valgt person" data-en-aria-label="Centre on the selected person" data-en-title="Centre on the selected person" id="locate" title="Sentrer på valgt person">
 <svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" width="22"><circle cx="12" cy="12" r="7.8"></circle><circle cx="12" cy="12" fill="currentColor" r="2.4"></circle><path d="M12 1v4m0 14v4M1 12h4m14 0h4"></path></svg>
 </button>
-<div class="zoom"><button aria-label="Zoom ut" data-en-aria-label="Zoom out" id="out">−</button><button aria-label="Zoom inn" data-en-aria-label="Zoom in" id="in">+</button></div>
+<div class="zoom">
+  <button aria-label="Zoom ut" data-en-aria-label="Zoom out" id="out">−</button>
+  <button id="zoom-level" aria-haspopup="dialog" aria-controls="board-options" title="Zoom og hurtigtaster (?)" data-en-title="Zoom and shortcuts (?)">100%</button>
+  <button aria-label="Zoom inn" data-en-aria-label="Zoom in" id="in">+</button>
+</div>
 </div>
 <div aria-label="Slektstre. Rull eller dra for å utforske, og velg et kort." data-en-aria-label="Family tree. Scroll or drag to explore, then select a card." id="viewport" tabindex="0">
 <div id="plane"><div id="canvas"></div></div>
 </div>
 <div data-en="Loading the family tree…" id="hint" role="status">Laster slektstreet …</div>
+<div id="fit-hint" hidden data-en="Select a branch to zoom in">Velg en gren for å zoome inn</div>
 </section>
 <aside aria-label="Valgt person" data-en-aria-label="Selected person" id="sheet">
 <div id="grip" aria-hidden="true"></div>
@@ -49,8 +59,31 @@
 </section>
 </aside>
 </main>
+<dialog aria-labelledby="board-title" id="board-options">
+  <div class="modal-bar"><h2 id="board-title" data-en="Zoom and shortcuts">Zoom og hurtigtaster</h2><button aria-label="Lukk" data-en-aria-label="Close" data-close>×</button></div>
+  <div class="results">
+    <button id="fit-visible"><span data-en="Fit all visible cards">Vis alle synlige kort</span><kbd>1</kbd></button>
+    <button id="focus-selected"><span data-en="Centre on selection">Sentrer på valgt person</span><kbd>2</kbd></button>
+    <button id="actual-size"><span data-en="Actual size · 100%">Faktisk størrelse · 100 %</span><kbd>0</kbd></button>
+    <div><span data-en="Zoom in or out">Zoom inn eller ut</span><kbd>+ / −</kbd></div>
+    <div><span data-en="Find a person">Finn en person</span><kbd>/</kbd></div>
+    <div><span data-en="Clear selection">Fjern markering</span><kbd>Esc</kbd></div>
+    <label for="wheel-mode" data-en="Scroll behaviour">Rulling</label>
+    <select id="wheel-mode">
+      <option value="auto" data-en="Automatic">Automatisk</option>
+      <option value="mouse" data-en="Mouse wheel · zoom">Musehjul · zoom</option>
+      <option value="trackpad" data-en="Trackpad · pan">Styreflate · flytt</option>
+    </select>
+    <p data-en="Drag to move the tree. You can also hold Space while dragging or use the middle mouse button. The mouse wheel zooms at the pointer. On a trackpad, scroll with two fingers to move and pinch to zoom.">Dra for å flytte treet. Du kan også holde mellomromstasten inne mens du drar, eller bruke den midterste museknappen. Musehjulet zoomer ved pekeren. På en styreflate kan du rulle med to fingre for å flytte og knipe for å zoome.</p>
+    <p data-en="On a touch screen, drag with one finger and pinch with two.">På en berøringsskjerm kan du dra med én finger og knipe med to.</p>
+  </div>
+</dialog>
 <dialog aria-labelledby="names-title" id="names">
 <div class="modal-bar"><h2 id="names-title"></h2><button aria-label="Lukk listen" data-close="" data-en-aria-label="Close list">×</button></div>
+<div id="descendant-search" hidden>
+  <input type="search" id="descendant-query" aria-label="Søk i etterkommere" data-en-aria-label="Search descendants" placeholder="Søk i etterkommere" data-en-placeholder="Search descendants" autocorrect="off" autocomplete="off" enterkeyhint="search">
+  <div id="descendant-count" role="status"></div>
+</div>
 <div class="results" id="names-list"></div>
 </dialog>
 <dialog aria-labelledby="people-title" id="finder">
@@ -59,7 +92,7 @@
 <input aria-label="Navn, gård, sted eller søkeord" autocomplete="off" autofocus="" data-en-aria-label="Name, farm, place or keyword" data-en-placeholder="Name, farm, place or keyword" id="search" placeholder="Navn, gård, sted eller søkeord" type="search" enterkeyhint="search" autocorrect="off" spellcheck="false"/>
 <select aria-label="Filtrer slektninger" data-en-aria-label="Filter relatives" id="filter">
 <option data-en="All people" value="all">Alle personer</option><option data-en="Selected person’s ancestors" value="direct">Aner til valgt person</option>
-<option data-en="Jan Jakob’s side" value="father">Jan Jakobs side</option><option data-en="Anne’s side" value="mother">Annes side</option>
+<option data-en="Your father’s side" value="father">Din fars side</option><option data-en="Your mother’s side" value="mother">Din mors side</option>
 <option data-en="First cousins" value="first">Søskenbarn</option><option data-en="Second cousins" value="second">Tremenninger</option>
 <option data-en="All cousin generations" value="cousins">Søskenbarn og fjernere slektninger</option><option data-en="Before 1700" value="early">Før 1700</option>
 <option data-en="Probable links" value="check">Sannsynlig slektskap</option><option data-en="Exclude unverified single-source entries" value="core">Skjul ubekreftede opplysninger fra én kilde</option><option data-en="One source · unverified" value="leads">Én kilde · ubekreftet</option>
@@ -79,9 +112,11 @@
 <a href="records/"><b data-en="Original records">Originaldokumenter</b><small data-en="58 archival scans and a farm photograph">58 skannede arkivdokumenter og et bilde av gården</small></a>
 <a href="references/"><b data-en="Saved sources">Lagrede kilder</b><small data-en="Search the preserved scans, documents and catalogue records">Søk i skannede sider, dokumenter og katalogoppføringer</small></a>
 <a data-en-href="charts.pdf" href="charts.nb.pdf"><b data-en="Printable trees">Slektstavler</b><small data-en="Two ancestor charts and selected cousin branches · PDF">To anetavler og utvalgte slektsgrener · PDF</small></a>
-<a data-en-href="family.csv" download="" href="family.nb.csv"><b data-en="Family index">Personregister</b><small data-en="Names, relationships, notes and record links · CSV">Navn, slektskap, notater og kildelenker · CSV</small></a>
-<a data-en-href="family.ged" download="" href="family.nb.ged"><b data-en="Genealogy data">Slektsdata</b><small data-en="GEDCOM 5.5.1 with provisional links explained in notes">GEDCOM 5.5.1 med merknader om usikre slektskap</small></a>
+<a data-en-href="family.csv" download="" href="family.nb.csv"><b data-en="Family index">Personregister</b><small data-en="Earlier edition · 749 profiles · CSV">Tidligere utgave · 749 profiler · CSV</small></a>
+<a data-en-href="family.ged" download="" href="family.nb.ged"><b data-en="Genealogy data">Slektsdata</b><small data-en="Earlier edition · 749 profiles · GEDCOM 5.5.1">Tidligere utgave · 749 profiler · GEDCOM 5.5.1</small></a>
 <a data-en-href="https://github.com/andeplane/familytree/blob/main/SOURCES.md" href="https://github.com/andeplane/familytree/blob/main/SOURCES.nb.md"><b data-en="Research sources">Kildeveiledning</b><small data-en="How to interpret the records and evidence labels">Slik tolker du kildene og opplysningene i treet</small></a>
+<a href="https://github.com/andeplane/familytree/blob/main/GRENOVERSIKT.md"><b data-en="Family branches">Grenoversikt</b><small data-en="Counts, ancestors and open questions for each branch · Norwegian">Aner, etterkommere og manglende foreldre i hver gren</small></a>
+<a href="https://github.com/andeplane/familytree/blob/main/FORSKNINGSPLAN.md"><b data-en="Research plan">Forskningsplan</b><small data-en="Following each line back and tracing descendants · Norwegian">Fra søskenflokken bakover i tid og fram igjen</small></a>
 <footer>Anders Hafreager · <a data-en="Open source on GitHub" href="https://github.com/andeplane/familytree">Åpen kildekode på GitHub</a></footer>
 </div>
 </dialog>

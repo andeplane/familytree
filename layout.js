@@ -43,6 +43,9 @@ export function arrange(people, directOnly, {id=1, generation, wide=true, anchor
       children(p).forEach(x => add(x,-1));
     }
   }
+  // A cousin may have children below the starting generation.
+  const offset=-Math.min(...depth.values());
+  if(offset)for(const [key,g] of depth)depth.set(key,g+offset);
   const layers = [];
   function put(g,id) {
     const row = layers[g] ??= new Map();
@@ -61,7 +64,7 @@ export function arrange(people, directOnly, {id=1, generation, wide=true, anchor
   }
   // Give the two sides contiguous space. Keep couples side by side, with
   // additional partners extending outwards from the direct line.
-  layers[0].get(root).key = 0;
+  layers[offset].get(root).key = 0;
   for (const row of layers) {
     for (const v of row.values()) {
       if (v.key === undefined) continue;
@@ -259,7 +262,7 @@ export function arrange(people, directOnly, {id=1, generation, wide=true, anchor
         const lane=delta*Math.min(12,(STEP-H-32)/Math.max(1,lanes.length-1));
         const depth=v.branch===undefined ? null : v.g-focus.g;
         links.push({ids:[id,...parents.map(n=>n.id)],child:v,depth,lane,
-          possible:!!people[id].t.match(/Probable|lead/)});
+          possible:/Probable|lead/.test(people[id].t)||parents.some(n=>people[n.id].t==='Probable link')});
       }
     }
   }

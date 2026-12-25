@@ -1,75 +1,86 @@
-// All effects belong to one calendar year. Reproject on pan/zoom using
-// the original clock so a redraw never starts another trip.
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const icon='<svg viewBox="0 0 20 20"><circle cx="10" cy="6" r="4"/><path d="M3 18v-2a7 5 0 0 1 14 0v2Z"/></svg>';
-let started=-Infinity,rate=1;
-reduced.addEventListener('change',event=>{
-  if(!event.matches)return;
-  started=-Infinity;
-  for(const animation of document.getElementById('surface').getAnimations({subtree:true}))animation.cancel();
-});
-export function startMotion(speed){
-  started=matchMedia(reduced.media).matches?-Infinity:performance.now();
-  rate=speed;
-}
+import {birthProgress} from './timeline.js?v=3';
 
-function animate(el,frames,delay,duration){
-  const elapsed=performance.now()-started;
-  if(reduced.matches||rate>2||elapsed>=(delay+duration)/rate||!el.animate)return;
-  el.animate(frames,{delay:delay/rate-elapsed,duration:duration/rate,fill:'backwards',easing:'ease-in-out'});
-}
-
-function journey(path,people){
-  const [x,y,cx,cy,u,v]=path;
-  const frames=[];
-  for(let i=0;i<=30;i++){
-    const t=i/30,s=1-t;
-    const a=s*s*x+2*s*t*cx+t*t*u,b=s*s*y+2*s*t*cy+t*t*v;
-    frames.push({transform:'translate('+a+'px,'+b+'px)',opacity:Math.min(1,i/2,(30-i)/3)});
-  }
-  const layer=document.getElementById('travellers');
-  for(let i=0;i<people;i++){
-    const token=document.createElement('i');
-    token.innerHTML=icon;
-    layer.append(token);
-    animate(token,frames,80+i*210,1450);
-  }
+// Progress is a pure function of the shared timeline position. Rebuilding
+// the projection, pausing and scrubbing backwards all use the same frame.
+export const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const person='<svg viewBox="0 0 20 20"><circle cx="10" cy="6" r="4"/><path d="M3 18v-2a7 5 0 0 1 14 0v2Z"/></svg>';
+const heart='<svg viewBox="0 0 24 24"><path d="M12 21 3.6 12.5C-2 6 6.3-.8 12 5.7 17.7-.8 26 6 20.4 12.5Z"/></svg>';
+const clamp=n=>Math.max(0,Math.min(1,n));
+const smooth=p=>p*p*(3-2*p);
+let updates=[];
+export function showPhase(phase){
+  for(const update of updates)update(reduced.matches?1:phase);
 }
 
 function drawRoute([x,y],[u,v],count){
   const dx=u-x,dy=v-y,length=Math.hypot(dx,dy);
-  // At small scales the endpoints may lie inside the same pin.
-  if(length<46)return '';
+  if(length<46)return;
   const bend=Math.min(.22,110/length);
   const cx=(x+u)/2-dy*bend,cy=(y+v)/2+dx*bend;
   const line='M'+x+' '+y+' Q'+cx+' '+cy+' '+u+' '+v;
-  journey([x,y,cx,cy,u,v],count);
   const angle=Math.atan2(dy,dx)*180/Math.PI;
   const arrow='translate('+((x+u+2*cx)/4)+' '+((y+v+2*cy)/4)+') rotate('+angle+')';
-  return '<path d="'+line+'" stroke="#fffef9" stroke-width="5"/>'+
-    '<path d="'+line+'" stroke="#b35225" stroke-dasharray="5 5" stroke-width="2.5"/>'+
+  const group=document.createElementNS('http://www.w3.org/2000/svg','g');
+  group.innerHTML='<path d="'+line+'" stroke="#fffef9" stroke-width="5"/>'+
+    '<path d="'+line+'" stroke="#bd754b" stroke-dasharray="4 6" stroke-width="2"/>'+
     '<circle cx="'+x+'" cy="'+y+'" r="5" stroke="#fffef9" fill="#a44821"/>'+
-    '<path d="M-6-6 7 0-6 6-3 0Z" fill="#a44821" stroke="#fffef9" stroke-width="1.5" transform="'+arrow+'"/>';
+    '<path d="M-6-6 7 0-6 6-3 0Z" fill="#a44821" stroke="#fffef9" stroke-width="1.5" transform="'+arrow+'"/>'+
+    '<path d="'+line+'" stroke="#ae4b20" stroke-width="3" pathLength="1" stroke-dasharray="1 1"/>';
+  document.getElementById('trails').append(group);
+  const trail=group.lastElementChild;
+  updates.push(p=>trail.setAttribute('stroke-dashoffset',1-p));
+  for(let i=0;i<count;i++){
+    const token=document.createElement('i');
+    token.innerHTML=person;
+    document.getElementById('travellers').append(token);
+    // Keep people who share endpoints a little apart during the journey.
+    const spacing=Math.min(.21,44/length);
+    updates.push(p=>{
+      const t=p+Math.sin(Math.PI*p)*spacing*((count-1)/2-i),s=1-t;
+      const a=s*s*x+2*s*t*cx+t*t*u,b=s*s*y+2*s*t*cy+t*t*v;
+      const opacity=clamp(Math.min(p,1-p)*15);
+      token.style.transform='translate3d('+a+'px,'+b+'px,0) scale('+(.6+.4*opacity)+')';
+      token.style.opacity=opacity;
+    });
+  }
 }
 
-function badge(g,n,moved,index){
+function badge(g,n,moved){
   const el=document.createElement('i');
   el.className=moved?'new-place':'new-person';
   el.setAttribute('aria-hidden','true');
-  el.innerHTML=icon+(moved?'':'+'+n);
+  el.innerHTML=person+(moved?'':'+'+n);
   g.pin.append(el);
-  const delay=moved?0:Math.min(index*65,350);
-  animate(el,[
-    {transform:'translateY(8px) scale(.2)',opacity:0},
-    {transform:'translateY(-6px) scale(1.14)',opacity:1,offset:.6},
-    {transform:'translateY(0) scale(1)',opacity:1}
-  ],delay,500);
-  const b=g.pin.firstChild;
-  animate(b,[{transform:'scale('+(n===g.n&&!moved?0:1)+')'},{transform:'scale(1.14)'},{transform:'scale(1)'}],delay,480);
+  updates.push(p=>{
+    const k=smooth(clamp((p-(moved?.72:.52))/(moved?.28:.46)));
+    el.style.transform='scale('+k+')';el.style.opacity=k;
+  });
 }
-
-export function paintMotion({moves,arrivals},groups,project){
+function bubbles(g,n){
+  // Two simultaneous births get two individual bubbles, even within one
+  // cluster. For larger groups a count keeps nearby place names readable.
+  const edge=g.pin.classList.contains('near-top');
+  const side=g.x>g.pin.parentElement.clientWidth-60?-1:1;
+  const count=n>2?1:n;
+  for(let i=0;i<count;i++){
+    const el=document.createElement('i');
+    el.className='birth-bubble';el.setAttribute('aria-hidden','true');
+    el.innerHTML=heart+(n>2?'+'+n:'');
+    g.pin.append(el);
+    updates.push(p=>{
+      const k=birthProgress(p),rise=smooth(k);
+      const size=Math.sqrt(k)*(1+.18*Math.sin(k*Math.PI));
+      const x=(count===2?(i-.5)*30:0)*side*rise;
+      const y=(edge?1:-1)*(10+26*rise+Math.sin(Math.PI*k)*8);
+      el.style.transform='translate(-50%,-50%) translate('+x+'px,'+y+'px) scale('+size+')';
+      el.style.opacity=clamp(k*5);
+    });
+  }
+}
+export function paintMotion({moves,arrivals},groups,project,phase){
+  updates=[];
   document.getElementById('travellers').replaceChildren();
+  document.getElementById('trails').replaceChildren();
   const routes=new Map(),newcomers=new Map(),destinations=new Set();
   const groupFor=area=>groups.find(g=>g.names.includes(area));
   for(const {from,to} of moves){
@@ -79,18 +90,26 @@ export function paintMotion({moves,arrivals},groups,project){
     const g=groupFor(to.area);
     if(g)destinations.add(g);
   }
-  for(const {to} of arrivals){
+  for(const {to,birth} of arrivals){
     const g=groupFor(to.area);
-    if(g)newcomers.set(g,(newcomers.get(g)||0)+1);
+    if(!g)continue;
+    if(!newcomers.has(g))newcomers.set(g,{born:0,other:0});
+    newcomers.get(g)[birth?'born':'other']++;
   }
-  let paths='';
-  for(const route of routes.values())paths+=drawRoute(route.from,route.to,route.count);
-  document.getElementById('trails').innerHTML=paths;
-  let index=0;
-  for(const [g,n] of newcomers)badge(g,n,false,index++);
+  for(const route of routes.values())drawRoute(route.from,route.to,route.count);
+  for(const [g,{born,other}] of newcomers){
+    if(born)bubbles(g,born);
+    if(other)badge(g,other,false);
+    if(g.n===born+other)updates.push(p=>{
+      const k=smooth(clamp((p-.54)/.46));
+      g.pin.firstChild.style.transform='scale('+(.45+.55*k)+')';
+      g.pin.firstChild.style.opacity=.28+.72*k;
+    });
+  }
   for(const g of destinations){
     g.pin.classList.add('destination');
-    if(!newcomers.has(g))badge(g,0,true,0);
-    animate(g.pin.firstChild,[{transform:'scale(1)'},{transform:'scale(1.19)'},{transform:'scale(1)'}],1460,480);
+    if(!newcomers.has(g))badge(g,0,true);
+    updates.push(p=>g.pin.firstChild.style.transform='scale('+(1+.17*Math.sin(Math.PI*clamp((p-.8)*5)))+')');
   }
+  showPhase(phase);
 }

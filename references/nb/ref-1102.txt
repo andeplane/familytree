@@ -1,0 +1,49 @@
+Østlendingen · 21. februar 2014 · s. 37
+==================================
+
+Bare katalogopplysninger. Hele avissiden er tilgjengelig via bibliotekets lesetjeneste.
+Her finner du henvisningen til avissiden. Skanningen og avskriften er ikke gjengitt her.
+
+Nasjonalbiblioteket
+Katalogtittel   Østlendingen
+Utgitt  2014-02-21
+Utgave           114-44-1
+Omfang    52 sider i katalogen
+URN       URN:NBN:no-nb_digavis_ostlendingen_null_null_20140221_114_44_1
+Tilgang    LIBRARY
+Rettigheter    copyrighted
+
+
+Kildehenvisning
+https://www.nb.no/items/d4b91f426a882481b4ec88a59814e561?page=36
+
+Katalogoppføring
+https://api.nb.no/catalog/v1/items/d4b91f426a882481b4ec88a59814e561
+
+REF-1102 · Katalogopplysninger hentet 2026-12-25
+
+English
+-------
+Østlendingen · 21 Feb 2014 · p. 37
+==================================
+
+Catalogue record only. The library restricts full access to its reading service.
+This record identifies the source. It contains no page image or transcription.
+
+National Library of Norway (Nasjonalbiblioteket)
+Catalogue title   Østlendingen
+Publication date  2014-02-21
+Edition           114-44-1
+Digital extent    52 pages in the catalogue record
+Library URN       URN:NBN:no-nb_digavis_ostlendingen_null_null_20140221_114_44_1
+Library access    LIBRARY
+Library rights    copyrighted
+
+
+Original citation
+https://www.nb.no/items/d4b91f426a882481b4ec88a59814e561?page=36
+
+Catalogue record
+https://api.nb.no/catalog/v1/items/d4b91f426a882481b4ec88a59814e561
+
+REF-1102 · Catalogue information retrieved 2026-12-25

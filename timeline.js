@@ -32,7 +32,12 @@ export function changesAt(records,year){
     const to=locationAt(r,year);
     if(!to?.area)continue;
     const from=visibleIn(r,year-1)&&locationAt(r,year-1);
-    if(!from?.area)arrivals.push({r,to});
+    if(!from?.area){
+      // A baptism, estimated birth or first recorded address isn't a birth.
+      const born=Number(r.p.y.match(/^b\. (\d{4})\b/)?.[1]);
+      const birth=r.locations.find(e=>e.type==='birth'&&e.area===to.area&&(e.year??born)===year);
+      arrivals.push({r,to,birth});
+    }
     else if(to.type==='home'&&to.year===year&&['home','birth'].includes(from.type)&&
       from.area!==to.area&&!includesArea[from.area]?.includes(to.area)&&
       !includesArea[to.area]?.includes(from.area)){
@@ -40,4 +45,16 @@ export function changesAt(records,year){
     }
   }
   return {moves,arrivals};
+}
+
+// A timestamp is continuous. At an integer the interval ending in that
+// year is complete, so a saved year always resolves to the same snapshot.
+export function intervalAt(time,first,last){
+  const position=Math.min(last,Math.max(first,time));
+  const year=Math.ceil(position);
+  return {year,phase:position-(year-1)};
+}
+
+export function birthProgress(phase){
+  return Math.max(0,Math.min(1,(phase-.25)/.75));
 }

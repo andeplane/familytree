@@ -1,0 +1,21 @@
+#viewer{display:flex;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:44px;max-width:250px;padding:0 10px;border:1px solid #ffffff55;border-radius:10px;background:#ffffff0b;font:600 14px/1.25 system-ui,sans-serif;color:white;cursor:pointer}
+#viewer svg{stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none;width:18px;height:18px;flex:none}
+#viewer .dropdown{width:14px;height:14px}
+#viewer span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#viewer .viewer-given{display:none}
+#identity-picker{padding:16px 20px;width:min(460px,94vw);max-height:min(80dvh,calc(var(--view-height,100dvh) - 20px));border:0;border-radius:16px;background:#fffef9;color:#143f3d}
+#identity-picker[open]{display:flex;flex-direction:column}
+#identity-picker form{display:flex;align-items:center;justify-content:space-between;flex:none}
+#identity-picker h2{font:25px Georgia,serif;margin:0}
+#identity-picker button{cursor:pointer;min-height:44px;border:0;background:none;color:inherit}
+#identity-picker form button{font-size:26px;min-width:44px;padding:0}
+#identity-picker p{font-size:14px;line-height:1.45;margin:4px 0 12px;color:#41635f}
+#identity-search{width:100%;font:16px system-ui;padding:9px 12px;border-radius:9px;border:1px solid #9ab5ac;background:white;color:inherit;min-height:44px;flex:none}
+#identity-options{overflow:auto;overscroll-behavior:contain;margin-top:9px;min-height:0;font:14px system-ui}
+#identity-options button{display:block;font:18px/1.3 Georgia,serif;width:100%;border-bottom:1px solid #ccdcd6;padding:10px 8px;text-align:left}
+#identity-options small{display:block;font:13px/1.43 system-ui;color:#46605e;margin-top:2px}
+#identity-options button[aria-pressed=true],#identity-options button:hover{background:#e6f1ec}
+#viewer:hover{background:#ffffff22}
+@media(max-width:450px){#viewer{padding-inline:6px;gap:4px;font-size:13px}#viewer .dropdown,#viewer .viewer-full{display:none}#viewer .viewer-given{display:block}}
+@media(max-height:520px){#identity-picker{padding:5px 12px;max-height:95dvh}#identity-picker p{display:none}}
+.short-view #identity-picker p{display:none}

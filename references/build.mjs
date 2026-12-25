@@ -5,6 +5,7 @@ const read = name => JSON.parse(readFileSync(file(name),'utf8'));
 const sources = read('manifest.json');
 const labels = read('labels.nb.json');
 const names = Object.fromEntries(Object.entries(read('../people.json')).map(([id,p])=>[id,p.n]));
+for(const r of read('../descendants.json'))names[r.id]=r.n;
 const entries = Object.entries(sources).map(([url,r])=>{
   const {key,people,path,collection,kind,captured,title,note,citation}=r;
   return {url,key,people,path,access:r.access,viewer:r.viewer,collection,kind,captured,title,note,citation,

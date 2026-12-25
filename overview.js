@@ -1,7 +1,7 @@
 const escape = text => String(text).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 
-export function overview(lineage, people, nb) {
+export function overview(lineage, people, nb, viewer) {
   const rows = lineage.rows;
   if (rows.length < 2) return '';
 
@@ -29,7 +29,7 @@ export function overview(lineage, people, nb) {
     const root = node === rows[0][0];
     dots += `<circle cx="${x}" cy="${y}" r="${r}" data-go="${node.id}" data-row="${node.g}"` +
       (root ? ' fill="#103e3b" stroke="#a8d1c0" stroke-width="2.5"' : '') +
-      `><title>${escape(people[node.id].n)}</title></circle>`;
+      `><title>${escape(people[node.id].n + ' · ' + viewer.relation(node.id).label)}</title></circle>`;
   }
   const label = nb ? depth + (depth===1?" generasjon tilbake":" generasjoner tilbake") : `${depth} generation${depth === 1 ? '' : 's'} back`;
   return `<section class="overview">

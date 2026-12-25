@@ -208,7 +208,7 @@ console.log('Selected-person layouts passed');
 
 // Map facts must point back to the same person's sources. Do not backdate
 // a later residence or count people without dated evidence in any one year.
-import { record, locationAt, visibleIn, changesAt } from './timeline.js';
+import { record, locationAt, visibleIn, changesAt, intervalAt, birthProgress } from './timeline.js';
 import { placeLabel } from './places.js';
 const places = JSON.parse(readFileSync(new URL('./places.json',import.meta.url),'utf8'));
 const records = {};
@@ -244,14 +244,42 @@ for (const id of [3,10002]) {
   assert.ok(visibleIn(records[id],1963) && !visibleIn(records[id],1962));
 }
 
+// Whole years end an interval. Scrubbing past an endpoint holds its frame.
+{
+  const frame = time => intervalAt(time, 1590, 2017);
+  assert.deepEqual(frame(1589), frame(1590));
+  assert.deepEqual(frame(1962.5), {year: 1963, phase: .5});
+  assert.deepEqual(frame(1963), {year: 1963, phase: 1});
+  assert.deepEqual(frame(1963.125), {year: 1964, phase: .125});
+  assert.deepEqual(frame(2018), {year: 2017, phase: 1});
+  assert.deepEqual([0, .125, .25, .625, 1].map(birthProgress), [0, 0, 0, .5, 1]);
+}
+
 // A first appearance on the map is distinct from a change of residence.
 {
   const all = Object.values(records);
   const { moves, arrivals } = changesAt(all, 1963);
   for (const id of [3, 10002]) {
-    assert.ok(arrivals.some(({r,to}) => r.id === id && to.type === 'birth' && to.area === 'Oslo'));
+    const twin = arrivals.find(({r}) => r.id === id);
+    assert.equal(twin.to.type, 'birth');
+    assert.equal(twin.to.area, 'Oslo');
+    assert.deepEqual(twin.birth, twin.to);
     assert.ok(!moves.some(({r}) => r.id === id));
   }
+  // The census home can take precedence over the birth in the same area.
+  const [sigrid] = changesAt([records[5]], 1920).arrivals;
+  assert.equal(sigrid.to.type, 'home');
+  assert.equal(sigrid.birth.area, 'Holla');
+  assert.equal(sigrid.birth.type, 'birth');
+  // First homes, a baptism and an approximate year are not exact births.
+  for (const [id,year] of [[6,1958], [7,1958], [176,1766], [33,1816]]) {
+    const [arrival] = changesAt([records[id]], year).arrivals;
+    assert.equal(arrival.birth, undefined, 'Unconfirmed birth for '+id);
+  }
+  const elsewhere = record(5, people[5], [
+    {type: 'birth', area: 'Holla'}, {type: 'home', area: 'Oslo', year: 1920}
+  ]);
+  assert.equal(changesAt([elsewhere], 1920).arrivals[0].birth, undefined);
   for (const id of [6, 7]) {
     assert.ok(moves.some(({r,from,to}) => r.id === id && from.area === 'Værøy' && to.area === 'Larvik'));
   }

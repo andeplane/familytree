@@ -8,7 +8,19 @@ import { fileURLToPath } from 'node:url';
 const root = realpathSync(fileURLToPath(new URL('../', import.meta.url)));
 const read = name => readFileSync(join(root, name), 'utf8').replace(/^\uFEFF/, '');
 const people = JSON.parse(read('people.json'));
+const counts=JSON.parse(read('references/counts.json'));
+const extra=JSON.parse(read('descendants.json'));
 const manifest = JSON.parse(read('references/manifest.json'));
+const archive=new Map(Object.values(manifest).map(r=>[r.key,r]));
+for(const r of extra){
+  assert.ok(!people[r.id],'Duplicate profile '+r.id);
+  people[r.id]={src:r.refs.map(key=>{
+    const item=archive.get(key);
+    assert.ok(item,'Missing source '+key);
+    return [item.title,item.path,key];
+  })};
+}
+assert.equal(Object.keys(people).length,counts.profiles);
 const supplement = JSON.parse(read('references/supplement.json'));
 const linkedPages = new Set();
 const byKey = new Map(), files = new Map();
@@ -19,7 +31,7 @@ function checkPageLinks(text, name) {
 }
 const kinds = {}, formats = {};
 const entries = Object.entries(manifest);
-assert.equal(entries.length, 687, 'Unexpected reference count. Check for additions or omissions.');
+assert.equal(entries.length, counts.sources, 'Unexpected reference count. Check for additions or omissions.');
 
 for (const [url, ref] of entries) {
   const upstream = new URL(url);

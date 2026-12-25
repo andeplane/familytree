@@ -1,5 +1,6 @@
 {
   "1": {
+    "sex": "M",
     "n": "Anders Hafreager",
     "r": "Starting person",
     "a": true,
@@ -48,6 +49,7 @@
     "shared": []
   },
   "2": {
+    "sex": "M",
     "n": "Jan Jakob Hafreager",
     "r": "Father",
     "a": true,
@@ -111,6 +113,7 @@
     "asParent": "Father"
   },
   "4": {
+    "sex": "M",
     "n": "Nils Jakob Hafreager",
     "r": "Grandfather",
     "a": true,
@@ -208,6 +211,7 @@
     "asParent": "Father"
   },
   "5": {
+    "sex": "F",
     "n": "Sigrid Marie Fehn",
     "r": "Grandmother",
     "a": true,
@@ -335,6 +339,7 @@
     "asParent": "Mother"
   },
   "8": {
+    "sex": "M",
     "n": "Lars Hafreager",
     "r": "Great-grandfather",
     "a": true,
@@ -421,6 +426,7 @@
     "asParent": "Father"
   },
   "9": {
+    "sex": "F",
     "n": "Astrid Christensen",
     "r": "Great-grandmother",
     "a": true,
@@ -507,6 +513,7 @@
     "asParent": "Mother"
   },
   "10": {
+    "sex": "M",
     "n": "Anders Kristensen Fehn",
     "r": "Great-grandfather",
     "a": true,
@@ -623,6 +630,7 @@
     "asParent": "Father"
   },
   "11": {
+    "sex": "F",
     "n": "Gunhild Maria Fehn",
     "r": "Great-grandmother",
     "a": true,
@@ -718,6 +726,7 @@
     "asParent": "Mother"
   },
   "16": {
+    "sex": "M",
     "n": "Jakob Simonsen Hafreager",
     "r": "2× great-grandfather",
     "a": true,
@@ -796,6 +805,7 @@
     "asParent": "Father"
   },
   "17": {
+    "sex": "F",
     "n": "Jensine Larsdatter",
     "r": "2× great-grandmother",
     "a": true,
@@ -866,6 +876,7 @@
     "asParent": "Mother"
   },
   "18": {
+    "sex": "M",
     "n": "Nils Christensen",
     "r": "2× great-grandfather",
     "a": true,
@@ -937,6 +948,7 @@
     "asParent": "Father"
   },
   "19": {
+    "sex": "F",
     "n": "Severine Jacobsdatter Follaug",
     "r": "2× great-grandmother",
     "a": true,
@@ -1008,6 +1020,7 @@
     "asParent": "Mother"
   },
   "20": {
+    "sex": "M",
     "n": "Christen Andreas Andersen",
     "r": "2× great-grandfather",
     "a": true,
@@ -1069,6 +1082,7 @@
     "asParent": "Father"
   },
   "21": {
+    "sex": "F",
     "n": "Taran Andersdatter",
     "r": "2× great-grandmother",
     "a": true,
@@ -1125,6 +1139,7 @@
     "asParent": "Mother"
   },
   "22": {
+    "sex": "M",
     "n": "Halvor Halvorsen Fæhn",
     "r": "2× great-grandfather",
     "a": true,
@@ -1184,6 +1199,7 @@
     "asParent": "Father"
   },
   "23": {
+    "sex": "F",
     "n": "Anne Helene Andersdatter",
     "r": "2× great-grandmother",
     "a": true,
@@ -1278,6 +1294,7 @@
     "asParent": "Mother"
   },
   "32": {
+    "sex": "M",
     "n": "Simon Gundersen",
     "r": "3× great-grandfather",
     "a": true,
@@ -1347,6 +1364,7 @@
     "asParent": "Father"
   },
   "33": {
+    "sex": "F",
     "n": "Marie Petronelle Evensdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -1416,6 +1434,7 @@
     "asParent": "Mother"
   },
   "34": {
+    "sex": "M",
     "n": "Lars Larsen",
     "r": "3× great-grandfather",
     "a": true,
@@ -1472,6 +1491,7 @@
     "asParent": "Father"
   },
   "35": {
+    "sex": "F",
     "n": "Ingeborg Carine Jensdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -1534,6 +1554,7 @@
     "asParent": "Mother"
   },
   "36": {
+    "sex": "M",
     "n": "Christen Nilsen Ytterbøe",
     "r": "3× great-grandfather",
     "a": true,
@@ -1591,6 +1612,7 @@
     "asParent": "Father"
   },
   "37": {
+    "sex": "F",
     "n": "Anne Marie Arnesdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -1643,6 +1665,7 @@
     "asParent": "Mother"
   },
   "38": {
+    "sex": "M",
     "n": "Jacob Thorsen Follaug",
     "r": "3× great-grandfather",
     "a": true,
@@ -1700,6 +1723,7 @@
     "asParent": "Father"
   },
   "39": {
+    "sex": "F",
     "n": "Anne Svenkesdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -1757,6 +1781,7 @@
     "asParent": "Mother"
   },
   "40": {
+    "sex": "M",
     "n": "Anders Andersen Torsnæs",
     "r": "3× great-grandfather",
     "a": true,
@@ -1809,6 +1834,7 @@
     "asParent": "Father"
   },
   "41": {
+    "sex": "F",
     "n": "Kirsten Kjøstolsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -1861,6 +1887,7 @@
     "asParent": "Mother"
   },
   "42": {
+    "sex": "M",
     "n": "Anders Jonsen",
     "r": "3× great-grandfather",
     "a": true,
@@ -1913,6 +1940,7 @@
     "asParent": "Father"
   },
   "43": {
+    "sex": "F",
     "n": "Anne Simonsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -1970,6 +1998,7 @@
     "asParent": "Mother"
   },
   "44": {
+    "sex": "M",
     "n": "Halvor Halvorsen Susaas",
     "r": "3× great-grandfather",
     "a": true,
@@ -2017,6 +2046,7 @@
     "asParent": "Father"
   },
   "45": {
+    "sex": "F",
     "n": "Gunhild Jacobea Olsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -2069,6 +2099,7 @@
     "asParent": "Mother"
   },
   "46": {
+    "sex": "M",
     "n": "Anders Halvorsen Fæhn",
     "r": "3× great-grandfather",
     "a": true,
@@ -2116,6 +2147,7 @@
     "asParent": "Father"
   },
   "47": {
+    "sex": "F",
     "n": "Ingeborg Olsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -2163,6 +2195,7 @@
     "asParent": "Mother"
   },
   "64": {
+    "sex": "M",
     "n": "Gunder Jacobsen",
     "r": "4× great-grandfather",
     "a": true,
@@ -2238,6 +2271,7 @@
     "asParent": "Father"
   },
   "65": {
+    "sex": "F",
     "n": "Kirsten Maria Sørensdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2311,6 +2345,7 @@
     "asParent": "Mother"
   },
   "66": {
+    "sex": "M",
     "n": "Even Andersen",
     "r": "4× great-grandfather",
     "a": true,
@@ -2356,6 +2391,7 @@
     "asParent": "Father"
   },
   "67": {
+    "sex": "F",
     "n": "Birthe Mathea Christensdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2408,6 +2444,7 @@
     "asParent": "Mother"
   },
   "68": {
+    "sex": "M",
     "n": "Lars Thronsen",
     "r": "4× great-grandfather",
     "a": true,
@@ -2448,6 +2485,7 @@
     "asParent": "Father"
   },
   "70": {
+    "sex": "M",
     "n": "Jens Olsen",
     "r": "4× great-grandfather",
     "a": true,
@@ -2498,6 +2536,7 @@
     "asParent": "Father"
   },
   "71": {
+    "sex": "F",
     "n": "Christine Maria Nielsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2543,6 +2582,7 @@
     "asParent": "Mother"
   },
   "72": {
+    "sex": "M",
     "n": "Nils Nilsen Ytterbøe",
     "r": "4× great-grandfather",
     "a": true,
@@ -2588,6 +2628,7 @@
     "asParent": "Father"
   },
   "73": {
+    "sex": "F",
     "n": "Karen Christensdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2638,6 +2679,7 @@
     "asParent": "Mother"
   },
   "74": {
+    "sex": "M",
     "n": "Arne Christensen Wasdalen",
     "r": "4× great-grandfather",
     "a": true,
@@ -2688,6 +2730,7 @@
     "asParent": "Father"
   },
   "75": {
+    "sex": "F",
     "n": "Ingeborg Nilsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2728,6 +2771,7 @@
     "asParent": "Mother"
   },
   "76": {
+    "sex": "M",
     "n": "Thor Andersen Skauen",
     "r": "4× great-grandfather",
     "a": true,
@@ -2778,6 +2822,7 @@
     "asParent": "Father"
   },
   "77": {
+    "sex": "F",
     "n": "Marie Jacobsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2823,6 +2868,7 @@
     "asParent": "Mother"
   },
   "78": {
+    "sex": "M",
     "n": "Svenke Larsen",
     "r": "4× great-grandfather",
     "a": true,
@@ -2868,6 +2914,7 @@
     "asParent": "Father"
   },
   "79": {
+    "sex": "F",
     "n": "Anne Cathrine Olsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2908,6 +2955,7 @@
     "asParent": "Mother"
   },
   "92": {
+    "sex": "M",
     "n": "Halvor Andersen Fæhn",
     "r": "4× great-grandfather",
     "a": true,
@@ -2951,6 +2999,7 @@
     "asParent": "Father"
   },
   "93": {
+    "sex": "F",
     "n": "Kirsten Jensdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -2999,6 +3048,7 @@
     "asParent": "Mother"
   },
   "146": {
+    "sex": "M",
     "n": "Christen Pedersen Vasdalen",
     "r": "5× great-grandfather",
     "a": true,
@@ -3041,6 +3091,7 @@
     "asParent": "Father"
   },
   "147": {
+    "sex": "F",
     "n": "Anne Arnesdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -3083,6 +3134,7 @@
     "asParent": "Mother"
   },
   "80": {
+    "sex": "M",
     "n": "Anders Andersen Torsnæs",
     "r": "4× great-grandfather",
     "a": true,
@@ -3131,6 +3183,7 @@
     "asParent": "Father"
   },
   "81": {
+    "sex": "F",
     "n": "Liv Augensdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -3181,6 +3234,7 @@
     "asParent": "Mother"
   },
   "82": {
+    "sex": "M",
     "n": "Kjøstol Christensen Haatvedt",
     "r": "4× great-grandfather",
     "a": true,
@@ -3224,6 +3278,7 @@
     "asParent": "Father"
   },
   "83": {
+    "sex": "F",
     "n": "Maria Pedersdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -3267,6 +3322,7 @@
     "asParent": "Mother"
   },
   "84": {
+    "sex": "M",
     "n": "Jon Olsen Hvale",
     "r": "4× great-grandfather",
     "a": true,
@@ -3317,6 +3373,7 @@
     "asParent": "Father"
   },
   "85": {
+    "sex": "F",
     "n": "Maria Bjørnsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -3365,6 +3422,7 @@
     "asParent": "Mother"
   },
   "86": {
+    "sex": "M",
     "n": "Simon Olsen Klovedal",
     "r": "4× great-grandfather",
     "a": true,
@@ -3408,6 +3466,7 @@
     "asParent": "Father"
   },
   "87": {
+    "sex": "F",
     "n": "Taran Larsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -3456,6 +3515,7 @@
     "asParent": "Mother"
   },
   "88": {
+    "sex": "M",
     "n": "Halvor Halvorsen Susaas",
     "r": "4× great-grandfather",
     "a": true,
@@ -3499,6 +3559,7 @@
     "asParent": "Father"
   },
   "89": {
+    "sex": "F",
     "n": "Ingeborg Jensdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -3542,6 +3603,7 @@
     "asParent": "Mother"
   },
   "90": {
+    "sex": "M",
     "n": "Ole Kjøstolsen Fosse",
     "r": "4× great-grandfather",
     "a": true,
@@ -3585,6 +3647,7 @@
     "asParent": "Father"
   },
   "91": {
+    "sex": "F",
     "n": "Anne Nilsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -3628,6 +3691,7 @@
     "asParent": "Mother"
   },
   "94": {
+    "sex": "M",
     "n": "Ole Sivertsen Moane",
     "r": "4× great-grandfather",
     "a": true,
@@ -3671,6 +3735,7 @@
     "asParent": "Father"
   },
   "95": {
+    "sex": "F",
     "n": "Anne Nilsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -3714,6 +3779,7 @@
     "asParent": "Mother"
   },
   "3": {
+    "sex": "F",
     "n": "Anne Nytrøen",
     "r": "Mother",
     "a": true,
@@ -3787,6 +3853,7 @@
     "asParent": "Mother"
   },
   "6": {
+    "sex": "M",
     "n": "Karl Laurits Arvid Christensen",
     "r": "Grandfather",
     "a": true,
@@ -3871,6 +3938,7 @@
     "asParent": "Father"
   },
   "7": {
+    "sex": "F",
     "n": "Bodil Nytrøen",
     "r": "Grandmother",
     "a": true,
@@ -3998,6 +4066,7 @@
     "asParent": "Mother"
   },
   "12": {
+    "sex": "M",
     "n": "Karl Johan Vold Christensen",
     "r": "Great-grandfather",
     "a": true,
@@ -4077,6 +4146,7 @@
     "asParent": "Father"
   },
   "13": {
+    "sex": "F",
     "n": "Konstanse Marie Hansen",
     "r": "Great-grandmother",
     "a": true,
@@ -4156,6 +4226,7 @@
     "asParent": "Mother"
   },
   "14": {
+    "sex": "M",
     "n": "Odd Nytrøen",
     "r": "Great-grandfather",
     "a": true,
@@ -4269,6 +4340,7 @@
     "asParent": "Father"
   },
   "15": {
+    "sex": "F",
     "n": "Brynhild Petersdatter Lomnes",
     "r": "Great-grandmother",
     "a": true,
@@ -4354,6 +4426,7 @@
     "asParent": "Mother"
   },
   "24": {
+    "sex": "M",
     "n": "Johannes Ludvig Marius Kristensen",
     "r": "2× great-grandfather",
     "a": true,
@@ -4439,6 +4512,7 @@
     "asParent": "Father"
   },
   "25": {
+    "sex": "F",
     "n": "Nanna Indianne Olsen",
     "r": "2× great-grandmother",
     "a": true,
@@ -4500,6 +4574,7 @@
     "asParent": "Mother"
   },
   "26": {
+    "sex": "M",
     "n": "Haakon Edvin Johan Hansen",
     "r": "2× great-grandfather",
     "a": true,
@@ -4556,6 +4631,7 @@
     "asParent": "Father"
   },
   "27": {
+    "sex": "F",
     "n": "Beret Kristine Johansdatter",
     "r": "2× great-grandmother",
     "a": true,
@@ -4612,6 +4688,7 @@
     "asParent": "Mother"
   },
   "28": {
+    "sex": "M",
     "n": "Ole Estensen Nytrøen",
     "r": "2× great-grandfather",
     "a": true,
@@ -4708,6 +4785,7 @@
     "asParent": "Father"
   },
   "29": {
+    "sex": "F",
     "n": "Ingeborg Olava Olsdatter Strand",
     "r": "2× great-grandmother",
     "a": true,
@@ -4813,6 +4891,7 @@
     "asParent": "Mother"
   },
   "30": {
+    "sex": "M",
     "n": "Peter Sæmingsen Lomnes",
     "r": "2× great-grandfather",
     "a": true,
@@ -4881,6 +4960,7 @@
     "asParent": "Father"
   },
   "31": {
+    "sex": "F",
     "n": "Johanna Johansdatter",
     "r": "2× great-grandmother",
     "a": true,
@@ -4949,6 +5029,7 @@
     "asParent": "Mother"
   },
   "48": {
+    "sex": "M",
     "n": "Christen Olai Christoffersen",
     "r": "3× great-grandfather",
     "a": true,
@@ -5024,6 +5105,7 @@
     "asParent": "Father"
   },
   "49": {
+    "sex": "F",
     "n": "Bolette Andrea Bøjesen Vold",
     "r": "3× great-grandmother",
     "a": true,
@@ -5109,6 +5191,7 @@
     "asParent": "Mother"
   },
   "50": {
+    "sex": "M",
     "n": "Christian Maas Olsen",
     "r": "3× great-grandfather",
     "a": true,
@@ -5171,6 +5254,7 @@
     "asParent": "Father"
   },
   "51": {
+    "sex": "F",
     "n": "Dorthea Ovidia Hardie",
     "r": "3× great-grandmother",
     "a": true,
@@ -5240,6 +5324,7 @@
     "asParent": "Mother"
   },
   "52": {
+    "sex": "M",
     "n": "Hans Eriksen",
     "r": "3× great-grandfather",
     "a": true,
@@ -5284,6 +5369,7 @@
     "asParent": "Father"
   },
   "53": {
+    "sex": "F",
     "n": "Anne Regine Olsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -5323,6 +5409,7 @@
     "asParent": "Mother"
   },
   "54": {
+    "sex": "M",
     "n": "Johan Petter Edvard Kristensen",
     "r": "3× great-grandfather",
     "a": true,
@@ -5404,6 +5491,7 @@
     "asParent": "Father"
   },
   "55": {
+    "sex": "F",
     "n": "Kirsten Marie Johansdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -5453,6 +5541,7 @@
     "asParent": "Mother"
   },
   "56": {
+    "sex": "M",
     "n": "Esten Eriksen",
     "r": "3× great-grandfather",
     "a": true,
@@ -5525,6 +5614,7 @@
     "asParent": "Father"
   },
   "57": {
+    "sex": "F",
     "n": "Sigrid Olsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -5577,6 +5667,7 @@
     "asParent": "Mother"
   },
   "58": {
+    "sex": "M",
     "n": "Ole Hansen",
     "r": "3× great-grandfather",
     "a": true,
@@ -5671,6 +5762,7 @@
     "asParent": "Father"
   },
   "59": {
+    "sex": "F",
     "n": "Inger Evensdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -5756,6 +5848,7 @@
     "asParent": "Mother"
   },
   "60": {
+    "sex": "M",
     "n": "Sæming Samuel Pedersen",
     "r": "3× great-grandfather",
     "a": true,
@@ -5818,6 +5911,7 @@
     "asParent": "Father"
   },
   "61": {
+    "sex": "F",
     "n": "Siri Sæmingsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -5880,6 +5974,7 @@
     "asParent": "Mother"
   },
   "62": {
+    "sex": "M",
     "n": "Johan Johansen Berget",
     "r": "3× great-grandfather",
     "a": true,
@@ -5937,6 +6032,7 @@
     "asParent": "Father"
   },
   "63": {
+    "sex": "F",
     "n": "Marte Olsdatter",
     "r": "3× great-grandmother",
     "a": true,
@@ -5989,6 +6085,7 @@
     "asParent": "Mother"
   },
   "96": {
+    "sex": "M",
     "n": "Christopher Christiansen",
     "r": "4× great-grandfather",
     "a": true,
@@ -6044,6 +6141,7 @@
     "asParent": "Father"
   },
   "97": {
+    "sex": "F",
     "n": "Else Kirstine Pedersdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -6094,6 +6192,7 @@
     "asParent": "Mother"
   },
   "98": {
+    "sex": "M",
     "n": "Johannes Larsen Vold",
     "r": "4× great-grandfather",
     "a": true,
@@ -6154,6 +6253,7 @@
     "asParent": "Father"
   },
   "100": {
+    "sex": "M",
     "n": "Ole Jensen",
     "r": "4× great-grandfather",
     "a": true,
@@ -6199,6 +6299,7 @@
     "asParent": "Father"
   },
   "101": {
+    "sex": "F",
     "n": "Caroline Kirstine Pedersdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -6244,6 +6345,7 @@
     "asParent": "Mother"
   },
   "102": {
+    "sex": "M",
     "n": "Johan Bertrand Hardie",
     "r": "4× great-grandfather",
     "a": true,
@@ -6331,6 +6433,7 @@
     "asParent": "Father"
   },
   "103": {
+    "sex": "F",
     "n": "Ingeborg Marthe Evensdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -6395,6 +6498,16 @@
         "Census · pf01053173000224",
         "references/da/pf01053173000224.html",
         "ref-137"
+      ],
+      [
+        "003 Nikolai Hardi · Folketelling 1875 for 1857P Værøy prestegjeld",
+        "references/da/pf01052433000166.html",
+        "ref-940"
+      ],
+      [
+        "Johan Bertrand · Ministerialbok for Værøy prestegjeld 1846-1879 (1857P)",
+        "references/da/pd00000003013184.html",
+        "ref-941"
       ]
     ],
     "route": [
@@ -6410,6 +6523,7 @@
     "asParent": "Mother"
   },
   "112": {
+    "sex": "M",
     "n": "Erik Jonsen Strømseng",
     "r": "4× great-grandfather",
     "a": true,
@@ -6468,6 +6582,7 @@
     "asParent": "Father"
   },
   "113": {
+    "sex": "F",
     "n": "Anne Jonsdatter Moan",
     "r": "4× great-grandmother",
     "a": true,
@@ -6526,6 +6641,7 @@
     "asParent": "Mother"
   },
   "114": {
+    "sex": "M",
     "n": "Ole Halvorsen Hektoen",
     "r": "4× great-grandfather",
     "a": true,
@@ -6589,6 +6705,7 @@
     "asParent": "Father"
   },
   "115": {
+    "sex": "F",
     "n": "Gullaug Jonsdatter Kveberg",
     "r": "4× great-grandmother",
     "a": true,
@@ -6652,6 +6769,7 @@
     "asParent": "Mother"
   },
   "120": {
+    "sex": "M",
     "n": "Peder Pedersen",
     "r": "4× great-grandfather",
     "a": true,
@@ -6715,6 +6833,7 @@
     "asParent": "Father"
   },
   "121": {
+    "sex": "F",
     "n": "Siri Sevaldsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -6773,6 +6892,7 @@
     "asParent": "Mother"
   },
   "122": {
+    "sex": "M",
     "n": "Seming Semingsen",
     "r": "4× great-grandfather",
     "a": true,
@@ -6836,6 +6956,7 @@
     "asParent": "Father"
   },
   "123": {
+    "sex": "F",
     "n": "Berte Gudmundsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -6884,6 +7005,7 @@
     "asParent": "Mother"
   },
   "124": {
+    "sex": "M",
     "n": "Johan Strømsøe",
     "r": "4× great-grandfather",
     "a": true,
@@ -6924,6 +7046,7 @@
     "asParent": "Father"
   },
   "125": {
+    "sex": "F",
     "n": "Gunild Sevaldsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -6964,6 +7087,7 @@
     "asParent": "Mother"
   },
   "126": {
+    "sex": "M",
     "n": "Ole Andersen",
     "r": "4× great-grandfather",
     "a": true,
@@ -7004,6 +7128,7 @@
     "asParent": "Father"
   },
   "127": {
+    "sex": "F",
     "n": "Berte Olsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -7044,6 +7169,7 @@
     "asParent": "Mother"
   },
   "160": {
+    "sex": "M",
     "n": "Anders Andersen Torsnæs",
     "r": "5× great-grandfather",
     "a": true,
@@ -7088,6 +7214,7 @@
     "asParent": "Father"
   },
   "161": {
+    "sex": "F",
     "n": "Maren Halvorsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7132,6 +7259,7 @@
     "asParent": "Mother"
   },
   "164": {
+    "sex": "M",
     "n": "Christen Kjøstolsen Haatvedt",
     "r": "5× great-grandfather",
     "a": true,
@@ -7176,6 +7304,7 @@
     "asParent": "Father"
   },
   "165": {
+    "sex": "F",
     "n": "Anna Halvorsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7220,6 +7349,7 @@
     "asParent": "Mother"
   },
   "166": {
+    "sex": "M",
     "n": "Peder Pedersen Fæhn",
     "r": "5× great-grandfather",
     "a": true,
@@ -7266,6 +7396,7 @@
     "asParent": "Father"
   },
   "167": {
+    "sex": "F",
     "n": "Anna Jørgensdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7310,6 +7441,7 @@
     "asParent": "Mother"
   },
   "168": {
+    "sex": "M",
     "n": "Ole Jonsen Hvale",
     "r": "5× great-grandfather",
     "a": true,
@@ -7361,6 +7493,7 @@
     "asParent": "Father"
   },
   "169": {
+    "sex": "F",
     "n": "Anna Tollefsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7405,6 +7538,7 @@
     "asParent": "Mother"
   },
   "170": {
+    "sex": "M",
     "n": "Bjørn Bjørnsen",
     "r": "5× great-grandfather",
     "a": true,
@@ -7449,6 +7583,7 @@
     "asParent": "Father"
   },
   "171": {
+    "sex": "F",
     "n": "Tore Jonsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7493,6 +7628,7 @@
     "asParent": "Mother"
   },
   "172": {
+    "sex": "M",
     "n": "Ole Simonsen Klovedal",
     "r": "5× great-grandfather",
     "a": true,
@@ -7539,6 +7675,7 @@
     "asParent": "Father"
   },
   "173": {
+    "sex": "F",
     "n": "Maria Gundersdatter Nes",
     "r": "5× great-grandmother",
     "a": true,
@@ -7580,6 +7717,7 @@
     "asParent": "Mother"
   },
   "174": {
+    "sex": "M",
     "n": "Lars Sørensen Helgen",
     "r": "5× great-grandfather",
     "a": true,
@@ -7624,6 +7762,7 @@
     "asParent": "Father"
   },
   "175": {
+    "sex": "F",
     "n": "Anne Simonsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7670,6 +7809,7 @@
     "asParent": "Mother"
   },
   "176": {
+    "sex": "M",
     "n": "Halvor Halvorsen Suusaas",
     "r": "5× great-grandfather",
     "a": true,
@@ -7714,6 +7854,7 @@
     "asParent": "Father"
   },
   "177": {
+    "sex": "F",
     "n": "Gunhild Clausdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7758,6 +7899,7 @@
     "asParent": "Mother"
   },
   "178": {
+    "sex": "M",
     "n": "Jens Augustinusen Graver",
     "r": "5× great-grandfather",
     "a": true,
@@ -7802,6 +7944,7 @@
     "asParent": "Father"
   },
   "179": {
+    "sex": "F",
     "n": "Kirsten Olsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7848,6 +7991,7 @@
     "asParent": "Mother"
   },
   "180": {
+    "sex": "M",
     "n": "Kjøstel Olsen Godtid",
     "r": "5× great-grandfather",
     "a": true,
@@ -7889,6 +8033,7 @@
     "asParent": "Father"
   },
   "181": {
+    "sex": "F",
     "n": "Gunhild Halvorsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -7930,6 +8075,7 @@
     "asParent": "Mother"
   },
   "182": {
+    "sex": "M",
     "n": "Nils Hansen",
     "r": "5× great-grandfather",
     "a": true,
@@ -7971,6 +8117,7 @@
     "asParent": "Father"
   },
   "183": {
+    "sex": "F",
     "n": "Susanne Svennungsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -8012,6 +8159,7 @@
     "asParent": "Mother"
   },
   "184": {
+    "sex": "M",
     "n": "Anders Steensen Wibetoe",
     "r": "5× great-grandfather",
     "a": true,
@@ -8056,6 +8204,7 @@
     "asParent": "Father"
   },
   "185": {
+    "sex": "F",
     "n": "Ragnild Hansdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -8100,6 +8249,7 @@
     "asParent": "Mother"
   },
   "186": {
+    "sex": "M",
     "n": "Jens Pedersen Aamtvedt",
     "r": "5× great-grandfather",
     "a": true,
@@ -8146,6 +8296,7 @@
     "asParent": "Father"
   },
   "187": {
+    "sex": "F",
     "n": "Ingeborg Monsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -8190,6 +8341,7 @@
     "asParent": "Mother"
   },
   "188": {
+    "sex": "M",
     "n": "Sivert Sørensen Brenne",
     "r": "5× great-grandfather",
     "a": true,
@@ -8234,6 +8386,7 @@
     "asParent": "Father"
   },
   "189": {
+    "sex": "F",
     "n": "Anne Jonsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -8278,6 +8431,7 @@
     "asParent": "Mother"
   },
   "190": {
+    "sex": "M",
     "n": "Nils Johannesen Namløs",
     "r": "5× great-grandfather",
     "a": true,
@@ -8322,6 +8476,7 @@
     "asParent": "Father"
   },
   "191": {
+    "sex": "F",
     "n": "Ingeborg Olsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -8366,6 +8521,7 @@
     "asParent": "Mother"
   },
   "320": {
+    "sex": "M",
     "n": "Anders Andersen Torsnæs",
     "r": "6× great-grandfather",
     "a": true,
@@ -8413,6 +8569,7 @@
     "asParent": "Father"
   },
   "321": {
+    "sex": "F",
     "n": "Maren Jensdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -8462,6 +8619,7 @@
     "asParent": "Mother"
   },
   "322": {
+    "sex": "M",
     "n": "Halvor Evensen Huve",
     "r": "6× great-grandfather",
     "a": true,
@@ -8504,6 +8662,7 @@
     "asParent": "Father"
   },
   "323": {
+    "sex": "F",
     "n": "Inger Knudsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -8549,6 +8708,7 @@
     "asParent": "Mother"
   },
   "328": {
+    "sex": "M",
     "n": "Kjøstol Tronsen Haatved",
     "r": "6× great-grandfather",
     "a": true,
@@ -8596,6 +8756,7 @@
     "asParent": "Father"
   },
   "329": {
+    "sex": "F",
     "n": "Gunhild Christensdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -8640,6 +8801,7 @@
     "asParent": "Mother"
   },
   "330": {
+    "sex": "M",
     "n": "Halvor Pedersen Hegland",
     "r": "6× great-grandfather",
     "a": true,
@@ -8682,6 +8844,7 @@
     "asParent": "Father"
   },
   "331": {
+    "sex": "F",
     "n": "Mari Thomasdatter Hegland",
     "r": "6× great-grandmother",
     "a": true,
@@ -8724,6 +8887,7 @@
     "asParent": "Mother"
   },
   "332": {
+    "sex": "M",
     "n": "Peder Jensen Omtvedt",
     "r": "6× great-grandfather",
     "a": true,
@@ -8774,6 +8938,7 @@
     "asParent": "Father"
   },
   "333": {
+    "sex": "F",
     "n": "Karen Pedersdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -8820,6 +8985,7 @@
     "asParent": "Mother"
   },
   "334": {
+    "sex": "M",
     "n": "Jørgen Pedersen Ytterbøe",
     "r": "6× great-grandfather",
     "a": true,
@@ -8864,6 +9030,7 @@
     "asParent": "Father"
   },
   "335": {
+    "sex": "F",
     "n": "Anna Thorsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -8908,6 +9075,7 @@
     "asParent": "Mother"
   },
   "336": {
+    "sex": "M",
     "n": "Jon Arvesen Hvale",
     "r": "6× great-grandfather",
     "a": true,
@@ -8953,6 +9121,7 @@
     "asParent": "Father"
   },
   "337": {
+    "sex": "F",
     "n": "Kirsten Olsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9000,6 +9169,7 @@
     "asParent": "Mother"
   },
   "338": {
+    "sex": "M",
     "n": "Tollef Jensen Baksaas",
     "r": "6× great-grandfather",
     "a": true,
@@ -9044,6 +9214,7 @@
     "asParent": "Father"
   },
   "339": {
+    "sex": "F",
     "n": "Anna Jensdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9093,6 +9264,7 @@
     "asParent": "Mother"
   },
   "340": {
+    "sex": "M",
     "n": "Bjørn Halvorssøn",
     "r": "6× great-grandfather",
     "a": true,
@@ -9138,6 +9310,7 @@
     "asParent": "Father"
   },
   "341": {
+    "sex": "F",
     "n": "Christine Danielsdatter Wolf",
     "r": "6× great-grandmother",
     "a": true,
@@ -9183,6 +9356,7 @@
     "asParent": "Mother"
   },
   "342": {
+    "sex": "M",
     "n": "Jon Torkildsen",
     "r": "6× great-grandfather",
     "a": true,
@@ -9228,6 +9402,7 @@
     "asParent": "Father"
   },
   "343": {
+    "sex": "F",
     "n": "Tore Olsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9270,6 +9445,7 @@
     "asParent": "Mother"
   },
   "344": {
+    "sex": "M",
     "n": "Simon Torbjørnsen Klovedahl",
     "r": "6× great-grandfather",
     "a": true,
@@ -9316,6 +9492,7 @@
     "asParent": "Father"
   },
   "345": {
+    "sex": "F",
     "n": "Karen Kjøstolsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9361,6 +9538,7 @@
     "asParent": "Mother"
   },
   "348": {
+    "sex": "M",
     "n": "Søren Larsen Roen",
     "r": "6× great-grandfather",
     "a": true,
@@ -9403,6 +9581,7 @@
     "asParent": "Father"
   },
   "349": {
+    "sex": "F",
     "n": "Taran Torstensdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9445,6 +9624,7 @@
     "asParent": "Mother"
   },
   "352": {
+    "sex": "M",
     "n": "Halvor Thorsen Baxaas",
     "r": "6× great-grandfather",
     "a": true,
@@ -9490,6 +9670,7 @@
     "asParent": "Father"
   },
   "353": {
+    "sex": "F",
     "n": "Aslaug Stenersdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9535,6 +9716,7 @@
     "asParent": "Mother"
   },
   "354": {
+    "sex": "M",
     "n": "Claus Nilsmundsen Romnæs",
     "r": "6× great-grandfather",
     "a": true,
@@ -9579,6 +9761,7 @@
     "asParent": "Father"
   },
   "355": {
+    "sex": "F",
     "n": "Anna Isaksdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9624,6 +9807,7 @@
     "asParent": "Mother"
   },
   "356": {
+    "sex": "M",
     "n": "Augustinus Jensen Graver",
     "r": "6× great-grandfather",
     "a": true,
@@ -9673,6 +9857,7 @@
     "asParent": "Father"
   },
   "357": {
+    "sex": "F",
     "n": "Aaste Tygesdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9717,6 +9902,7 @@
     "asParent": "Mother"
   },
   "359": {
+    "sex": "F",
     "n": "Kirsten Haraldsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9764,6 +9950,7 @@
     "asParent": "Mother"
   },
   "368": {
+    "sex": "M",
     "n": "Steen Andersen Hotved",
     "r": "6× great-grandfather",
     "a": true,
@@ -9809,6 +9996,7 @@
     "asParent": "Father"
   },
   "369": {
+    "sex": "F",
     "n": "Anne Nilsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9856,6 +10044,7 @@
     "asParent": "Mother"
   },
   "370": {
+    "sex": "M",
     "n": "Hans Evensen Wibeto",
     "r": "6× great-grandfather",
     "a": true,
@@ -9901,6 +10090,7 @@
     "asParent": "Father"
   },
   "371": {
+    "sex": "F",
     "n": "Karen Halvorsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -9948,6 +10138,7 @@
     "asParent": "Mother"
   },
   "374": {
+    "sex": "M",
     "n": "Mogens Olsen Kaasa",
     "r": "6× great-grandfather",
     "a": true,
@@ -9992,6 +10183,7 @@
     "asParent": "Father"
   },
   "375": {
+    "sex": "F",
     "n": "Anna Tronsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -10039,6 +10231,7 @@
     "asParent": "Mother"
   },
   "376": {
+    "sex": "M",
     "n": "Søren Sivertsen Fæn",
     "r": "6× great-grandfather",
     "a": true,
@@ -10084,6 +10277,7 @@
     "asParent": "Father"
   },
   "377": {
+    "sex": "F",
     "n": "Gunhild Olsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -10129,6 +10323,7 @@
     "asParent": "Mother"
   },
   "378": {
+    "sex": "M",
     "n": "Jon Endresen",
     "r": "6× great-grandfather",
     "a": true,
@@ -10171,6 +10366,7 @@
     "asParent": "Father"
   },
   "379": {
+    "sex": "F",
     "n": "Kari Tollefsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -10213,6 +10409,7 @@
     "asParent": "Mother"
   },
   "380": {
+    "sex": "M",
     "n": "Johannes Nilsen Namløs",
     "r": "6× great-grandfather",
     "a": true,
@@ -10260,6 +10457,7 @@
     "asParent": "Father"
   },
   "381": {
+    "sex": "F",
     "n": "Marthe Haraldsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -10307,6 +10505,7 @@
     "asParent": "Mother"
   },
   "382": {
+    "sex": "M",
     "n": "Ole Halvorsen",
     "r": "6× great-grandfather",
     "a": true,
@@ -10354,6 +10553,7 @@
     "asParent": "Father"
   },
   "383": {
+    "sex": "F",
     "n": "Berthe Hansdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -10399,6 +10599,7 @@
     "asParent": "Mother"
   },
   "640": {
+    "sex": "M",
     "n": "Anders Stenulfsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -10445,6 +10646,7 @@
     "asParent": "Father"
   },
   "641": {
+    "sex": "F",
     "n": "Kirsten Tollefsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -10491,6 +10693,7 @@
     "asParent": "Mother"
   },
   "642": {
+    "sex": "M",
     "n": "Jens Johannesen Graver",
     "r": "7× great-grandfather",
     "a": true,
@@ -10542,6 +10745,7 @@
     "asParent": "Father"
   },
   "643": {
+    "sex": "F",
     "n": "Anna Pedersdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -10593,6 +10797,7 @@
     "asParent": "Mother"
   },
   "646": {
+    "sex": "M",
     "n": "Knud Torgersen",
     "r": "7× great-grandfather",
     "a": true,
@@ -10636,6 +10841,7 @@
     "asParent": "Father"
   },
   "647": {
+    "sex": "F",
     "n": "Kirsten Gunnesdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -10682,6 +10888,7 @@
     "asParent": "Mother"
   },
   "656": {
+    "sex": "M",
     "n": "Tron Kjøstolsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -10726,6 +10933,7 @@
     "asParent": "Father"
   },
   "657": {
+    "sex": "F",
     "n": "Kirsten Pedersdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -10775,6 +10983,7 @@
     "asParent": "Mother"
   },
   "658": {
+    "sex": "M",
     "n": "Christen Sørensen Hanæs",
     "r": "7× great-grandfather",
     "a": true,
@@ -10818,6 +11027,7 @@
     "asParent": "Father"
   },
   "666": {
+    "sex": "M",
     "n": "Peder Jørgensen",
     "r": "7× great-grandfather",
     "a": true,
@@ -10861,6 +11071,7 @@
     "asParent": "Father"
   },
   "667": {
+    "sex": "F",
     "n": "Maren Gundersdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -10904,6 +11115,7 @@
     "asParent": "Mother"
   },
   "668": {
+    "sex": "M",
     "n": "Peder Tygesen Naas",
     "r": "7× great-grandfather",
     "a": true,
@@ -10947,6 +11159,7 @@
     "asParent": "Father"
   },
   "670": {
+    "sex": "M",
     "n": "Thor Biørnsen Holte",
     "r": "7× great-grandfather",
     "a": true,
@@ -10990,6 +11203,7 @@
     "asParent": "Father"
   },
   "672": {
+    "sex": "M",
     "n": "Arve Jonsen Wale",
     "r": "7× great-grandfather",
     "a": true,
@@ -11033,6 +11247,7 @@
     "asParent": "Father"
   },
   "673": {
+    "sex": "F",
     "n": "Anne Nilsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -11076,6 +11291,7 @@
     "asParent": "Mother"
   },
   "674": {
+    "sex": "M",
     "n": "Ole Nilsen Gvaala",
     "r": "7× great-grandfather",
     "a": true,
@@ -11120,6 +11336,7 @@
     "asParent": "Father"
   },
   "675": {
+    "sex": "F",
     "n": "Karen Halvorsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -11164,6 +11381,7 @@
     "asParent": "Mother"
   },
   "676": {
+    "sex": "M",
     "n": "Jens Jespersen Eie",
     "r": "7× great-grandfather",
     "a": true,
@@ -11207,6 +11425,7 @@
     "asParent": "Father"
   },
   "680": {
+    "sex": "M",
     "n": "Halvor Nilsen Svalestuen",
     "r": "7× great-grandfather",
     "a": true,
@@ -11250,6 +11469,7 @@
     "asParent": "Father"
   },
   "681": {
+    "sex": "F",
     "n": "Aslaug Bjørnsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -11293,6 +11513,7 @@
     "asParent": "Mother"
   },
   "682": {
+    "sex": "M",
     "n": "Daniel Mikkelsen Wolf",
     "r": "7× great-grandfather",
     "a": true,
@@ -11336,6 +11557,7 @@
     "asParent": "Father"
   },
   "683": {
+    "sex": "F",
     "n": "Maria Zachariasdatter Skanke",
     "r": "7× great-grandmother",
     "a": true,
@@ -11379,6 +11601,7 @@
     "asParent": "Mother"
   },
   "684": {
+    "sex": "M",
     "n": "Torkild Jonsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -11422,6 +11645,7 @@
     "asParent": "Father"
   },
   "685": {
+    "sex": "F",
     "n": "Torbjørg Jonsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -11465,6 +11689,7 @@
     "asParent": "Mother"
   },
   "688": {
+    "sex": "M",
     "n": "Torbjørn Olsen Løite",
     "r": "7× great-grandfather",
     "a": true,
@@ -11508,6 +11733,7 @@
     "asParent": "Father"
   },
   "689": {
+    "sex": "F",
     "n": "Anne Simonsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -11551,6 +11777,7 @@
     "asParent": "Mother"
   },
   "690": {
+    "sex": "M",
     "n": "Kjøstol Meelaas",
     "r": "7× great-grandfather",
     "a": true,
@@ -11594,6 +11821,7 @@
     "asParent": "Father"
   },
   "704": {
+    "sex": "M",
     "n": "Thor Olavson Østenaa",
     "r": "7× great-grandfather",
     "a": true,
@@ -11637,6 +11865,7 @@
     "asParent": "Father"
   },
   "705": {
+    "sex": "F",
     "n": "Marte Jørgensdatter Bøe",
     "r": "7× great-grandmother",
     "a": true,
@@ -11680,6 +11909,7 @@
     "asParent": "Mother"
   },
   "706": {
+    "sex": "M",
     "n": "Stener Thorsson Fjaagesund",
     "r": "7× great-grandfather",
     "a": true,
@@ -11723,6 +11953,7 @@
     "asParent": "Father"
   },
   "707": {
+    "sex": "F",
     "n": "Birgit Taraldsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -11766,6 +11997,7 @@
     "asParent": "Mother"
   },
   "708": {
+    "sex": "M",
     "n": "Nilsmund Ellingsen Voje",
     "r": "7× great-grandfather",
     "a": true,
@@ -11809,6 +12041,7 @@
     "asParent": "Father"
   },
   "710": {
+    "sex": "M",
     "n": "Isak Tomassen",
     "r": "7× great-grandfather",
     "a": true,
@@ -11852,6 +12085,7 @@
     "asParent": "Father"
   },
   "711": {
+    "sex": "F",
     "n": "Aase Nilsdatter Ausland",
     "r": "7× great-grandmother",
     "a": true,
@@ -11895,6 +12129,7 @@
     "asParent": "Mother"
   },
   "714": {
+    "sex": "M",
     "n": "Tyge Tollefsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -11938,6 +12173,7 @@
     "asParent": "Father"
   },
   "718": {
+    "sex": "M",
     "n": "Harald Svennungsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -11985,6 +12221,7 @@
     "asParent": "Father"
   },
   "719": {
+    "sex": "F",
     "n": "Karen Andersdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12034,6 +12271,7 @@
     "asParent": "Mother"
   },
   "736": {
+    "sex": "M",
     "n": "Anders Steensen Haatvedt",
     "r": "7× great-grandfather",
     "a": true,
@@ -12080,6 +12318,7 @@
     "asParent": "Father"
   },
   "737": {
+    "sex": "F",
     "n": "Marthe Gundersdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12125,6 +12364,7 @@
     "asParent": "Mother"
   },
   "738": {
+    "sex": "M",
     "n": "Nils Olsen Nambløs",
     "r": "7× great-grandfather",
     "a": true,
@@ -12172,6 +12412,7 @@
     "asParent": "Father"
   },
   "739": {
+    "sex": "F",
     "n": "Marthe Johannesdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12221,6 +12462,7 @@
     "asParent": "Mother"
   },
   "740": {
+    "sex": "M",
     "n": "Even Torjersen Wibeto",
     "r": "7× great-grandfather",
     "a": true,
@@ -12267,6 +12509,7 @@
     "asParent": "Father"
   },
   "741": {
+    "sex": "F",
     "n": "Ragnhild Hansdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12313,6 +12556,7 @@
     "asParent": "Mother"
   },
   "742": {
+    "sex": "M",
     "n": "Halvor Olsen Waløen",
     "r": "7× great-grandfather",
     "a": true,
@@ -12362,6 +12606,7 @@
     "asParent": "Father"
   },
   "743": {
+    "sex": "F",
     "n": "Karen Gundersdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12409,6 +12654,7 @@
     "asParent": "Mother"
   },
   "748": {
+    "sex": "M",
     "n": "Ole Nilsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -12454,6 +12700,7 @@
     "asParent": "Father"
   },
   "752": {
+    "sex": "M",
     "n": "Sivert Olsen Brenne",
     "r": "7× great-grandfather",
     "a": true,
@@ -12502,6 +12749,7 @@
     "asParent": "Father"
   },
   "753": {
+    "sex": "F",
     "n": "Maren Olsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12548,6 +12796,7 @@
     "asParent": "Mother"
   },
   "754": {
+    "sex": "M",
     "n": "Ole Johannesen Stuen",
     "r": "7× great-grandfather",
     "a": true,
@@ -12591,6 +12840,7 @@
     "asParent": "Father"
   },
   "755": {
+    "sex": "F",
     "n": "Maren Jacobsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12634,6 +12884,7 @@
     "asParent": "Mother"
   },
   "766": {
+    "sex": "M",
     "n": "Hans Rasmussen Jentved",
     "r": "7× great-grandfather",
     "a": true,
@@ -12679,6 +12930,7 @@
     "asParent": "Father"
   },
   "767": {
+    "sex": "F",
     "n": "Karen Ditlevsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -12722,6 +12974,7 @@
     "asParent": "Mother"
   },
   "1280": {
+    "sex": "M",
     "n": "Stenulf Torgrimsen",
     "r": "8× great-grandfather",
     "a": true,
@@ -12766,6 +13019,7 @@
     "asParent": "Father"
   },
   "1283": {
+    "sex": "F",
     "n": "Kirsten Tygesdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -12814,6 +13068,7 @@
     "asParent": "Mother"
   },
   "1284": {
+    "sex": "M",
     "n": "Johannes Svendsen",
     "r": "8× great-grandfather",
     "a": true,
@@ -12862,6 +13117,7 @@
     "asParent": "Father"
   },
   "1285": {
+    "sex": "F",
     "n": "Gunhild Gulliksdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -12909,6 +13165,7 @@
     "asParent": "Mother"
   },
   "1286": {
+    "sex": "M",
     "n": "Peder Jonsen Heisholt",
     "r": "8× great-grandfather",
     "a": true,
@@ -12954,6 +13211,7 @@
     "asParent": "Father"
   },
   "1287": {
+    "sex": "F",
     "n": "Ingeborg Gunnersdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13005,6 +13263,7 @@
     "asParent": "Mother"
   },
   "1294": {
+    "sex": "M",
     "n": "Gunne Sørensen Fæhn",
     "r": "8× great-grandfather",
     "a": true,
@@ -13049,6 +13308,7 @@
     "asParent": "Father"
   },
   "1295": {
+    "sex": "F",
     "n": "Ingerid Gundersdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13099,6 +13359,7 @@
     "asParent": "Mother"
   },
   "1436": {
+    "sex": "M",
     "n": "Svennung Haraldsen Fosse",
     "r": "8× great-grandfather",
     "a": true,
@@ -13143,6 +13404,7 @@
     "asParent": "Father"
   },
   "1437": {
+    "sex": "F",
     "n": "Maren Nilsdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13187,6 +13449,7 @@
     "asParent": "Mother"
   },
   "1472": {
+    "sex": "M",
     "n": "Steen Evensen Haatvedt",
     "r": "8× great-grandfather",
     "a": true,
@@ -13233,6 +13496,7 @@
     "asParent": "Father"
   },
   "1473": {
+    "sex": "F",
     "n": "Børte Bertelsdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13277,6 +13541,7 @@
     "asParent": "Mother"
   },
   "1474": {
+    "sex": "M",
     "n": "Gunder Madsen Lunde",
     "r": "8× great-grandfather",
     "a": true,
@@ -13321,6 +13586,7 @@
     "asParent": "Father"
   },
   "1476": {
+    "sex": "M",
     "n": "Ole Brynildsen Wibetoe",
     "r": "8× great-grandfather",
     "a": true,
@@ -13368,6 +13634,7 @@
     "asParent": "Father"
   },
   "1477": {
+    "sex": "F",
     "n": "Maren Gundersdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13418,6 +13685,7 @@
     "asParent": "Mother"
   },
   "1480": {
+    "sex": "M",
     "n": "Tarjeir Tarjeirson",
     "r": "8× great-grandfather",
     "a": true,
@@ -13462,6 +13730,7 @@
     "asParent": "Father"
   },
   "1481": {
+    "sex": "F",
     "n": "Signe Halvorsdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13506,6 +13775,7 @@
     "asParent": "Mother"
   },
   "1482": {
+    "sex": "M",
     "n": "Hans Hansen Aamaas",
     "r": "8× great-grandfather",
     "a": true,
@@ -13550,6 +13820,7 @@
     "asParent": "Father"
   },
   "1483": {
+    "sex": "F",
     "n": "Aase Tormodsdatter Kolltveit",
     "r": "8× great-grandmother",
     "a": true,
@@ -13594,6 +13865,7 @@
     "asParent": "Mother"
   },
   "1486": {
+    "sex": "M",
     "n": "Gunder Tolfsen Rommenæs",
     "r": "8× great-grandfather",
     "a": true,
@@ -13641,6 +13913,7 @@
     "asParent": "Father"
   },
   "1487": {
+    "sex": "F",
     "n": "Gjertrud Olsdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13690,6 +13963,7 @@
     "asParent": "Mother"
   },
   "1496": {
+    "sex": "M",
     "n": "Niels Olsen",
     "r": "8× great-grandfather",
     "a": true,
@@ -13734,6 +14008,7 @@
     "asParent": "Father"
   },
   "1504": {
+    "sex": "M",
     "n": "Ole Svendsen Rull",
     "r": "8× great-grandfather",
     "a": true,
@@ -13779,6 +14054,7 @@
     "asParent": "Father"
   },
   "1505": {
+    "sex": "F",
     "n": "Birthe Jacobsdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13824,6 +14100,7 @@
     "asParent": "Mother"
   },
   "1506": {
+    "sex": "M",
     "n": "Ole Stokkan",
     "r": "8× great-grandfather",
     "a": true,
@@ -13868,6 +14145,7 @@
     "asParent": "Father"
   },
   "1507": {
+    "sex": "F",
     "n": "Anne Iversdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -13912,6 +14190,7 @@
     "asParent": "Mother"
   },
   "1532": {
+    "sex": "M",
     "n": "Rasmus Thomassen Jentved",
     "r": "8× great-grandfather",
     "a": true,
@@ -13956,6 +14235,7 @@
     "asParent": "Father"
   },
   "2566": {
+    "sex": "M",
     "n": "Tyge Andersen Wibetoe",
     "r": "9× great-grandfather",
     "a": true,
@@ -14008,6 +14288,7 @@
     "asParent": "Father"
   },
   "2568": {
+    "sex": "M",
     "n": "Svend Augustinusen Lunde",
     "r": "9× great-grandfather",
     "a": true,
@@ -14053,6 +14334,7 @@
     "asParent": "Father"
   },
   "2569": {
+    "sex": "F",
     "n": "Marthe Olsdatter",
     "r": "9× great-grandmother",
     "a": true,
@@ -14098,6 +14380,7 @@
     "asParent": "Mother"
   },
   "2570": {
+    "sex": "M",
     "n": "Gullik Thygesen Sannæs",
     "r": "9× great-grandfather",
     "a": true,
@@ -14147,6 +14430,7 @@
     "asParent": "Father"
   },
   "2574": {
+    "sex": "M",
     "n": "Gunner Jonsen Wibetaa",
     "r": "9× great-grandfather",
     "a": true,
@@ -14194,6 +14478,7 @@
     "asParent": "Father"
   },
   "2575": {
+    "sex": "F",
     "n": "Kirsti Nilsdatter",
     "r": "9× great-grandmother",
     "a": true,
@@ -14241,6 +14526,7 @@
     "asParent": "Mother"
   },
   "2944": {
+    "sex": "M",
     "n": "Even Haatvedt",
     "r": "9× great-grandfather",
     "a": true,
@@ -14286,6 +14572,7 @@
     "asParent": "Father"
   },
   "2952": {
+    "sex": "M",
     "n": "Brynild Ellefsen Jentved",
     "r": "9× great-grandfather",
     "a": true,
@@ -14331,6 +14618,7 @@
     "asParent": "Father"
   },
   "2953": {
+    "sex": "F",
     "n": "Ragne Helgesdatter",
     "r": "9× great-grandmother",
     "a": true,
@@ -14376,6 +14664,7 @@
     "asParent": "Mother"
   },
   "2972": {
+    "sex": "M",
     "n": "Tolf Carlsen Romnes",
     "r": "9× great-grandfather",
     "a": true,
@@ -14421,6 +14710,7 @@
     "asParent": "Father"
   },
   "2973": {
+    "sex": "F",
     "n": "Mariken Berntsdatter",
     "r": "9× great-grandmother",
     "a": true,
@@ -14466,6 +14756,7 @@
     "asParent": "Mother"
   },
   "10001": {
+    "sex": "F",
     "n": "Berit Nytrøen",
     "r": "Aunt",
     "a": false,
@@ -14532,6 +14823,7 @@
     "asParent": "Mother"
   },
   "10002": {
+    "sex": "M",
     "n": "Odd Nytrøen",
     "r": "Uncle",
     "a": false,
@@ -14588,6 +14880,7 @@
     ]
   },
   "10003": {
+    "sex": "M",
     "n": "Ola Nytrøen Høye",
     "r": "Half-uncle",
     "a": false,
@@ -14666,6 +14959,7 @@
     "asParent": "Father"
   },
   "10004": {
+    "sex": "M",
     "n": "Einar Høye",
     "r": "Ola’s paternal family",
     "a": false,
@@ -14731,6 +15025,7 @@
     "asParent": "Father"
   },
   "10005": {
+    "sex": "F",
     "n": "Christine Turid Rolsted",
     "r": "Half-aunt",
     "a": false,
@@ -14762,6 +15057,7 @@
     ]
   },
   "10006": {
+    "sex": "M",
     "n": "Stein Sagbakken",
     "r": "Father of Simen and Odd",
     "a": false,
@@ -14801,6 +15097,7 @@
     "asParent": "Father"
   },
   "10007": {
+    "sex": "M",
     "n": "Simen Nytrøen Sagbakken",
     "r": "1st cousin",
     "a": false,
@@ -14848,6 +15145,7 @@
     ]
   },
   "10008": {
+    "sex": "M",
     "n": "Odd Nytrøen Sagbakken",
     "r": "1st cousin",
     "a": false,
@@ -14895,6 +15193,7 @@
     ]
   },
   "10009": {
+    "sex": "M",
     "n": "Odd Christensen",
     "r": "Uncle",
     "a": false,
@@ -14951,6 +15250,7 @@
     ]
   },
   "10010": {
+    "sex": "M",
     "n": "Olav Nytrøen",
     "r": "Great-uncle",
     "a": false,
@@ -15034,6 +15334,7 @@
     "asParent": "Father"
   },
   "10011": {
+    "sex": "F",
     "n": "Meta-Kari Brændvang",
     "r": "By marriage or partnership",
     "a": false,
@@ -15084,6 +15385,7 @@
     "asParent": "Mother"
   },
   "10012": {
+    "sex": "F",
     "n": "Sigrid Nytrøen",
     "r": "Great-aunt",
     "a": false,
@@ -15157,6 +15459,7 @@
     "asParent": "Mother"
   },
   "10013": {
+    "sex": "M",
     "n": "Jon-Erik Brun",
     "r": "By marriage or partnership",
     "a": false,
@@ -15202,6 +15505,7 @@
     "asParent": "Father"
   },
   "10014": {
+    "sex": "F",
     "n": "Hild Nytrøen",
     "r": "1st cousin once removed",
     "a": false,
@@ -15280,6 +15584,7 @@
     "asParent": "Mother"
   },
   "10015": {
+    "sex": "F",
     "n": "Kari Nytrøen",
     "r": "1st cousin once removed",
     "a": false,
@@ -15352,6 +15657,7 @@
     "asParent": "Mother"
   },
   "10016": {
+    "sex": "F",
     "n": "Astri Brun",
     "r": "1st cousin once removed",
     "a": false,
@@ -15424,6 +15730,7 @@
     "asParent": "Mother"
   },
   "10017": {
+    "sex": "F",
     "n": "Gunhild Brun",
     "r": "1st cousin once removed",
     "a": false,
@@ -15487,6 +15794,7 @@
     ]
   },
   "10018": {
+    "sex": "F",
     "n": "Astrid Nytrøen",
     "r": "Great-great-aunt",
     "a": false,
@@ -15559,6 +15867,7 @@
     ]
   },
   "10019": {
+    "sex": "M",
     "n": "Yngvar Nytrøen",
     "r": "Great-great-uncle",
     "a": false,
@@ -15626,6 +15935,7 @@
     ]
   },
   "10020": {
+    "sex": "M",
     "n": "Ludvik Noralf Christensen",
     "r": "Great-uncle",
     "a": false,
@@ -15697,6 +16007,7 @@
     "asParent": "Father"
   },
   "10021": {
+    "sex": "F",
     "n": "Julie Elide Breivik",
     "r": "By marriage or partnership",
     "a": false,
@@ -15738,6 +16049,7 @@
     "asParent": "Mother"
   },
   "10022": {
+    "sex": "M",
     "n": "Robert Christensen",
     "r": "1st cousin once removed",
     "a": false,
@@ -15782,6 +16094,7 @@
     ]
   },
   "10023": {
+    "sex": "F",
     "n": "Bente Ellinor Christensen Wikstrøm",
     "r": "1st cousin once removed",
     "a": false,
@@ -15831,6 +16144,7 @@
     ]
   },
   "10024": {
+    "sex": "F",
     "n": "Inger-Synnøve Christensen",
     "r": "1st cousin once removed",
     "a": false,
@@ -15899,6 +16213,7 @@
     "asParent": "Mother"
   },
   "10025": {
+    "sex": "M",
     "n": "Arne Langbakk",
     "r": "By marriage or partnership",
     "a": false,
@@ -15949,6 +16264,7 @@
     "asParent": "Father"
   },
   "10026": {
+    "sex": "M",
     "n": "Christopher Langbakk",
     "r": "2nd cousin",
     "a": false,
@@ -15996,6 +16312,7 @@
     ]
   },
   "10027": {
+    "sex": "M",
     "n": "Herløv Kjell Christensen",
     "r": "Great-uncle",
     "a": false,
@@ -16064,6 +16381,7 @@
     "asParent": "Father"
   },
   "10028": {
+    "sex": "M",
     "n": "Bjarne Håkon Christensen",
     "r": "Great-uncle",
     "a": false,
@@ -16071,7 +16389,7 @@
     "d": "b. 24 Dec 1930  ·  d. 2 May 2005",
     "y": "b. 1930  ·  d. 2005",
     "b": "1930",
-    "note": "Brother of Ludvik and Karl of Værøy. The notice names grandchildren Karl-Magnus, Solveig Elisabeth, Christian and Sofie. Their respective parents remain open.",
+    "note": "Brother of Ludvik and Karl of Værøy. He and Julie had three children, Karl Ludvik, Liv Anne and Randi. Of the grandchildren, Karl-Magnus can be linked to Karl Ludvik. The parents of Solveig Elisabeth, Christian and Sofie remain unconfirmed.",
     "pa": [
       12,
       13
@@ -16108,6 +16426,26 @@
         "Marriage register · pv00000006844304",
         "references/da/pv00000006844304.html",
         "ref-381"
+      ],
+      [
+        "Avisa Nordland · 4 May 2005 · p. 47",
+        "references/nb/ref-461.pdf",
+        "ref-461"
+      ],
+      [
+        "Nordlands Framtid · 5 Oct 1999 · p. 16",
+        "references/nb/ref-901.pdf",
+        "ref-901"
+      ],
+      [
+        "Nordlands Framtid · 26 Oct 2000 · p. 12",
+        "references/nb/ref-902.pdf",
+        "ref-902"
+      ],
+      [
+        "Lofotposten · 7 Aug 2007 · p. 10",
+        "references/nb/ref-903.pdf",
+        "ref-903"
       ]
     ],
     "route": [
@@ -16124,6 +16462,7 @@
     "asParent": "Father"
   },
   "10029": {
+    "sex": "F",
     "n": "Reidun Christensen",
     "r": "Great-aunt",
     "a": false,
@@ -16184,6 +16523,7 @@
     ]
   },
   "10030": {
+    "sex": "M",
     "n": "Lars Anders Hafreager",
     "r": "Uncle",
     "a": false,
@@ -16240,6 +16580,7 @@
     ]
   },
   "10031": {
+    "sex": "F",
     "n": "Bodil Hafreager",
     "r": "Great-aunt",
     "a": false,
@@ -16316,6 +16657,7 @@
     "asParent": "Mother"
   },
   "10100": {
+    "sex": "M",
     "n": "Halvor A. Fehn",
     "r": "Great-uncle",
     "a": false,
@@ -16408,6 +16750,7 @@
     "asParent": "Father"
   },
   "10101": {
+    "sex": "M",
     "n": "Kristen A. Fehn",
     "r": "Great-uncle",
     "a": false,
@@ -16485,6 +16828,7 @@
     ]
   },
   "10102": {
+    "sex": "M",
     "n": "Thor Fehn",
     "r": "Great-uncle",
     "a": false,
@@ -16573,6 +16917,7 @@
     "asParent": "Father"
   },
   "10103": {
+    "sex": "F",
     "n": "Helene Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -16650,6 +16995,7 @@
     ]
   },
   "10104": {
+    "sex": "F",
     "n": "Ingeborg Kristine Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -16722,6 +17068,7 @@
     ]
   },
   "10105": {
+    "sex": "F",
     "n": "Agnes Kristine Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -16804,6 +17151,7 @@
     "asParent": "Mother"
   },
   "10106": {
+    "sex": "F",
     "n": "Maren Esther Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -16881,6 +17229,7 @@
     ]
   },
   "10107": {
+    "sex": "F",
     "n": "Ragnhild Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -16973,6 +17322,7 @@
     "asParent": "Mother"
   },
   "10108": {
+    "sex": "F",
     "n": "Martha Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -17073,6 +17423,7 @@
     "asParent": "Mother"
   },
   "10109": {
+    "sex": "F",
     "n": "Gunhild Marie Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -17145,6 +17496,7 @@
     ]
   },
   "10110": {
+    "sex": "F",
     "n": "Kirsten Elise Fehn",
     "r": "Great-aunt",
     "a": false,
@@ -17218,6 +17570,7 @@
     "asParent": "Mother"
   },
   "10111": {
+    "sex": "F",
     "n": "Ebba Dortea Løken",
     "r": "By marriage or partnership",
     "a": false,
@@ -17258,6 +17611,7 @@
     "asParent": "Mother"
   },
   "10112": {
+    "sex": "F",
     "n": "Ingrid Fehn",
     "r": "1st cousin once removed",
     "a": false,
@@ -17322,6 +17676,7 @@
     "asParent": "Mother"
   },
   "10113": {
+    "sex": "M",
     "n": "Bernt Anders Fehn",
     "r": "1st cousin once removed",
     "a": false,
@@ -17380,6 +17735,7 @@
     "asParent": "Father"
   },
   "10114": {
+    "sex": "M",
     "n": "Fridtjov Barth-Larsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -17425,6 +17781,7 @@
     "asParent": "Father"
   },
   "10115": {
+    "sex": "M",
     "n": "Bjørn Barth-Larsen",
     "r": "1st cousin once removed",
     "a": false,
@@ -17463,6 +17820,7 @@
     ]
   },
   "10116": {
+    "sex": "M",
     "n": "Dag Vidar Barth-Larsen",
     "r": "1st cousin once removed",
     "a": false,
@@ -17501,6 +17859,7 @@
     ]
   },
   "10120": {
+    "sex": "M",
     "n": "Arthur Herzog",
     "r": "By marriage or partnership",
     "a": false,
@@ -17545,6 +17904,7 @@
     "asParent": "Father"
   },
   "10121": {
+    "sex": "M",
     "n": "Joachim Hafreager",
     "r": "Great-great-uncle",
     "a": false,
@@ -17625,6 +17985,7 @@
     "asParent": "Father"
   },
   "10122": {
+    "sex": "F",
     "n": "Sigrid Berg",
     "r": "By marriage or partnership",
     "a": false,
@@ -17675,6 +18036,7 @@
     "asParent": "Mother"
   },
   "10123": {
+    "sex": "F",
     "n": "Jorunn Hafreager",
     "r": "1st cousin twice removed",
     "a": false,
@@ -17741,6 +18103,7 @@
     "asParent": "Mother"
   },
   "10124": {
+    "sex": "M",
     "n": "Leif Reidar Rygh",
     "r": "By marriage or partnership",
     "a": false,
@@ -17787,6 +18150,7 @@
     "asParent": "Father"
   },
   "10125": {
+    "sex": "F",
     "n": "Tone Karoline Hafreager",
     "r": "2nd cousin once removed",
     "a": false,
@@ -17845,6 +18209,7 @@
     ]
   },
   "10126": {
+    "sex": "M",
     "n": "Simon Hafreager",
     "r": "Great-great-uncle",
     "a": false,
@@ -17901,6 +18266,7 @@
     ]
   },
   "10127": {
+    "sex": "M",
     "n": "Nils Ingolf Hafreager",
     "r": "Great-great-uncle",
     "a": false,
@@ -17963,6 +18329,7 @@
     ]
   },
   "10128": {
+    "sex": "M",
     "n": "Christian Hafreager",
     "r": "Great-great-uncle",
     "a": false,
@@ -18019,6 +18386,7 @@
     ]
   },
   "10130": {
+    "sex": "M",
     "n": "Seming Lomnes",
     "r": "Great-great-uncle",
     "a": false,
@@ -18068,6 +18436,7 @@
     ]
   },
   "10131": {
+    "sex": "F",
     "n": "Sigrund Lomnes",
     "r": "Great-great-aunt",
     "a": false,
@@ -18117,6 +18486,7 @@
     ]
   },
   "10132": {
+    "sex": "M",
     "n": "Jakob Lomnes",
     "r": "Great-great-uncle",
     "a": false,
@@ -18166,6 +18536,7 @@
     ]
   },
   "10133": {
+    "sex": "F",
     "n": "Gunvor Lomnes",
     "r": "Great-great-aunt",
     "a": false,
@@ -18215,6 +18586,7 @@
     ]
   },
   "10134": {
+    "sex": "M",
     "n": "Gudmund Lomnes",
     "r": "Great-great-uncle",
     "a": false,
@@ -18264,6 +18636,7 @@
     ]
   },
   "10135": {
+    "sex": "M",
     "n": "Fridtjof Lomnes",
     "r": "Great-great-uncle",
     "a": false,
@@ -18313,6 +18686,7 @@
     ]
   },
   "10136": {
+    "sex": "M",
     "n": "Per Lomnes",
     "r": "Great-great-uncle",
     "a": false,
@@ -18362,6 +18736,7 @@
     ]
   },
   "10129": {
+    "sex": "F",
     "n": "Therese Hafreager",
     "r": "By marriage or partnership",
     "a": false,
@@ -18404,6 +18779,7 @@
     "shared": []
   },
   "128": {
+    "sex": "M",
     "n": "Jakob Sørensen",
     "r": "5× great-grandfather",
     "a": true,
@@ -18483,6 +18859,7 @@
     "asParent": "Father"
   },
   "129": {
+    "sex": "F",
     "n": "Anne Torbjørnsdatter Garstad",
     "r": "5× great-grandmother",
     "a": true,
@@ -18548,6 +18925,7 @@
     "asParent": "Mother"
   },
   "135": {
+    "sex": "F",
     "n": "Maria Rasmusdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -18594,6 +18972,7 @@
     "asParent": "Mother"
   },
   "10138": {
+    "sex": "F",
     "n": "Judith",
     "r": "By marriage or partnership",
     "a": false,
@@ -18635,6 +19014,7 @@
     "shared": []
   },
   "10140": {
+    "sex": "F",
     "n": "Turid",
     "r": "1st cousin once removed",
     "a": false,
@@ -18675,6 +19055,7 @@
     ]
   },
   "10141": {
+    "sex": "M",
     "n": "Kjell",
     "r": "1st cousin once removed",
     "a": false,
@@ -18715,6 +19096,7 @@
     ]
   },
   "10142": {
+    "sex": "F",
     "n": "Rita",
     "r": "1st cousin once removed",
     "a": false,
@@ -18755,6 +19137,7 @@
     ]
   },
   "10143": {
+    "sex": "F",
     "n": "Birgit Christensen",
     "r": "1st cousin once removed",
     "a": false,
@@ -18811,6 +19194,7 @@
     "asParent": "Mother"
   },
   "10144": {
+    "sex": "M",
     "n": "Frank Christensen",
     "r": "1st cousin once removed",
     "a": false,
@@ -18876,14 +19260,15 @@
     "asParent": "Father"
   },
   "10145": {
-    "n": "Karl-Ludvik",
+    "sex": "M",
+    "n": "Karl Ludvik Christensen",
     "r": "1st cousin once removed",
     "a": false,
     "t": "",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Named among the children of Bjarne Håkon Christensen. Surname and maternal parentage left open.",
+    "note": "Son of Bjarne and Julie. His family’s notices also spell his name Karl-Ludvik. Lofotposten identifies Karl-Magnus as his son.",
     "pa": [
       10028
     ],
@@ -18897,6 +19282,31 @@
         "Avisa Nordland · 4 May 2005 · p. 47",
         "references/nb/ref-461.pdf",
         "ref-461"
+      ],
+      [
+        "Nordlands Framtid · 5 Oct 1999 · p. 16",
+        "references/nb/ref-901.pdf",
+        "ref-901"
+      ],
+      [
+        "Nordlands Framtid · 26 Oct 2000 · p. 12",
+        "references/nb/ref-902.pdf",
+        "ref-902"
+      ],
+      [
+        "Lofotposten · 7 Aug 2007 · p. 10",
+        "references/nb/ref-903.pdf",
+        "ref-903"
+      ],
+      [
+        "Lofotposten · 28 Jun 2008 · p. 8",
+        "references/nb/ref-904.pdf",
+        "ref-904"
+      ],
+      [
+        "Lofotposten · 17 Aug 2006 · p. 14",
+        "references/nb/ref-1014.txt",
+        "ref-1014"
       ]
     ],
     "route": [
@@ -18913,14 +19323,15 @@
     ]
   },
   "10146": {
-    "n": "Liv",
+    "sex": "F",
+    "n": "Liv Anne Christensen",
     "r": "1st cousin once removed",
     "a": false,
     "t": "",
     "d": "",
     "y": "",
     "b": "",
-    "note": "Named among the children of Bjarne Håkon Christensen. Surname and maternal parentage left open.",
+    "note": "Daughter of Bjarne and Julie. Named as Liv Anne in her mother’s death notice and Liv in her father’s.",
     "pa": [
       10028
     ],
@@ -18934,6 +19345,21 @@
         "Avisa Nordland · 4 May 2005 · p. 47",
         "references/nb/ref-461.pdf",
         "ref-461"
+      ],
+      [
+        "Nordlands Framtid · 5 Oct 1999 · p. 16",
+        "references/nb/ref-901.pdf",
+        "ref-901"
+      ],
+      [
+        "Nordlands Framtid · 26 Oct 2000 · p. 12",
+        "references/nb/ref-902.pdf",
+        "ref-902"
+      ],
+      [
+        "Lofotposten · 17 Aug 2006 · p. 14",
+        "references/nb/ref-1014.txt",
+        "ref-1014"
       ]
     ],
     "route": [
@@ -18950,6 +19376,7 @@
     ]
   },
   "10147": {
+    "sex": "M",
     "n": "Sigvald Simensen Høye",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19011,6 +19438,7 @@
     "asParent": "Father"
   },
   "10148": {
+    "sex": "F",
     "n": "Petrine Fredriksdatter",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19067,6 +19495,7 @@
     "asParent": "Mother"
   },
   "10150": {
+    "sex": "M",
     "n": "Simon Bernhardt Eriksen Høye",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19124,6 +19553,7 @@
     "asParent": "Father"
   },
   "10151": {
+    "sex": "F",
     "n": "Goro Severine Sevatsdatter",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19176,6 +19606,7 @@
     "asParent": "Mother"
   },
   "10152": {
+    "sex": "M",
     "n": "Fredrik Olsen",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19220,6 +19651,7 @@
     "asParent": "Father"
   },
   "10153": {
+    "sex": "F",
     "n": "Pauline Semingsdatter",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19264,6 +19696,7 @@
     "asParent": "Mother"
   },
   "10154": {
+    "sex": "M",
     "n": "Erik Simensen",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19309,6 +19742,7 @@
     "asParent": "Father"
   },
   "10155": {
+    "sex": "F",
     "n": "Ingeborg Christine Nielsdatter",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19354,6 +19788,7 @@
     "asParent": "Mother"
   },
   "10156": {
+    "sex": "M",
     "n": "Sevat Jensen",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19399,6 +19834,7 @@
     "asParent": "Father"
   },
   "10157": {
+    "sex": "F",
     "n": "Maren Johnsdatter",
     "r": "Ola’s paternal family",
     "a": false,
@@ -19444,6 +19880,7 @@
     "asParent": "Mother"
   },
   "10160": {
+    "sex": "F",
     "n": "Annelise Herzog",
     "r": "1st cousin once removed",
     "a": false,
@@ -19505,6 +19942,7 @@
     ]
   },
   "256": {
+    "sex": "M",
     "n": "Søren Jonsen Nenset",
     "r": "6× great-grandfather",
     "a": true,
@@ -19588,6 +20026,7 @@
     "asParent": "Father"
   },
   "257": {
+    "sex": "F",
     "n": "Sara Jacobsdatter Klepp",
     "r": "6× great-grandmother",
     "a": true,
@@ -19649,6 +20088,7 @@
     "asParent": "Mother"
   },
   "258": {
+    "sex": "M",
     "n": "Torbjørn Gundersen Garstad",
     "r": "6× great-grandfather",
     "a": true,
@@ -19706,6 +20146,7 @@
     "asParent": "Father"
   },
   "259": {
+    "sex": "F",
     "n": "Inger Ellefsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -19758,6 +20199,7 @@
     "asParent": "Mother"
   },
   "512": {
+    "sex": "M",
     "n": "Jon Christoffersen Nenseth",
     "r": "7× great-grandfather",
     "a": true,
@@ -19824,6 +20266,7 @@
     "asParent": "Father"
   },
   "513": {
+    "sex": "F",
     "n": "Karen Larsdatter Rørholt",
     "r": "7× great-grandmother",
     "a": true,
@@ -19877,6 +20320,7 @@
     "asParent": "Mother"
   },
   "514": {
+    "sex": "M",
     "n": "Jacob Hansen Klepp",
     "r": "7× great-grandfather",
     "a": true,
@@ -19920,6 +20364,7 @@
     "asParent": "Father"
   },
   "515": {
+    "sex": "F",
     "n": "Anne Hansdatter Klepp",
     "r": "7× great-grandmother",
     "a": true,
@@ -19971,6 +20416,7 @@
     "asParent": "Mother"
   },
   "1024": {
+    "sex": "M",
     "n": "Christoffer Amundsen Nenset",
     "r": "8× great-grandfather",
     "a": true,
@@ -20023,6 +20469,7 @@
     "asParent": "Father"
   },
   "1025": {
+    "sex": "F",
     "n": "Anne Findal",
     "r": "8× great-grandmother",
     "a": true,
@@ -20067,6 +20514,7 @@
     "asParent": "Mother"
   },
   "2048": {
+    "sex": "M",
     "n": "Amund Jørgensen Hafreaker",
     "r": "9× great-grandfather",
     "a": true,
@@ -20117,6 +20565,7 @@
     "asParent": "Father"
   },
   "2049": {
+    "sex": "F",
     "n": "Maren",
     "r": "9× great-grandmother",
     "a": true,
@@ -20162,6 +20611,7 @@
     "asParent": "Mother"
   },
   "10161": {
+    "sex": "M",
     "n": "Ove Martin Martinsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -20213,6 +20663,7 @@
     "asParent": "Father"
   },
   "10162": {
+    "sex": "F",
     "n": "Ingrid",
     "r": "2nd cousin",
     "a": false,
@@ -20272,6 +20723,7 @@
     ]
   },
   "10163": {
+    "sex": "F",
     "n": "Guro",
     "r": "2nd cousin",
     "a": false,
@@ -20331,6 +20783,7 @@
     ]
   },
   "10164": {
+    "sex": "M",
     "n": "Bjørn Rygh",
     "r": "By marriage or partnership",
     "a": false,
@@ -20371,6 +20824,7 @@
     "asParent": "Father"
   },
   "10165": {
+    "sex": "F",
     "n": "Kaia",
     "r": "2nd cousin",
     "a": false,
@@ -20413,6 +20867,7 @@
     ]
   },
   "10166": {
+    "sex": "M",
     "n": "Olav Jenssveen",
     "r": "By marriage or partnership",
     "a": false,
@@ -20458,6 +20913,7 @@
     "asParent": "Father"
   },
   "10167": {
+    "sex": "F",
     "n": "Siri",
     "r": "2nd cousin",
     "a": false,
@@ -20505,6 +20961,7 @@
     ]
   },
   "10168": {
+    "sex": "M",
     "n": "Roy Morten Eriksen",
     "r": "By marriage or partnership",
     "a": false,
@@ -20552,6 +21009,7 @@
     "asParent": "Father"
   },
   "10169": {
+    "sex": "M",
     "n": "Thomas",
     "r": "2nd cousin",
     "a": false,
@@ -20597,6 +21055,7 @@
     ]
   },
   "10170": {
+    "sex": "F",
     "n": "Christine",
     "r": "2nd cousin",
     "a": false,
@@ -20642,6 +21101,7 @@
     ]
   },
   "10171": {
+    "sex": "F",
     "n": "Caroline",
     "r": "2nd cousin",
     "a": false,
@@ -20687,6 +21147,7 @@
     ]
   },
   "10172": {
+    "sex": "F",
     "n": "Hege Tangen",
     "r": "By marriage or partnership",
     "a": false,
@@ -20738,6 +21199,7 @@
     "asParent": "Mother"
   },
   "10173": {
+    "sex": "F",
     "n": "Maria",
     "r": "2nd cousin",
     "a": false,
@@ -20792,6 +21254,7 @@
     ]
   },
   "10174": {
+    "sex": "M",
     "n": "William",
     "r": "2nd cousin",
     "a": false,
@@ -20846,6 +21309,7 @@
     ]
   },
   "130": {
+    "sex": "M",
     "n": "Søren Sørensen",
     "r": "5× great-grandfather",
     "a": true,
@@ -20902,6 +21366,7 @@
     "asParent": "Father"
   },
   "131": {
+    "sex": "F",
     "n": "Kirstine Simonsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -20970,6 +21435,7 @@
     "asParent": "Mother"
   },
   "1030": {
+    "sex": "M",
     "n": "Hans Sørensen Klep",
     "r": "8× great-grandfather",
     "a": true,
@@ -21014,6 +21480,7 @@
     "asParent": "Father"
   },
   "1031": {
+    "sex": "F",
     "n": "Else Joensdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -21073,6 +21540,7 @@
     "asParent": "Mother"
   },
   "10200": {
+    "sex": "M",
     "n": "Simon Sørensen",
     "r": "Great-great-great-great-great-uncle",
     "a": false,
@@ -21117,6 +21585,7 @@
     ]
   },
   "10201": {
+    "sex": "F",
     "n": "Sara Sørensdatter",
     "r": "Great-great-great-great-great-aunt",
     "a": false,
@@ -21161,6 +21630,7 @@
     ]
   },
   "10202": {
+    "sex": "M",
     "n": "Søren Sørensen",
     "r": "Great-great-great-great-great-uncle",
     "a": false,
@@ -21205,6 +21675,7 @@
     ]
   },
   "10203": {
+    "sex": "F",
     "n": "Anne Marta Sørensdatter",
     "r": "Great-great-great-great-great-aunt",
     "a": false,
@@ -21249,6 +21720,7 @@
     ]
   },
   "10204": {
+    "sex": "M",
     "n": "Christopher Sørensen",
     "r": "Great-great-great-great-great-great-uncle",
     "a": false,
@@ -21298,6 +21770,7 @@
     ]
   },
   "10205": {
+    "sex": "F",
     "n": "Kirstie Sørensdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -21345,6 +21818,7 @@
     "asParent": "Mother"
   },
   "10210": {
+    "sex": "M",
     "n": "Gunder",
     "r": "Great-great-great-uncle",
     "a": false,
@@ -21395,6 +21869,7 @@
     ]
   },
   "10211": {
+    "sex": "M",
     "n": "Everin Andreas",
     "r": "Great-great-great-uncle",
     "a": false,
@@ -21450,6 +21925,7 @@
     ]
   },
   "10212": {
+    "sex": "F",
     "n": "Kirsten Maria",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -21505,6 +21981,7 @@
     ]
   },
   "10213": {
+    "sex": "F",
     "n": "Birgitte Matthea",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -21560,6 +22037,7 @@
     ]
   },
   "10214": {
+    "sex": "M",
     "n": "Anders Christian",
     "r": "Great-great-great-uncle",
     "a": false,
@@ -21615,6 +22093,7 @@
     ]
   },
   "10215": {
+    "sex": "F",
     "n": "Simonine Marie",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -21670,6 +22149,7 @@
     ]
   },
   "10216": {
+    "sex": "F",
     "n": "Ingeborg Kirstine",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -21725,6 +22205,7 @@
     ]
   },
   "10220": {
+    "sex": "M",
     "n": "Bærulf Fjeldvik",
     "r": "By marriage or partnership",
     "a": false,
@@ -21780,6 +22261,7 @@
     "asParent": "Father"
   },
   "10221": {
+    "sex": "M",
     "n": "Georg Låbakk",
     "r": "By marriage or partnership",
     "a": false,
@@ -21842,6 +22324,7 @@
     "asParent": "Father"
   },
   "10222": {
+    "sex": "F",
     "n": "Anne Lise Oksum",
     "r": "By marriage or partnership",
     "a": false,
@@ -21893,6 +22376,7 @@
     "asParent": "Mother"
   },
   "10223": {
+    "sex": "F",
     "n": "Sigrid",
     "r": "By marriage or partnership",
     "a": false,
@@ -21934,6 +22418,7 @@
     "asParent": "Mother"
   },
   "10224": {
+    "sex": "F",
     "n": "Taran",
     "r": "1st cousin once removed",
     "a": false,
@@ -21977,6 +22462,7 @@
     ]
   },
   "10225": {
+    "sex": "M",
     "n": "Øivind",
     "r": "1st cousin once removed",
     "a": false,
@@ -22020,6 +22506,7 @@
     ]
   },
   "10226": {
+    "sex": "F",
     "n": "Ebba",
     "r": "2nd cousin",
     "a": false,
@@ -22070,6 +22557,7 @@
     ]
   },
   "10227": {
+    "sex": "F",
     "n": "Kari",
     "r": "2nd cousin",
     "a": false,
@@ -22120,6 +22608,7 @@
     ]
   },
   "10228": {
+    "sex": "M",
     "n": "Erik",
     "r": "2nd cousin",
     "a": false,
@@ -22170,6 +22659,7 @@
     ]
   },
   "10229": {
+    "sex": "M",
     "n": "Halvor",
     "r": "2nd cousin",
     "a": false,
@@ -22214,6 +22704,7 @@
     ]
   },
   "10230": {
+    "sex": "F",
     "n": "Trine",
     "r": "2nd cousin",
     "a": false,
@@ -22258,6 +22749,7 @@
     ]
   },
   "10231": {
+    "sex": "F",
     "n": "Anne-Helene",
     "r": "1st cousin once removed",
     "a": false,
@@ -22297,6 +22789,7 @@
     ]
   },
   "10232": {
+    "sex": "F",
     "n": "Sidsel",
     "r": "1st cousin once removed",
     "a": false,
@@ -22336,6 +22829,7 @@
     ]
   },
   "10233": {
+    "sex": "M",
     "n": "Harald",
     "r": "1st cousin once removed",
     "a": false,
@@ -22375,6 +22869,7 @@
     ]
   },
   "10234": {
+    "sex": "F",
     "n": "Tone",
     "r": "1st cousin once removed",
     "a": false,
@@ -22413,6 +22908,7 @@
     ]
   },
   "10235": {
+    "sex": "M",
     "n": "Pål Kristen",
     "r": "1st cousin once removed",
     "a": false,
@@ -22451,6 +22947,7 @@
     ]
   },
   "10236": {
+    "sex": "M",
     "n": "Tor Jørgen",
     "r": "1st cousin once removed",
     "a": false,
@@ -22489,6 +22986,7 @@
     ]
   },
   "10237": {
+    "sex": "M",
     "n": "Einar Hatlo",
     "r": "By marriage or partnership",
     "a": false,
@@ -22542,6 +23040,7 @@
     "asParent": "Father"
   },
   "10238": {
+    "sex": "M",
     "n": "Stig Hatlo",
     "r": "1st cousin once removed",
     "a": false,
@@ -22588,6 +23087,7 @@
     ]
   },
   "10239": {
+    "sex": "M",
     "n": "Trond Hatlo",
     "r": "1st cousin once removed",
     "a": false,
@@ -22654,6 +23154,7 @@
     "asParent": "Father"
   },
   "10240": {
+    "sex": "M",
     "n": "Anders Christian Hatlo",
     "r": "1st cousin once removed",
     "a": false,
@@ -22700,6 +23201,7 @@
     ]
   },
   "10241": {
+    "sex": "M",
     "n": "Nils Einar Hatlo",
     "r": "1st cousin once removed",
     "a": false,
@@ -22746,6 +23248,7 @@
     ]
   },
   "10242": {
+    "sex": "M",
     "n": "Espen Hatlo",
     "r": "1st cousin once removed",
     "a": false,
@@ -22792,6 +23295,7 @@
     ]
   },
   "10243": {
+    "sex": "F",
     "n": "May-Lis",
     "r": "By marriage or partnership",
     "a": false,
@@ -22833,6 +23337,7 @@
     "asParent": "Mother"
   },
   "10244": {
+    "sex": "M",
     "n": "Einar Olav",
     "r": "2nd cousin",
     "a": false,
@@ -22872,6 +23377,7 @@
     ]
   },
   "10245": {
+    "sex": "M",
     "n": "Trond Christian",
     "r": "2nd cousin",
     "a": false,
@@ -22911,6 +23417,7 @@
     ]
   },
   "10246": {
+    "sex": "M",
     "n": "Jon Jacobsen",
     "r": "Great-great-great-great-great-uncle",
     "a": false,
@@ -22952,6 +23459,7 @@
     ]
   },
   "262": {
+    "sex": "M",
     "n": "Simon Larsen",
     "r": "6× great-grandfather",
     "a": true,
@@ -23012,6 +23520,7 @@
     "asParent": "Father"
   },
   "263": {
+    "sex": "F",
     "n": "Anne Zachariasdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -23072,6 +23581,7 @@
     "asParent": "Mother"
   },
   "524": {
+    "sex": "M",
     "n": "Lars Simonsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -23123,6 +23633,7 @@
     "asParent": "Father"
   },
   "525": {
+    "sex": "F",
     "n": "Jøran Jonsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -23173,6 +23684,7 @@
     "asParent": "Mother"
   },
   "1050": {
+    "sex": "M",
     "n": "Joen Larsen",
     "r": "8× great-grandfather",
     "a": true,
@@ -23222,6 +23734,7 @@
     "asParent": "Father"
   },
   "224": {
+    "sex": "M",
     "n": "Jon Eriksen",
     "r": "5× great-grandfather",
     "a": true,
@@ -23268,6 +23781,7 @@
     "asParent": "Father"
   },
   "225": {
+    "sex": "F",
     "n": "Ane Halvorsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -23309,6 +23823,7 @@
     "asParent": "Mother"
   },
   "226": {
+    "sex": "M",
     "n": "Jon Rasmusen",
     "r": "5× great-grandfather",
     "a": true,
@@ -23350,6 +23865,7 @@
     "asParent": "Father"
   },
   "227": {
+    "sex": "F",
     "n": "Eli Andersdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -23391,6 +23907,7 @@
     "asParent": "Mother"
   },
   "228": {
+    "sex": "M",
     "n": "Halvor Pedersen",
     "r": "5× great-grandfather",
     "a": true,
@@ -23440,6 +23957,7 @@
     "asParent": "Father"
   },
   "229": {
+    "sex": "F",
     "n": "Sigrid Olsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -23486,6 +24004,7 @@
     "asParent": "Mother"
   },
   "230": {
+    "sex": "M",
     "n": "Jon Jonsen Qveberg",
     "r": "5× great-grandfather",
     "a": true,
@@ -23540,6 +24059,7 @@
     "asParent": "Father"
   },
   "231": {
+    "sex": "F",
     "n": "Kari Andersdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -23591,6 +24111,7 @@
     "asParent": "Mother"
   },
   "526": {
+    "sex": "M",
     "n": "Zacharias Evensen Stokke",
     "r": "7× great-grandfather",
     "a": true,
@@ -23646,6 +24167,7 @@
     "asParent": "Father"
   },
   "527": {
+    "sex": "F",
     "n": "Tore Torsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -23702,6 +24224,7 @@
     "asParent": "Mother"
   },
   "1048": {
+    "sex": "M",
     "n": "Simen Nielsen Trosby",
     "r": "8× great-grandfather",
     "a": true,
@@ -23754,6 +24277,7 @@
     "asParent": "Father"
   },
   "1049": {
+    "sex": "F",
     "n": "Marie Larsdatter",
     "r": "8× great-grandmother",
     "a": true,
@@ -23798,6 +24322,7 @@
     "asParent": "Mother"
   },
   "1052": {
+    "sex": "M",
     "n": "Even Lycksen Flåtten",
     "r": "8× great-grandfather",
     "a": true,
@@ -23847,6 +24372,7 @@
     "asParent": "Father"
   },
   "1054": {
+    "sex": "M",
     "n": "Thor Tostensen Rogn",
     "r": "8× great-grandfather",
     "a": true,
@@ -23898,6 +24424,7 @@
     "asParent": "Father"
   },
   "1055": {
+    "sex": "F",
     "n": "Anne Jonsdatter Finnmark",
     "r": "8× great-grandmother",
     "a": true,
@@ -23942,6 +24469,7 @@
     "asParent": "Mother"
   },
   "2096": {
+    "sex": "M",
     "n": "Niels Jostsen",
     "r": "9× great-grandfather",
     "a": true,
@@ -23992,6 +24520,7 @@
     "asParent": "Father"
   },
   "2097": {
+    "sex": "F",
     "n": "Anne Ennersdatter",
     "r": "9× great-grandmother",
     "a": true,
@@ -24042,6 +24571,7 @@
     "asParent": "Mother"
   },
   "2109": {
+    "sex": "F",
     "n": "Tore Torsdatter",
     "r": "9× great-grandmother",
     "a": true,
@@ -24107,6 +24637,7 @@
     "asParent": "Mother"
   },
   "99": {
+    "sex": "F",
     "n": "Boletha Andrea Pilegaard",
     "r": "4× great-grandmother",
     "a": true,
@@ -24165,6 +24696,7 @@
     "asParent": "Mother"
   },
   "198": {
+    "sex": "M",
     "n": "Erich Nielsen Pilegaard",
     "r": "5× great-grandfather",
     "a": true,
@@ -24216,6 +24748,7 @@
     "asParent": "Father"
   },
   "199": {
+    "sex": "F",
     "n": "Boletha Andrea Bøyesen",
     "r": "5× great-grandmother",
     "a": true,
@@ -24264,6 +24797,7 @@
     "asParent": "Mother"
   },
   "399": {
+    "sex": "F",
     "n": "Abrahamina Bøyesen",
     "r": "6× great-grandmother",
     "a": true,
@@ -24306,6 +24840,7 @@
     "asParent": "Mother"
   },
   "204": {
+    "sex": "M",
     "n": "Einar Hybert Hardie",
     "r": "5× great-grandfather",
     "a": true,
@@ -24390,6 +24925,7 @@
     "asParent": "Father"
   },
   "205": {
+    "sex": "F",
     "n": "Peternilla Christiana Nicolaisdatter Kaufman",
     "r": "5× great-grandmother",
     "a": true,
@@ -24485,6 +25021,7 @@
     "asParent": "Mother"
   },
   "206": {
+    "sex": "M",
     "n": "Even Olsen",
     "r": "5× great-grandfather",
     "a": true,
@@ -24531,6 +25068,7 @@
     "asParent": "Father"
   },
   "207": {
+    "sex": "F",
     "n": "Berithe Olsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -24577,6 +25115,7 @@
     "asParent": "Mother"
   },
   "460": {
+    "sex": "M",
     "n": "Jon Simensen",
     "r": "6× great-grandfather",
     "a": true,
@@ -24619,6 +25158,7 @@
     "asParent": "Father"
   },
   "461": {
+    "sex": "F",
     "n": "Ingri Olsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -24661,6 +25201,7 @@
     "asParent": "Mother"
   },
   "456": {
+    "sex": "M",
     "n": "Peder Halvorsen",
     "r": "6× great-grandfather",
     "a": true,
@@ -24703,6 +25244,7 @@
     "asParent": "Father"
   },
   "457": {
+    "sex": "F",
     "n": "Kirsti Pedersdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -24745,6 +25287,7 @@
     "asParent": "Mother"
   },
   "240": {
+    "sex": "M",
     "n": "Peder Pedersen Lombnæs",
     "r": "5× great-grandfather",
     "a": true,
@@ -24794,6 +25337,7 @@
     "asParent": "Father"
   },
   "242": {
+    "sex": "M",
     "n": "Sevald Helgesen Hannestad",
     "r": "5× great-grandfather",
     "a": true,
@@ -24845,6 +25389,7 @@
     "asParent": "Father"
   },
   "244": {
+    "sex": "M",
     "n": "Seming Semingsen",
     "r": "5× great-grandfather",
     "a": true,
@@ -24904,6 +25449,7 @@
     "asParent": "Father"
   },
   "246": {
+    "sex": "M",
     "n": "Gudmund Nielsen",
     "r": "5× great-grandfather",
     "a": true,
@@ -24955,6 +25501,7 @@
     "asParent": "Father"
   },
   "241": {
+    "sex": "F",
     "n": "Gunnild Christina Hermanna Mariana Tollefsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -25001,6 +25548,7 @@
     "asParent": "Mother"
   },
   "243": {
+    "sex": "F",
     "n": "Gorrho Simensdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -25050,6 +25598,7 @@
     "asParent": "Mother"
   },
   "245": {
+    "sex": "F",
     "n": "Marit Simonsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -25124,6 +25673,7 @@
     "asParent": "Mother"
   },
   "247": {
+    "sex": "F",
     "n": "Siri Carlsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -25170,6 +25720,7 @@
     "asParent": "Mother"
   },
   "480": {
+    "sex": "M",
     "n": "Peder Larsen",
     "r": "6× great-grandfather",
     "a": true,
@@ -25212,6 +25763,7 @@
     "asParent": "Father"
   },
   "481": {
+    "sex": "F",
     "n": "Jertrue Andersdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -25254,6 +25806,7 @@
     "asParent": "Mother"
   },
   "486": {
+    "sex": "M",
     "n": "Simen Semmingsen",
     "r": "6× great-grandfather",
     "a": true,
@@ -25296,6 +25849,7 @@
     "asParent": "Father"
   },
   "487": {
+    "sex": "F",
     "n": "Gurrhe Olsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -25338,6 +25892,7 @@
     "asParent": "Mother"
   },
   "488": {
+    "sex": "M",
     "n": "Semming Bersvendssen",
     "r": "6× great-grandfather",
     "a": true,
@@ -25382,6 +25937,7 @@
     "asParent": "Father"
   },
   "489": {
+    "sex": "F",
     "n": "Ragnild Tollevsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -25424,6 +25980,7 @@
     "asParent": "Mother"
   },
   "977": {
+    "sex": "F",
     "n": "Jøran Evensdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -25467,6 +26024,7 @@
     "asParent": "Mother"
   },
   "490": {
+    "sex": "M",
     "n": "Simon Olsen",
     "r": "6× great-grandfather",
     "a": true,
@@ -25516,6 +26074,7 @@
     "asParent": "Father"
   },
   "491": {
+    "sex": "F",
     "n": "Marith Halvorsdatter",
     "r": "6× great-grandmother",
     "a": true,
@@ -25563,6 +26122,7 @@
     "asParent": "Mother"
   },
   "980": {
+    "sex": "M",
     "n": "Ole Simonsen",
     "r": "7× great-grandfather",
     "a": true,
@@ -25606,6 +26166,7 @@
     "asParent": "Father"
   },
   "408": {
+    "sex": "M",
     "n": "Joseph Hardie",
     "r": "6× great-grandfather",
     "a": true,
@@ -25653,6 +26214,7 @@
     "asParent": "Father"
   },
   "409": {
+    "sex": "F",
     "n": "Dorothea Catharina Løvaas",
     "r": "6× great-grandmother",
     "a": true,
@@ -25700,6 +26262,7 @@
     "asParent": "Mother"
   },
   "410": {
+    "sex": "M",
     "n": "Nicolai Conrad Kaufman",
     "r": "6× great-grandfather",
     "a": true,
@@ -25765,6 +26328,7 @@
     "asParent": "Father"
   },
   "411": {
+    "sex": "F",
     "n": "Johanna Margrethe Iversdatter Lech",
     "r": "6× great-grandmother",
     "a": true,
@@ -25838,6 +26402,7 @@
     "asParent": "Mother"
   },
   "10247": {
+    "sex": "M",
     "n": "Ola Nordby",
     "r": "Father of Astri and Oda",
     "a": false,
@@ -25845,7 +26410,7 @@
     "d": "",
     "y": "",
     "b": "",
-    "note": "Father of Astri and Oda with Anne, as Anders confirmed.",
+    "note": "Father of Astri and Oda with Anne, confirmed by Anders. A 1990 newspaper article shows an Ola with parents Magne and Gunhild Nordby. The family names in newspaper notices support this identification, which remains tentative.",
     "pa": [],
     "sib": [],
     "half": [],
@@ -25859,7 +26424,18 @@
         ""
       ]
     ],
-    "src": [],
+    "src": [
+      [
+        "Østlendingen · 21 Aug 1999 · p. 33",
+        "references/nb/ref-1105.pdf",
+        "ref-1105"
+      ],
+      [
+        "Østlendingen · 8 Nov 2000 · p. 35",
+        "references/nb/ref-1106.pdf",
+        "ref-1106"
+      ]
+    ],
     "route": [
       1,
       3,
@@ -25869,6 +26445,7 @@
     "asParent": "Father"
   },
   "10248": {
+    "sex": "F",
     "n": "Astri Nytrøen Nordby",
     "r": "Sister · shared mother",
     "a": false,
@@ -25910,6 +26487,7 @@
     ]
   },
   "10249": {
+    "sex": "F",
     "n": "Oda Nytrøen Nordby",
     "r": "Sister · shared mother",
     "a": false,
@@ -25951,6 +26529,7 @@
     ]
   },
   "10250": {
+    "sex": "F",
     "n": "Siri Stokkeland",
     "r": "Mother of Kari and Maren",
     "a": false,
@@ -25995,6 +26574,7 @@
     "asParent": "Mother"
   },
   "10251": {
+    "sex": "F",
     "n": "Kari",
     "r": "1st cousin · shared grandmother",
     "a": false,
@@ -26031,6 +26611,7 @@
     ]
   },
   "10252": {
+    "sex": "F",
     "n": "Maren",
     "r": "1st cousin · shared grandmother",
     "a": false,
@@ -26067,6 +26648,7 @@
     ]
   },
   "10253": {
+    "sex": "F",
     "n": "Bente Bang Andersen",
     "r": "Mother of Eline and Erle",
     "a": false,
@@ -26095,7 +26677,23 @@
         ""
       ]
     ],
-    "src": [],
+    "src": [
+      [
+        "Telemark Arbeiderblad · 13 May 1995 · p. 64",
+        "references/nb/ref-1107.pdf",
+        "ref-1107"
+      ],
+      [
+        "Varden · 9 Jul 1997 · p. 13",
+        "references/nb/ref-1108.pdf",
+        "ref-1108"
+      ],
+      [
+        "Varden · 22 Apr 1991 · p. 5",
+        "references/nb/ref-1109.pdf",
+        "ref-1109"
+      ]
+    ],
     "route": [
       1,
       2,
@@ -26105,6 +26703,7 @@
     "asParent": "Mother"
   },
   "10254": {
+    "sex": "F",
     "n": "Eline Andersen Hafreager",
     "r": "Sister · shared father",
     "a": false,
@@ -26152,6 +26751,7 @@
     ]
   },
   "10255": {
+    "sex": "F",
     "n": "Erle Andersen Hafreager",
     "r": "Sister · shared father",
     "a": false,
@@ -26199,6 +26799,7 @@
     ]
   },
   "10256": {
+    "sex": "M",
     "n": "Mikael Bang Andersen",
     "r": "Brother of Eline and Erle",
     "a": false,
@@ -26243,6 +26844,7 @@
     "shared": []
   },
   "10257": {
+    "sex": "M",
     "n": "Geir",
     "r": "Mikael’s father",
     "a": false,
@@ -26274,6 +26876,7 @@
     "asParent": "Father"
   },
   "822": {
+    "sex": "M",
     "n": "Iver Edissen Lech",
     "r": "7× great-grandfather",
     "a": true,
@@ -26319,6 +26922,7 @@
     "asParent": "Father"
   },
   "823": {
+    "sex": "F",
     "n": "Kirsten Axelsdatter",
     "r": "7× great-grandmother",
     "a": true,
@@ -26376,6 +26980,7 @@
     "asParent": "Mother"
   },
   "1646": {
+    "sex": "M",
     "n": "Axel Axelsen",
     "r": "8× great-grandfather",
     "a": true,
@@ -26421,6 +27026,7 @@
     "asParent": "Father"
   },
   "1647": {
+    "sex": "F",
     "n": "Anne Knudsdatter Aas",
     "r": "8× great-grandmother",
     "a": true,
@@ -26469,6 +27075,7 @@
     "asParent": "Mother"
   },
   "3294": {
+    "sex": "M",
     "n": "Knud Ingebrigtsen Aas",
     "r": "9× great-grandfather",
     "a": true,
@@ -26517,6 +27124,7 @@
     "asParent": "Father"
   },
   "3295": {
+    "sex": "F",
     "n": "Kirsten Pedersdatter Braad",
     "r": "9× great-grandmother",
     "a": true,
@@ -26562,6 +27170,7 @@
     "asParent": "Mother"
   },
   "6588": {
+    "sex": "M",
     "n": "Ingebrigt Olsen Aas",
     "r": "10× great-grandfather",
     "a": true,
@@ -26608,6 +27217,7 @@
     "asParent": "Father"
   },
   "6589": {
+    "sex": "F",
     "n": "Anne Larsdatter",
     "r": "10× great-grandmother",
     "a": true,
@@ -26654,6 +27264,7 @@
     "asParent": "Mother"
   },
   "20022": {
+    "sex": "F",
     "n": "Abelone Axelsdatter",
     "r": "Great-great-great-great-great-great-great-great-aunt",
     "a": false,
@@ -26707,6 +27318,7 @@
     "asParent": "Mother"
   },
   "20051": {
+    "sex": "M",
     "n": "Axel Axelsen",
     "r": "1st cousin 8 times removed",
     "a": false,
@@ -26760,6 +27372,7 @@
     "asParent": "Father"
   },
   "20096": {
+    "sex": "F",
     "n": "Abelone Axelsdatter",
     "r": "2nd cousin 7 times removed",
     "a": false,
@@ -26806,6 +27419,7 @@
     ]
   },
   "20097": {
+    "sex": "M",
     "n": "Knud Aas Axelsen",
     "r": "2nd cousin 7 times removed",
     "a": false,
@@ -26852,6 +27466,7 @@
     ]
   },
   "20052": {
+    "sex": "F",
     "n": "Ane Maria Axelsdatter",
     "r": "Great-great-great-great-great-great-great-aunt",
     "a": false,
@@ -26905,6 +27520,7 @@
     "asParent": "Mother"
   },
   "20054": {
+    "sex": "M",
     "n": "Edis Iversen Lech",
     "r": "Great-great-great-great-great-great-great-uncle",
     "a": false,
@@ -26960,6 +27576,7 @@
     "asParent": "Father"
   },
   "20055": {
+    "sex": "F",
     "n": "Kirsten Maria Iversdatter Lech",
     "r": "Great-great-great-great-great-great-great-aunt",
     "a": false,
@@ -27006,6 +27623,7 @@
     ]
   },
   "20098": {
+    "sex": "F",
     "n": "Øllegaard Olsdatter",
     "r": "1st cousin 7 times removed",
     "a": false,
@@ -27056,6 +27674,7 @@
     "asParent": "Mother"
   },
   "20178": {
+    "sex": "F",
     "n": "Ane Marie Oline Johnsdatter",
     "r": "2nd cousin 6 times removed",
     "a": false,
@@ -27107,6 +27726,7 @@
     "asParent": "Mother"
   },
   "20412": {
+    "sex": "M",
     "n": "Johan Adolf Johnsen",
     "r": "3rd cousin 5 times removed",
     "a": false,
@@ -27161,6 +27781,7 @@
     "asParent": "Father"
   },
   "20901": {
+    "sex": "F",
     "n": "Borghild (Boja) Johnsen",
     "r": "4th cousin 4 times removed",
     "a": false,
@@ -27208,6 +27829,7 @@
     ]
   },
   "20902": {
+    "sex": "M",
     "n": "Johan Mikal Harr",
     "r": "4th cousin 4 times removed",
     "a": false,
@@ -27255,6 +27877,7 @@
     ]
   },
   "20903": {
+    "sex": "M",
     "n": "Karl Håkon Markus Harr",
     "r": "4th cousin 4 times removed",
     "a": false,
@@ -27311,6 +27934,7 @@
     "asParent": "Father"
   },
   "21180": {
+    "sex": "M",
     "n": "Karl Erik Harr",
     "r": "5th cousin 3 times removed",
     "a": false,
@@ -27356,6 +27980,7 @@
     ]
   },
   "20099": {
+    "sex": "F",
     "n": "Ane Maria Nicolaisdatter",
     "r": "Great-great-great-great-great-great-aunt",
     "a": false,
@@ -27405,6 +28030,7 @@
     ]
   },
   "20100": {
+    "sex": "F",
     "n": "Kirsten Ebrika Aas Kaufmann",
     "r": "Great-great-great-great-great-great-aunt",
     "a": false,
@@ -27463,6 +28089,7 @@
     "asParent": "Mother"
   },
   "20102": {
+    "sex": "F",
     "n": "Iverina Lech Kaufman",
     "r": "Great-great-great-great-great-great-aunt",
     "a": false,
@@ -27512,6 +28139,7 @@
     ]
   },
   "20179": {
+    "sex": "F",
     "n": "Kirsten Ebrica Mostrøm Jacobsdatter",
     "r": "1st cousin 6 times removed",
     "a": false,
@@ -27568,6 +28196,7 @@
     "asParent": "Mother"
   },
   "20413": {
+    "sex": "F",
     "n": "Bergitte Kirstine Johnsdatter",
     "r": "2nd cousin 5 times removed",
     "a": false,
@@ -27626,6 +28255,7 @@
     "asParent": "Mother"
   },
   "20414": {
+    "sex": "M",
     "n": "Jacob Bertheussen",
     "r": "2nd cousin 5 times removed",
     "a": false,
@@ -27675,6 +28305,7 @@
     ]
   },
   "20415": {
+    "sex": "F",
     "n": "Petrikke Bertheussen",
     "r": "2nd cousin 5 times removed",
     "a": false,
@@ -27724,6 +28355,7 @@
     ]
   },
   "20416": {
+    "sex": "F",
     "n": "Hanna Bertheussen",
     "r": "2nd cousin 5 times removed",
     "a": false,
@@ -27773,6 +28405,7 @@
     ]
   },
   "20417": {
+    "sex": "F",
     "n": "Ulrikka Bertheussen",
     "r": "2nd cousin 5 times removed",
     "a": false,
@@ -27822,6 +28455,7 @@
     ]
   },
   "20418": {
+    "sex": "M",
     "n": "Christofer Bertheussen",
     "r": "2nd cousin 5 times removed",
     "a": false,
@@ -27871,6 +28505,7 @@
     ]
   },
   "20419": {
+    "sex": "M",
     "n": "Johan Bertheussen",
     "r": "2nd cousin 5 times removed",
     "a": false,
@@ -27920,6 +28555,7 @@
     ]
   },
   "20904": {
+    "sex": "F",
     "n": "Franziska Therese Beck",
     "r": "3rd cousin 4 times removed",
     "a": false,
@@ -27976,6 +28612,7 @@
     "asParent": "Mother"
   },
   "21181": {
+    "sex": "M",
     "n": "Guttorm Friis",
     "r": "4th cousin 3 times removed",
     "a": false,
@@ -28037,6 +28674,7 @@
     "asParent": "Father"
   },
   "21182": {
+    "sex": "M",
     "n": "Søren Hielm Friis",
     "r": "4th cousin 3 times removed",
     "a": false,
@@ -28086,6 +28724,7 @@
     ]
   },
   "21183": {
+    "sex": "F",
     "n": "Gerd Friis",
     "r": "4th cousin 3 times removed",
     "a": false,
@@ -28135,6 +28774,7 @@
     ]
   },
   "21184": {
+    "sex": "M",
     "n": "Erling Friis",
     "r": "4th cousin 3 times removed",
     "a": false,
@@ -28184,6 +28824,7 @@
     ]
   },
   "21185": {
+    "sex": "F",
     "n": "Kirsten Friis",
     "r": "4th cousin 3 times removed",
     "a": false,
@@ -28233,6 +28874,7 @@
     ]
   },
   "21290": {
+    "sex": "M",
     "n": "Sigurd Friis",
     "r": "5th cousin twice removed",
     "a": false,
@@ -28282,6 +28924,7 @@
     ]
   },
   "21291": {
+    "sex": "F",
     "n": "Inger Johanne Friis",
     "r": "5th cousin twice removed",
     "a": false,
@@ -28331,6 +28974,7 @@
     ]
   },
   "21292": {
+    "sex": "M",
     "n": "Hans Jakob Friis",
     "r": "5th cousin twice removed",
     "a": false,
@@ -28380,6 +29024,7 @@
     ]
   },
   "21293": {
+    "sex": "M",
     "n": "Nils Friis",
     "r": "5th cousin twice removed",
     "a": false,
@@ -28429,6 +29074,7 @@
     ]
   },
   "20180": {
+    "sex": "F",
     "n": "Hanna Hansdatter Harder",
     "r": "Great-great-great-great-great-aunt",
     "a": false,
@@ -28486,6 +29132,7 @@
     "asParent": "Mother"
   },
   "20182": {
+    "sex": "F",
     "n": "Dorthea Jonetta Hardie",
     "r": "Great-great-great-great-great-aunt",
     "a": false,
@@ -28538,6 +29185,7 @@
     ]
   },
   "20183": {
+    "sex": "M",
     "n": "Nicolai Conradi Hardie",
     "r": "Great-great-great-great-great-uncle",
     "a": false,
@@ -28590,6 +29238,7 @@
     ]
   },
   "20184": {
+    "sex": "F",
     "n": "Bertine Henriette Hardie",
     "r": "Great-great-great-great-great-aunt",
     "a": false,
@@ -28653,6 +29302,7 @@
     "asParent": "Mother"
   },
   "20185": {
+    "sex": "F",
     "n": "Margrete Christine Caroline Hardie",
     "r": "Great-great-great-great-great-aunt",
     "a": false,
@@ -28705,6 +29355,7 @@
     ]
   },
   "20186": {
+    "sex": "F",
     "n": "Margrethe Christine Caroline Hardie",
     "r": "Great-great-great-great-great-aunt",
     "a": false,
@@ -28757,6 +29408,7 @@
     ]
   },
   "20420": {
+    "sex": "M",
     "n": "Henrik Meier Marthiniussen",
     "r": "1st cousin 5 times removed",
     "a": false,
@@ -28817,6 +29469,7 @@
     "asParent": "Father"
   },
   "20421": {
+    "sex": "F",
     "n": "Anna Kirstine Marthiniusdatter",
     "r": "1st cousin 5 times removed",
     "a": false,
@@ -28878,6 +29531,7 @@
     "asParent": "Mother"
   },
   "20422": {
+    "sex": "F",
     "n": "Petra Hardine Marthiniusdatter",
     "r": "1st cousin 5 times removed",
     "a": false,
@@ -28938,6 +29592,7 @@
     "asParent": "Mother"
   },
   "20423": {
+    "sex": "F",
     "n": "Marianne Petrikke Marthiniusdatter",
     "r": "1st cousin 5 times removed",
     "a": false,
@@ -28996,6 +29651,7 @@
     "asParent": "Mother"
   },
   "20905": {
+    "sex": "M",
     "n": "Berteus Meier Henriksen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29040,6 +29696,7 @@
     ]
   },
   "20906": {
+    "sex": "F",
     "n": "Ida Karoline Henriksdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29084,6 +29741,7 @@
     ]
   },
   "20907": {
+    "sex": "M",
     "n": "Nikolai Herman Myhre Henriksen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29143,6 +29801,7 @@
     "asParent": "Father"
   },
   "21186": {
+    "sex": "M",
     "n": "Arnvid Marion Henriksen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -29186,6 +29845,7 @@
     ]
   },
   "21187": {
+    "sex": "M",
     "n": "Knut Helge Henriksen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -29229,6 +29889,7 @@
     ]
   },
   "20908": {
+    "sex": "F",
     "n": "Hanna Harder Haaversdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29279,6 +29940,7 @@
     ]
   },
   "20909": {
+    "sex": "F",
     "n": "Amalia Jørgine Haaversdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29329,6 +29991,7 @@
     ]
   },
   "20910": {
+    "sex": "M",
     "n": "Edvard Haaversen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29379,6 +30042,7 @@
     ]
   },
   "20911": {
+    "sex": "F",
     "n": "Abelone Berg Haavardsdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29443,6 +30107,7 @@
     "asParent": "Mother"
   },
   "20912": {
+    "sex": "F",
     "n": "Marthine Rode Haavardsdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29508,6 +30173,7 @@
     "asParent": "Mother"
   },
   "20913": {
+    "sex": "F",
     "n": "Hardine Amanda Haavardsdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29572,6 +30238,7 @@
     "asParent": "Mother"
   },
   "20914": {
+    "sex": "F",
     "n": "Anna Emilie Haavardsdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29635,6 +30302,7 @@
     "asParent": "Mother"
   },
   "20915": {
+    "sex": "F",
     "n": "Josefine Marie Strøm Haavardsdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29694,6 +30362,7 @@
     "asParent": "Mother"
   },
   "20916": {
+    "sex": "F",
     "n": "Sandra Kaspara Haavardsdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29765,6 +30434,7 @@
     "asParent": "Mother"
   },
   "20917": {
+    "sex": "F",
     "n": "Rakel Haavardsdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -29827,6 +30497,7 @@
     "asParent": "Mother"
   },
   "21188": {
+    "sex": "F",
     "n": "Anna Elisa Martinussen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -29874,6 +30545,7 @@
     ]
   },
   "21189": {
+    "sex": "F",
     "n": "Marie Agnette Martinussen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -29921,6 +30593,7 @@
     ]
   },
   "21190": {
+    "sex": "F",
     "n": "Aslaug Martinussen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -29968,6 +30641,7 @@
     ]
   },
   "21191": {
+    "sex": "F",
     "n": "Gudrun Martinussen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30025,6 +30699,7 @@
     "asParent": "Mother"
   },
   "21192": {
+    "sex": "M",
     "n": "Erling Martinussen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30072,6 +30747,7 @@
     ]
   },
   "21193": {
+    "sex": "F",
     "n": "Sigrun Helene Martinussen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30119,6 +30795,7 @@
     ]
   },
   "21294": {
+    "sex": "M",
     "n": "Torbjørn Øien",
     "r": "4th cousin twice removed",
     "a": false,
@@ -30163,6 +30840,7 @@
     ]
   },
   "21295": {
+    "sex": "M",
     "n": "Gunnar Øien",
     "r": "4th cousin twice removed",
     "a": false,
@@ -30207,6 +30885,7 @@
     ]
   },
   "21194": {
+    "sex": "F",
     "n": "Astrid Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30255,6 +30934,7 @@
     ]
   },
   "21195": {
+    "sex": "M",
     "n": "Halfdan Emil Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30303,6 +30983,7 @@
     ]
   },
   "21196": {
+    "sex": "M",
     "n": "Herlaug Bjarne Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30351,6 +31032,7 @@
     ]
   },
   "21197": {
+    "sex": "F",
     "n": "Gudrun Haldis Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30399,6 +31081,7 @@
     ]
   },
   "21198": {
+    "sex": "F",
     "n": "Mary Anette Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30447,6 +31130,7 @@
     ]
   },
   "21199": {
+    "sex": "M",
     "n": "Roald Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30495,6 +31179,7 @@
     ]
   },
   "21200": {
+    "sex": "M",
     "n": "Gunnar Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30543,6 +31228,7 @@
     ]
   },
   "21201": {
+    "sex": "M",
     "n": "Asbjørn Lind Olsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30590,6 +31276,7 @@
     ]
   },
   "21202": {
+    "sex": "M",
     "n": "Asbjørn Harder Olsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30637,6 +31324,7 @@
     ]
   },
   "21203": {
+    "sex": "M",
     "n": "Henry Osvald Lund",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30684,6 +31372,7 @@
     ]
   },
   "21204": {
+    "sex": "M",
     "n": "Arild Olsen Lund",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30731,6 +31420,7 @@
     ]
   },
   "21205": {
+    "sex": "M",
     "n": "Kaare Alxander Olsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30787,6 +31477,7 @@
     "asParent": "Father"
   },
   "21206": {
+    "sex": "M",
     "n": "Roald Anker Olsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30834,6 +31525,7 @@
     ]
   },
   "21296": {
+    "sex": "F",
     "n": "Kirsten (Kiss) Olsen",
     "r": "4th cousin twice removed",
     "a": false,
@@ -30876,6 +31568,7 @@
     ]
   },
   "21207": {
+    "sex": "F",
     "n": "Mary Helene Kleppen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30922,6 +31615,7 @@
     ]
   },
   "21208": {
+    "sex": "M",
     "n": "Torbjørn Wiig Kleppen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -30968,6 +31662,7 @@
     ]
   },
   "21209": {
+    "sex": "F",
     "n": "Anna Emilie Kleppen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31014,6 +31709,7 @@
     ]
   },
   "21210": {
+    "sex": "F",
     "n": "Runa Emelie Kleppen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31060,6 +31756,7 @@
     ]
   },
   "21211": {
+    "sex": "M",
     "n": "Kai Viik Kleppen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31106,6 +31803,7 @@
     ]
   },
   "21212": {
+    "sex": "M",
     "n": "Thorstein Bjarne Ulriksen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31147,6 +31845,7 @@
     ]
   },
   "21213": {
+    "sex": "M",
     "n": "Benoni Hansen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31195,6 +31894,7 @@
     ]
   },
   "21214": {
+    "sex": "F",
     "n": "Haldis Henriette Øines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31244,6 +31944,7 @@
     ]
   },
   "21215": {
+    "sex": "M",
     "n": "Leif Kistian Øines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31293,6 +31994,7 @@
     ]
   },
   "21216": {
+    "sex": "F",
     "n": "Solveig Konstanse Øines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31342,6 +32044,7 @@
     ]
   },
   "21217": {
+    "sex": "M",
     "n": "Håvald Antonius Øines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31391,6 +32094,7 @@
     ]
   },
   "21218": {
+    "sex": "M",
     "n": "Kolbjørn Øines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31440,6 +32144,7 @@
     ]
   },
   "21219": {
+    "sex": "F",
     "n": "Snefrid Viola Øines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31489,6 +32194,7 @@
     ]
   },
   "21220": {
+    "sex": "F",
     "n": "Anny Marie Jakobsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31534,6 +32240,7 @@
     ]
   },
   "21221": {
+    "sex": "F",
     "n": "Halfrid Jakobsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31579,6 +32286,7 @@
     ]
   },
   "21222": {
+    "sex": "F",
     "n": "Aud Hardine Jakobsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31624,6 +32332,7 @@
     ]
   },
   "21223": {
+    "sex": "M",
     "n": "Per Atle Johan Jakobsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -31669,6 +32378,7 @@
     ]
   },
   "20918": {
+    "sex": "M",
     "n": "Martin Parelius Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -31734,6 +32444,7 @@
     "asParent": "Father"
   },
   "20919": {
+    "sex": "M",
     "n": "Kristian Magnus Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -31783,6 +32494,7 @@
     ]
   },
   "20920": {
+    "sex": "M",
     "n": "Emil Peder Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -31832,6 +32544,7 @@
     ]
   },
   "20921": {
+    "sex": "M",
     "n": "Albert Lind Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -31881,6 +32594,7 @@
     ]
   },
   "20922": {
+    "sex": "M",
     "n": "Jentoft Harr Pedersen Lundemo",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -31954,6 +32668,7 @@
     "asParent": "Father"
   },
   "20923": {
+    "sex": "M",
     "n": "Eide Johan Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -32016,6 +32731,7 @@
     "asParent": "Father"
   },
   "20924": {
+    "sex": "M",
     "n": "Petter Hilberg Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -32065,6 +32781,7 @@
     ]
   },
   "20925": {
+    "sex": "F",
     "n": "Magnhild Charlotte Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -32126,6 +32843,7 @@
     "asParent": "Mother"
   },
   "20926": {
+    "sex": "M",
     "n": "Anton Kildal Pettersen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -32175,6 +32893,7 @@
     ]
   },
   "21224": {
+    "sex": "F",
     "n": "Marie Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32224,6 +32943,7 @@
     ]
   },
   "21225": {
+    "sex": "M",
     "n": "Harald Antonius Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32273,6 +32993,7 @@
     ]
   },
   "21226": {
+    "sex": "M",
     "n": "Alf Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32322,6 +33043,7 @@
     ]
   },
   "21227": {
+    "sex": "F",
     "n": "Alida Amalie Berntine Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32371,6 +33093,7 @@
     ]
   },
   "21228": {
+    "sex": "M",
     "n": "Knut Martin Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32429,6 +33152,7 @@
     "asParent": "Father"
   },
   "21229": {
+    "sex": "F",
     "n": "Marit Henriette Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32478,6 +33202,7 @@
     ]
   },
   "21230": {
+    "sex": "M",
     "n": "Magnus Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32527,6 +33252,7 @@
     ]
   },
   "21231": {
+    "sex": "F",
     "n": "Magnhilde Seines",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32576,6 +33302,7 @@
     ]
   },
   "21297": {
+    "sex": "M",
     "n": "Kurt Martin Seines",
     "r": "4th cousin twice removed",
     "a": false,
@@ -32618,6 +33345,7 @@
     ]
   },
   "21232": {
+    "sex": "F",
     "n": "Pauline Marie Johanne Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32669,6 +33397,7 @@
     ]
   },
   "21234": {
+    "sex": "M",
     "n": "Hans Petter Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32721,6 +33450,7 @@
     ]
   },
   "21235": {
+    "sex": "F",
     "n": "Ingeborg Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32773,6 +33503,7 @@
     ]
   },
   "21236": {
+    "sex": "M",
     "n": "Martin Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32825,6 +33556,7 @@
     ]
   },
   "21237": {
+    "sex": "M",
     "n": "Johan Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32877,6 +33609,7 @@
     ]
   },
   "21238": {
+    "sex": "F",
     "n": "Petrine Hardine Antonette Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32938,6 +33671,7 @@
     "asParent": "Mother"
   },
   "21239": {
+    "sex": "M",
     "n": "Magne Andreas Emil Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -32999,6 +33733,7 @@
     "asParent": "Father"
   },
   "21240": {
+    "sex": "M",
     "n": "Olav Johan Petter Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33051,6 +33786,7 @@
     ]
   },
   "21241": {
+    "sex": "M",
     "n": "Reidar Olai Pedersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33103,6 +33839,7 @@
     ]
   },
   "21242": {
+    "sex": "F",
     "n": "Ragnhild Marie Pedersen Lundemo",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33155,6 +33892,7 @@
     ]
   },
   "21298": {
+    "sex": "M",
     "n": "Roald Kalvik",
     "r": "4th cousin twice removed",
     "a": false,
@@ -33197,6 +33935,7 @@
     ]
   },
   "21299": {
+    "sex": "M",
     "n": "Svein-Magne Pedersen",
     "r": "4th cousin twice removed",
     "a": false,
@@ -33239,6 +33978,7 @@
     ]
   },
   "21243": {
+    "sex": "F",
     "n": "Helene Ingvarda Vibeke Pettersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33285,6 +34025,7 @@
     ]
   },
   "21244": {
+    "sex": "F",
     "n": "Petra Serine Pettersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33331,6 +34072,7 @@
     ]
   },
   "21245": {
+    "sex": "M",
     "n": "Petter Pettersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33377,6 +34119,7 @@
     ]
   },
   "21246": {
+    "sex": "M",
     "n": "Edvin Karesius Berg Pettersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33423,6 +34166,7 @@
     ]
   },
   "21247": {
+    "sex": "F",
     "n": "Valborg Marie Josefa Pettersen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33469,6 +34213,7 @@
     ]
   },
   "21248": {
+    "sex": "M",
     "n": "Anton Larsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33514,6 +34259,7 @@
     ]
   },
   "21249": {
+    "sex": "M",
     "n": "Petter Hilbetg Larsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33559,6 +34305,7 @@
     ]
   },
   "21250": {
+    "sex": "F",
     "n": "Ester Viola Larsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33604,6 +34351,7 @@
     ]
   },
   "21251": {
+    "sex": "M",
     "n": "Dagfin Larsen",
     "r": "3rd cousin 3 times removed",
     "a": false,
@@ -33649,6 +34397,7 @@
     ]
   },
   "20927": {
+    "sex": "F",
     "n": "Jakobine Bastianne Jørgensdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -33696,6 +34445,7 @@
     ]
   },
   "20928": {
+    "sex": "M",
     "n": "Ottar Mikal Jørgensen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -33743,6 +34493,7 @@
     ]
   },
   "20929": {
+    "sex": "M",
     "n": "Marius Bertin Rode Jørgensen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -33790,6 +34541,7 @@
     ]
   },
   "20930": {
+    "sex": "M",
     "n": "Abel Strøm Jørgensen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -33837,6 +34589,7 @@
     ]
   },
   "20931": {
+    "sex": "M",
     "n": "Jentoft Otelius Harr Olsen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -33884,6 +34637,7 @@
     ]
   },
   "20932": {
+    "sex": "F",
     "n": "Anna Edvine Jørgensdatter",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -33931,6 +34685,7 @@
     ]
   },
   "20933": {
+    "sex": "M",
     "n": "Hilmar Kornelius Olsen",
     "r": "2nd cousin 4 times removed",
     "a": false,
@@ -33978,6 +34733,7 @@
     ]
   },
   "20424": {
+    "sex": "F",
     "n": "Hardine Petra Eline Hardie",
     "r": "Great-great-great-great-aunt",
     "a": false,
@@ -34028,6 +34784,7 @@
     ]
   },
   "20426": {
+    "sex": "F",
     "n": "Berthe Hardie",
     "r": "Great-great-great-great-aunt",
     "a": false,
@@ -34078,6 +34835,7 @@
     ]
   },
   "20427": {
+    "sex": "F",
     "n": "Sara Hardie",
     "r": "Great-great-great-great-aunt",
     "a": false,
@@ -34128,6 +34886,7 @@
     ]
   },
   "20428": {
+    "sex": "M",
     "n": "Joachim Martin Hardie",
     "r": "Great-great-great-great-uncle",
     "a": false,
@@ -34187,6 +34946,7 @@
     "asParent": "Father"
   },
   "20429": {
+    "sex": "M",
     "n": "Nicolai Edvard Hardie",
     "r": "Great-great-great-great-uncle",
     "a": false,
@@ -34219,6 +34979,21 @@
         "Marriage register · pv00000000353159",
         "references/da/pv00000000353159.html",
         "ref-360"
+      ],
+      [
+        "003 Nikolai Hardi · Folketelling 1875 for 1857P Værøy prestegjeld",
+        "references/da/pf01052433000166.html",
+        "ref-940"
+      ],
+      [
+        "Nicolai Edvard Hardi · Ministerialbok for Værøy prestegjeld 1846-1879 (1857P)",
+        "references/da/pv00000001045135.html",
+        "ref-959"
+      ],
+      [
+        "001 Nicolai Hardi · Folketelling 1900 for 1857 Værøy herred",
+        "references/da/pf01037535000338.html",
+        "ref-960"
       ]
     ],
     "route": [
@@ -34237,6 +35012,7 @@
     ]
   },
   "20430": {
+    "sex": "M",
     "n": "Johan Bertrand Hardie",
     "r": "Great-great-great-great-uncle",
     "a": false,
@@ -34287,6 +35063,7 @@
     ]
   },
   "20934": {
+    "sex": "M",
     "n": "Nils Anton Joachimsen Hardy",
     "r": "1st cousin 4 times removed",
     "a": false,
@@ -34307,6 +35084,16 @@
         "Berntsen · Aas family register",
         "references/other/ref-094.html",
         "ref-094"
+      ],
+      [
+        "Nils Anton Hardi · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622667.html",
+        "ref-973"
+      ],
+      [
+        "001 Nils Anton Hardi · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000280.html",
+        "ref-974"
       ]
     ],
     "route": [
@@ -34326,6 +35113,7 @@
     ]
   },
   "20431": {
+    "sex": "M",
     "n": "Johan Edvard Raanes",
     "r": "1st cousin 5 times removed",
     "a": false,
@@ -34369,6 +35157,7 @@
     ]
   },
   "20432": {
+    "sex": "M",
     "n": "Ferdinand Joachim Raanes",
     "r": "1st cousin 5 times removed",
     "a": false,
@@ -34412,6 +35201,7 @@
     ]
   },
   "20433": {
+    "sex": "M",
     "n": "Berntin Raanes",
     "r": "1st cousin 5 times removed",
     "a": false,
@@ -34455,6 +35245,7 @@
     ]
   },
   "20103": {
+    "sex": "F",
     "n": "Kirsten Aas Lech",
     "r": "1st cousin 7 times removed",
     "a": false,
@@ -34508,6 +35299,7 @@
     "asParent": "Mother"
   },
   "20187": {
+    "sex": "F",
     "n": "Hanna Schønning",
     "r": "2nd cousin 6 times removed",
     "a": false,
@@ -34563,6 +35355,7 @@
     "asParent": "Mother"
   },
   "20188": {
+    "sex": "M",
     "n": "Edvard Christopher Schønning",
     "r": "2nd cousin 6 times removed",
     "a": false,
@@ -34609,6 +35402,7 @@
     ]
   },
   "20189": {
+    "sex": "M",
     "n": "Christopher Andreas Schjelderup Schønning",
     "r": "2nd cousin 6 times removed",
     "a": false,
@@ -34655,6 +35449,7 @@
     ]
   },
   "20434": {
+    "sex": "M",
     "n": "Theodor Joachim Holst",
     "r": "3rd cousin 5 times removed",
     "a": false,
@@ -34699,6 +35494,7 @@
     ]
   },
   "23001": {
+    "sex": "M",
     "n": "Axel Jonsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -34745,6 +35541,7 @@
     "asParent": "Father"
   },
   "23002": {
+    "sex": "M",
     "n": "Axel Olsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -34789,6 +35586,7 @@
     "asParent": "Father"
   },
   "23003": {
+    "sex": "F",
     "n": "Berit Marie Hartvigsdatter Aas",
     "r": "By marriage or partnership",
     "a": false,
@@ -34837,6 +35635,7 @@
     "asParent": "Mother"
   },
   "23004": {
+    "sex": "M",
     "n": "Ole Knudsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -34882,6 +35681,7 @@
     "asParent": "Father"
   },
   "23005": {
+    "sex": "F",
     "n": "Marlena Hansdatter Berg",
     "r": "By marriage or partnership",
     "a": false,
@@ -34927,6 +35727,7 @@
     "asParent": "Mother"
   },
   "23006": {
+    "sex": "M",
     "n": "John Nilsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -34973,6 +35774,7 @@
     "asParent": "Father"
   },
   "23007": {
+    "sex": "M",
     "n": "Jacob Andersen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35017,6 +35819,7 @@
     "asParent": "Father"
   },
   "23008": {
+    "sex": "M",
     "n": "Hans Petter Nicolaisen Harder",
     "r": "By marriage or partnership",
     "a": false,
@@ -35059,6 +35862,7 @@
     "asParent": "Father"
   },
   "23009": {
+    "sex": "M",
     "n": "Mons Jentoft Schønning",
     "r": "By marriage or partnership",
     "a": false,
@@ -35107,6 +35911,7 @@
     "asParent": "Father"
   },
   "23010": {
+    "sex": "M",
     "n": "John Olsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35154,6 +35959,7 @@
     "asParent": "Father"
   },
   "23011": {
+    "sex": "M",
     "n": "John Bertheussen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35205,6 +36011,7 @@
     "asParent": "Father"
   },
   "23012": {
+    "sex": "M",
     "n": "Marthinius Rhode Kristensen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35251,6 +36058,7 @@
     "asParent": "Father"
   },
   "23013": {
+    "sex": "M",
     "n": "Joachim Kirsebom Raanes",
     "r": "By marriage or partnership",
     "a": false,
@@ -35296,6 +36104,7 @@
     "asParent": "Father"
   },
   "23014": {
+    "sex": "M",
     "n": "Theodor Holst",
     "r": "By marriage or partnership",
     "a": false,
@@ -35343,6 +36152,7 @@
     "asParent": "Father"
   },
   "23015": {
+    "sex": "F",
     "n": "Magdalene Elisabeth Markusdatter",
     "r": "By marriage or partnership",
     "a": false,
@@ -35393,6 +36203,7 @@
     "asParent": "Mother"
   },
   "23016": {
+    "sex": "M",
     "n": "Hans Andreas Beck",
     "r": "By marriage or partnership",
     "a": false,
@@ -35439,6 +36250,7 @@
     "asParent": "Father"
   },
   "23017": {
+    "sex": "F",
     "n": "Udna Kathrine Eilertsdatter",
     "r": "By marriage or partnership",
     "a": false,
@@ -35484,6 +36296,7 @@
     "asParent": "Mother"
   },
   "23018": {
+    "sex": "F",
     "n": "Kristine Helene Nilsdatter",
     "r": "By marriage or partnership",
     "a": false,
@@ -35528,6 +36341,7 @@
     "asParent": "Mother"
   },
   "23019": {
+    "sex": "M",
     "n": "Haavard Amundsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35581,6 +36395,7 @@
     "asParent": "Father"
   },
   "23020": {
+    "sex": "M",
     "n": "Peter Martin Pedersen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35633,6 +36448,7 @@
     "asParent": "Father"
   },
   "23021": {
+    "sex": "M",
     "n": "Jørgen Friis Olsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35683,6 +36499,7 @@
     "asParent": "Father"
   },
   "23022": {
+    "sex": "F",
     "n": "Ingeborg Andrine Raanes",
     "r": "By marriage or partnership",
     "a": false,
@@ -35725,6 +36542,7 @@
     "asParent": "Mother"
   },
   "23023": {
+    "sex": "F",
     "n": "Randi Heitmann",
     "r": "By marriage or partnership",
     "a": false,
@@ -35774,6 +36592,7 @@
     "asParent": "Mother"
   },
   "23024": {
+    "sex": "M",
     "n": "Jacob Berg Friis",
     "r": "By marriage or partnership",
     "a": false,
@@ -35825,6 +36644,7 @@
     "asParent": "Father"
   },
   "23025": {
+    "sex": "F",
     "n": "Laura Konstanse Liset",
     "r": "By marriage or partnership",
     "a": false,
@@ -35870,6 +36690,7 @@
     "asParent": "Mother"
   },
   "23026": {
+    "sex": "F",
     "n": "Anna Ivarsen Kvitnes",
     "r": "By marriage or partnership",
     "a": false,
@@ -35915,6 +36736,7 @@
     "asParent": "Mother"
   },
   "23027": {
+    "sex": "M",
     "n": "Gabriel Nikolai Martinussen",
     "r": "By marriage or partnership",
     "a": false,
@@ -35965,6 +36787,7 @@
     "asParent": "Father"
   },
   "23028": {
+    "sex": "M",
     "n": "Magnus Lind Hansen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36016,6 +36839,7 @@
     "asParent": "Father"
   },
   "23029": {
+    "sex": "M",
     "n": "Jørgen Lund Olsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36066,6 +36890,7 @@
     "asParent": "Father"
   },
   "23030": {
+    "sex": "M",
     "n": "Iver Theodor Kristiansen Kleppen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36115,6 +36940,7 @@
     "asParent": "Father"
   },
   "23031": {
+    "sex": "M",
     "n": "Ulrik Hansen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36160,6 +36986,7 @@
     "asParent": "Father"
   },
   "23032": {
+    "sex": "M",
     "n": "Olaf Naftali Hansen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36205,6 +37032,7 @@
     "asParent": "Father"
   },
   "23033": {
+    "sex": "M",
     "n": "Kristian Alfred Kristiansen Øines",
     "r": "By marriage or partnership",
     "a": false,
@@ -36255,6 +37083,7 @@
     "asParent": "Father"
   },
   "23034": {
+    "sex": "M",
     "n": "Jentoft Andreas Jakobsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36303,6 +37132,7 @@
     "asParent": "Father"
   },
   "23035": {
+    "sex": "F",
     "n": "Karoline Johansen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36355,6 +37185,7 @@
     "asParent": "Mother"
   },
   "23036": {
+    "sex": "F",
     "n": "Anna Marie Petersen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36400,6 +37231,7 @@
     "asParent": "Mother"
   },
   "23037": {
+    "sex": "F",
     "n": "Petra Antonette Julie Johnsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36453,6 +37285,7 @@
     "asParent": "Mother"
   },
   "23038": {
+    "sex": "F",
     "n": "Kirsten Ebrikke Hansdatter",
     "r": "By marriage or partnership",
     "a": false,
@@ -36502,6 +37335,7 @@
     "asParent": "Mother"
   },
   "23039": {
+    "sex": "M",
     "n": "Nils Reinholt Larsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36550,6 +37384,7 @@
     "asParent": "Father"
   },
   "23040": {
+    "sex": "F",
     "n": "Sigrid Petersen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36601,6 +37436,7 @@
     "asParent": "Mother"
   },
   "23041": {
+    "sex": "M",
     "n": "Knut Arnulf Øien",
     "r": "By marriage or partnership",
     "a": false,
@@ -36648,6 +37484,7 @@
     "asParent": "Father"
   },
   "23042": {
+    "sex": "F",
     "n": "Lilly Ovidia Mikkelsen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36694,6 +37531,7 @@
     "asParent": "Mother"
   },
   "23043": {
+    "sex": "F",
     "n": "Signe Elfrida Johansen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36740,6 +37578,7 @@
     "asParent": "Mother"
   },
   "23044": {
+    "sex": "M",
     "n": "Magnus Kalvik",
     "r": "By marriage or partnership",
     "a": false,
@@ -36786,6 +37625,7 @@
     "asParent": "Father"
   },
   "23045": {
+    "sex": "F",
     "n": "Sigrun Eugenie Nilssen",
     "r": "By marriage or partnership",
     "a": false,
@@ -36832,6 +37672,7 @@
     "asParent": "Mother"
   },
   "24000": {
+    "sex": "M",
     "n": "Christoffer Berner Kristensen",
     "r": "Great-great-great-uncle",
     "a": false,
@@ -36883,6 +37724,7 @@
     ]
   },
   "24001": {
+    "sex": "F",
     "n": "Pauline Margrethe",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -36929,6 +37771,7 @@
     ]
   },
   "24002": {
+    "sex": "F",
     "n": "Christine Birgitte Kristensdatter",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -36963,6 +37806,21 @@
         "Census · 007 Ludvig Kristensen",
         "references/da/pf01052433000324.html",
         "ref-126"
+      ],
+      [
+        "Johan Bertrand Eriksen · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622326.html",
+        "ref-942"
+      ],
+      [
+        "001 Johan Bertran Eriksen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000291.html",
+        "ref-943"
+      ],
+      [
+        "004 Ingeborg Martha Eriksen · Folketelling 1891 for 1857 Værøy herred",
+        "references/da/pf01053173000224.html",
+        "ref-137"
       ]
     ],
     "route": [
@@ -36980,6 +37838,7 @@
     ]
   },
   "24003": {
+    "sex": "M",
     "n": "Johannes Ludvig Marius Christensen",
     "r": "Great-great-great-uncle",
     "a": false,
@@ -37031,6 +37890,7 @@
     ]
   },
   "24004": {
+    "sex": "F",
     "n": "Else Christine",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -37077,6 +37937,7 @@
     ]
   },
   "24005": {
+    "sex": "F",
     "n": "Jensine Ofredia Kristensdatter",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -37111,6 +37972,16 @@
         "Census · 007 Ludvig Kristensen",
         "references/da/pf01052433000324.html",
         "ref-126"
+      ],
+      [
+        "Jensine Ofredia Kristensdatter · Ministerialbok for Værøy prestegjeld, Værøy sokn 1880-1902 (1857P)",
+        "references/da/pv00000000622627.html",
+        "ref-981"
+      ],
+      [
+        "002 Jensinne Ofredia Olsen · Folketelling 1920 for 1857 Værøy herred",
+        "references/da/pf01074278000415.html",
+        "ref-982"
       ]
     ],
     "route": [
@@ -37128,6 +37999,7 @@
     ]
   },
   "24006": {
+    "sex": "F",
     "n": "Hansine Elida",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -37174,6 +38046,7 @@
     ]
   },
   "24100": {
+    "sex": "F",
     "n": "Sigrid Nytrøen",
     "r": "Great-great-aunt",
     "a": false,
@@ -37237,6 +38110,7 @@
     ]
   },
   "24101": {
+    "sex": "F",
     "n": "Ingebjørg Nytrøen",
     "r": "Great-great-aunt",
     "a": false,
@@ -37289,6 +38163,7 @@
     ]
   },
   "24102": {
+    "sex": "M",
     "n": "Eivind Olsen Nytrøen",
     "r": "Great-great-uncle",
     "a": false,
@@ -37367,6 +38242,7 @@
     ]
   },
   "24103": {
+    "sex": "M",
     "n": "Ole Noren",
     "r": "By marriage or partnership",
     "a": false,
@@ -37404,6 +38280,7 @@
     "shared": []
   },
   "24104": {
+    "sex": "F",
     "n": "Dagny Marie Winther",
     "r": "By marriage or partnership",
     "a": false,
@@ -37461,6 +38338,7 @@
     "shared": []
   },
   "24110": {
+    "sex": "F",
     "n": "Anne Olsdatter",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -37507,6 +38385,7 @@
     ]
   },
   "24111": {
+    "sex": "M",
     "n": "Hans Olsen",
     "r": "Great-great-great-uncle",
     "a": false,
@@ -37553,6 +38432,7 @@
     ]
   },
   "24112": {
+    "sex": "F",
     "n": "Eline Olsdatter",
     "r": "Great-great-great-aunt",
     "a": false,
@@ -37599,6 +38479,7 @@
     ]
   },
   "116": {
+    "sex": "M",
     "n": "Hans Olsen",
     "r": "4× great-grandfather",
     "a": true,
@@ -37675,6 +38556,7 @@
     "asParent": "Father"
   },
   "117": {
+    "sex": "F",
     "n": "Anne Knudsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -37746,6 +38628,7 @@
     "asParent": "Mother"
   },
   "118": {
+    "sex": "M",
     "n": "Even Engebretsen",
     "r": "4× great-grandfather",
     "a": true,
@@ -37796,6 +38679,7 @@
     "asParent": "Father"
   },
   "119": {
+    "sex": "F",
     "n": "Anne Larsdatter",
     "r": "4× great-grandmother",
     "a": true,
@@ -37841,6 +38725,7 @@
     "asParent": "Mother"
   },
   "232": {
+    "sex": "M",
     "n": "Ole Hansen",
     "r": "5× great-grandfather",
     "a": true,
@@ -37887,6 +38772,7 @@
     "asParent": "Father"
   },
   "233": {
+    "sex": "F",
     "n": "Siri Tollefsdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -37933,6 +38819,7 @@
     "asParent": "Mother"
   },
   "234": {
+    "sex": "M",
     "n": "Knud Knudsen",
     "r": "5× great-grandfather",
     "a": true,
@@ -37989,6 +38876,7 @@
     "asParent": "Father"
   },
   "235": {
+    "sex": "F",
     "n": "Dorthe Torgersdatter",
     "r": "5× great-grandmother",
     "a": true,
@@ -38040,6 +38928,7 @@
     "asParent": "Mother"
   },
   "24115": {
+    "sex": "M",
     "n": "Knud Hansen",
     "r": "Great-great-great-great-uncle",
     "a": false,
@@ -38097,6 +38986,7 @@
     ]
   },
   "24116": {
+    "sex": "M",
     "n": "Sivert Hansen",
     "r": "Great-great-great-great-uncle",
     "a": false,
@@ -38149,6 +39039,7 @@
     ]
   },
   "24117": {
+    "sex": "M",
     "n": "Dortheus Hansen",
     "r": "Great-great-great-great-uncle",
     "a": false,
@@ -38191,6 +39082,7 @@
     ]
   },
   "24200": {
+    "sex": "M",
     "n": "Anders Halvorsen Fehn",
     "r": "Great-great-uncle",
     "a": false,
@@ -38270,6 +39162,7 @@
     "asParent": "Father"
   },
   "24201": {
+    "sex": "M",
     "n": "Halvor",
     "r": "Great-great-uncle",
     "a": false,
@@ -38310,6 +39203,7 @@
     ]
   },
   "24202": {
+    "sex": "M",
     "n": "Johan",
     "r": "Great-great-uncle",
     "a": false,
@@ -38350,6 +39244,7 @@
     ]
   },
   "24203": {
+    "sex": "F",
     "n": "Mildrid Selmer Bergersen",
     "r": "By marriage or partnership",
     "a": false,
@@ -38435,6 +39330,7 @@
     "asParent": "Mother"
   },
   "24204": {
+    "sex": "M",
     "n": "Halvor Fæhn",
     "r": "1st cousin twice removed",
     "a": false,

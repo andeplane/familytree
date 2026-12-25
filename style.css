@@ -324,3 +324,99 @@ input,select{display:block;width:100%;background:white;border:1px solid #9eb2ab;
 @media(max-width:339px){.brand{font-size:16px}#atlas-link{padding:0 3px}#library{font-size:14px}nav{gap:0}}
 
 .book-library{display:flex;align-items:center;color:var(--blue);min-height:44px;font-size:15px;font-weight:600;text-underline-offset:3px}
+
+/* The viewer changes the labels independently of the selected profile. */
+header #directory{flex:1;min-width:174px;max-width:360px}
+header #viewer{flex:none;min-width:44px}
+header .brand,header nav{flex:none}
+header #atlas-link{min-width:44px;justify-content:center}
+.person .kind{max-width:100%;overflow-wrap:anywhere}
+.route button small{display:block;color:var(--muted);font-size:13px}
+#show-descendants{display:block}
+#descendant-search{padding:2px 22px 6px}
+#descendant-count{font-size:14px;color:var(--blue)}
+@media(max-width:1170px){
+  header{gap:10px}
+  .brand i{display:none}
+  header #viewer{max-width:222px}
+}
+@media(max-width:990px){
+  nav a.book,#directory kbd{display:none}
+  header{padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
+}
+@media(max-width:830px){
+  header #directory{min-width:44px;width:44px;max-width:44px;padding:0;justify-content:center}
+  #directory span,#language span{display:none}
+  #language b{display:block}
+  #language{min-width:44px;padding:0 8px;justify-content:center}
+}
+@media(max-width:700px){
+  header{gap:5px;padding-inline:max(8px,env(safe-area-inset-left)) max(8px,env(safe-area-inset-right))}
+  .brand{font-size:20px;gap:5px}
+  .brand svg{width:24px}
+  header #viewer{flex:0 1 auto}
+  header #atlas-link span{display:none}
+  header #atlas-link svg{display:block}
+  #descendant-search{padding-inline:15px}
+}
+@media(max-width:590px){
+  .brand span{display:none}
+  .brand svg{display:block;width:28px}
+  .brand{width:44px;justify-content:center}
+}
+@media(max-width:370px){
+  header{gap:2px;padding-inline:5px}
+  header #viewer{padding-inline:4px}
+}
+@media(max-width:339px){
+  header #viewer svg{display:none}
+}
+@media(max-height:440px){
+  #names .modal-bar{padding-block:0}
+  #names h2{font-size:19px}
+  #descendant-query{margin:0}
+  #descendant-count{display:none}
+}
+
+/* Board controls and low-zoom overview */
+#viewport.hand,#viewport.hand *{cursor:grab}
+#viewport.panning,#viewport.panning *{cursor:grabbing}
+#fit-tree{display:grid;place-items:center;padding:0}
+#zoom-level{min-width:55px;padding:0 6px;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;border-radius:0}
+#board-options{width:min(420px,calc(100% - 20px))}
+#board-options .results>button,#board-options .results>div{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 1px;border-bottom:1px solid var(--line);text-align:left;min-height:44px}
+#board-options .results>button{color:var(--blue);font-weight:600}
+#board-options .results>button:hover{background:var(--wash)}
+#board-options button:disabled{opacity:.6;cursor:default}
+#board-options kbd{font:14px system-ui;min-width:28px;padding:2px 6px;text-align:center;background:#f6f8f5;border:1px solid var(--line);border-radius:6px;white-space:nowrap}
+#board-options label{display:block;margin:16px 0 6px}
+#board-options p{color:var(--muted);font-size:14px;line-height:1.5}
+#canvas.birdview .person>*{display:none}
+#canvas.birdview .person{cursor:zoom-in}
+#fit-hint{pointer-events:none;position:absolute;bottom:12px;left:50%;transform:translateX(-50%);font-size:13px;background:var(--paper);padding:8px 12px;border:1px solid var(--line);border-radius:20px;color:var(--deep);white-space:nowrap}
+#canvas.birdview .person{border:none;box-shadow:none;background:#8ea9a1}
+#canvas.birdview .maternal{background:#bf9375}
+#canvas.birdview .ancestor{background:#288372}
+#canvas.birdview .selected{background:#112f2c;outline:18px solid #da8829;z-index:1}
+#canvas.birdview .hit{pointer-events:none}
+#canvas.birdview .line{vector-effect:non-scaling-stroke;stroke-width:.65px;opacity:.52}
+#canvas.birdview :is(.parents,.grandparents,.ancestry) .line{stroke-width:1.4px;opacity:1}
+#canvas.birdview .clearance{display:none}
+@media(max-width:1100px){
+  .controls .lineage{display:none}
+  #details .lineage{display:flex;font-size:13px;margin-top:9px}
+}
+#map{container-type:inline-size}
+@container (max-width:500px){
+  .controls{padding-inline:6px;gap:5px}
+  .mode button{font-size:13px;padding-inline:7px}
+}
+@container (max-width:425px){
+  #fit-tree{display:none}
+}
+@container (max-width:368px){
+  #locate{position:absolute;right:10px;bottom:10px;z-index:1}
+  .controls{padding-inline:5px;gap:3px}
+  .mode button{padding-inline:5px}
+  #zoom-level{min-width:51px;padding:0 3px;font-size:13px}
+}

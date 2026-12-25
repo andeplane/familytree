@@ -1,0 +1,49 @@
+Hamar Arbeiderblad · 12. oktober 2012 · s. 52
+========================================
+
+Bare katalogopplysninger. Hele avissiden er tilgjengelig via bibliotekets lesetjeneste.
+Her finner du henvisningen til avissiden. Skanningen og avskriften er ikke gjengitt her.
+
+Nasjonalbiblioteket
+Katalogtittel   Hamar Arbeiderblad
+Utgitt  2012-10-12
+Utgave           87-238-1
+Omfang    56 sider i katalogen
+URN       URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20121012_87_238_1
+Tilgang    LIBRARY
+Rettigheter    copyrighted
+
+
+Kildehenvisning
+https://www.nb.no/items/b7ce583b508602e76bbf53d5b670ff73?page=51
+
+Katalogoppføring
+https://api.nb.no/catalog/v1/items/b7ce583b508602e76bbf53d5b670ff73
+
+REF-1101 · Katalogopplysninger hentet 2026-12-25
+
+English
+-------
+Hamar Arbeiderblad · 12 Oct 2012 · p. 52
+========================================
+
+Catalogue record only. The library restricts full access to its reading service.
+This record identifies the source. It contains no page image or transcription.
+
+National Library of Norway (Nasjonalbiblioteket)
+Catalogue title   Hamar Arbeiderblad
+Publication date  2012-10-12
+Edition           87-238-1
+Digital extent    56 pages in the catalogue record
+Library URN       URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20121012_87_238_1
+Library access    LIBRARY
+Library rights    copyrighted
+
+
+Original citation
+https://www.nb.no/items/b7ce583b508602e76bbf53d5b670ff73?page=51
+
+Catalogue record
+https://api.nb.no/catalog/v1/items/b7ce583b508602e76bbf53d5b670ff73
+
+REF-1101 · Catalogue information retrieved 2026-12-25
