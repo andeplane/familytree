@@ -219,7 +219,7 @@ for (const id of ids) {
     assert.ok(['home','birth','origin'].includes(e.type) && e.place);
     assert.ok(people[id].src.some(s => s[2] === e.key), 'Missing evidence for '+id);
     if (e.area) assert.ok(places.areas[e.area]?.length===2 && places.areas[e.area].every(Number.isFinite));
-    if (e.year) assert.ok(e.type==='home' && Number.isInteger(e.year));
+    if (e.year) assert.ok(['birth','home'].includes(e.type) && Number.isInteger(e.year));
   }
   for (const nb of [true,false]) assert.ok(placeLabel(r.locations[0],nb,true));
   assert.ok(visibleIn(r, Infinity));
@@ -236,4 +236,34 @@ assert.equal(locationAt(records[7],1958).area,'Værøy');
 assert.equal(locationAt(records[7],1963).area,'Larvik');
 assert.equal(locationAt(records[7],2006).area,'Tynset');
 assert.ok(!visibleIn(records[1],1801));
+for (const id of [3,10002]) {
+  assert.equal(locationAt(records[id],1963).area,'Oslo');
+  assert.ok(visibleIn(records[id],1963) && !visibleIn(records[id],1962));
+}
 console.log('Map and timeline passed');
+
+// The QR codes use the same book IDs and one-based page numbers as the reader.
+const library = JSON.parse(readFileSync(new URL('./books/data.json', import.meta.url),'utf8'));
+assert.deepEqual(Object.keys(library).sort(),['anne','brothers','charts','history']);
+for (const book of Object.values(library)) {
+  assert.ok(book.pages.length >= 22 && book.pages.length % 2 === 0);
+  for (const lang of ['nb','en']) {
+    const suffix = lang === 'nb' ? '.nb' : '';
+    for (const file of [book.file+suffix, 'books/'+book.file+suffix, 'books/'+book.file+'-cover'+suffix]) {
+      assert.equal(readFileSync(new URL('./'+file+'.pdf', import.meta.url)).subarray(0,5).toString(),'%PDF-');
+    }
+    for (const page of book.pages) {
+      assert.ok(page[lang] && Array.isArray(page[lang+'Text']));
+      const links = page[lang+'Links'];
+      assert.ok(links.length > 0);
+      if (page[lang+'Image']) assert.ok(readFileSync(new URL('./books/'+page[lang+'Image'], import.meta.url)).length);
+      for (const [label,path] of links) {
+        assert.ok(label && path && !path.includes('..') && !path.includes('://'));
+        const target = new URL('./'+path,import.meta.url);
+        if (target.pathname.endsWith('/')) target.pathname+='index.html';
+        assert.ok(readFileSync(target).length);
+      }
+    }
+  }
+}
+console.log('Book pages and downloads passed');

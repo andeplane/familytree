@@ -322,3 +322,5 @@ input,select{display:block;width:100%;background:white;border:1px solid #9eb2ab;
 @media(max-width:420px){.brand svg{display:none}}
 @media(max-width:374px){#atlas-link svg{display:none}header{gap:2px;padding-inline:6px}.brand{font-size:18px}#library{padding-inline:6px}}
 @media(max-width:339px){.brand{font-size:16px}#atlas-link{padding:0 3px}#library{font-size:14px}nav{gap:0}}
+
+.book-library{display:flex;align-items:center;color:var(--blue);min-height:44px;font-size:15px;font-weight:600;text-underline-offset:3px}

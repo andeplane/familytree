@@ -342,6 +342,10 @@ function profile(){
   if(count)html+='<button id="quick-generations">'+count+t(count===1?' ane':' aner',count===1?' ancestor':' ancestors')+'</button>';
   if(!count&&!siblings&&!book)html+='<button id="quick-read">'+t('Les om personen','Read profile')+' &rsaquo;</button>';
   html+='</div><div class="profile-body">';
+  if([1,2,3,10030].includes(active)){
+    const title=active===1?'history':active===3?'anne':'brothers';
+    html+='<a class="book-library" href="books/?lang='+t('nb','en')+'#'+title+'">'+t('Les på mobil · Kilder og trykkfiler','Read on mobile · Sources and print files')+' ›</a>';
+  }
   if(p.t)html+='<span class="badge">'+escapeHTML(translate(p.t==='Single-source lead'&&!nb()?'One source · unverified':p.t))+'</span>';
   if(removed(p.r)){
     const gap=generations(removed(p.r));

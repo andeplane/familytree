@@ -1,0 +1,173 @@
+:root {
+  --ink:#193534; --deep:#143f3d; --blue:#12615c; --muted:#465f59; --rust:#8b4425;
+  --paper:#fffef9; --line:#cbd8d2; --wash:#e5efe9;
+  color:var(--ink); background:#f5f6ef;
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body, h1, h2, p, ul, ol {margin:0}
+body {overflow-wrap:anywhere}
+ul, ol {padding:0; list-style:none}
+a {color:var(--blue); text-underline-offset:3px}
+button, input {font:inherit; color:inherit; border-radius:8px; background:white; border:1px solid #94afa4}
+button, a {touch-action:manipulation; cursor:pointer}
+button, a, input {min-height:44px; min-width:44px}
+button {padding:0 12px}
+:focus-visible {outline:3px solid #c97922; outline-offset:1px}
+h1:focus {outline:none}
+a:hover {text-decoration-thickness:2px}
+.wrap {
+  max-width:1176px; margin-inline:auto;
+  padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right));
+}
+header {background:var(--deep); color:white; padding-top:env(safe-area-inset-top)}
+header nav, header a, .back, .actions, .print, .pager, .pager a, .jump, .jump label, .page-tools {
+  display:flex; align-items:center; gap:10px;
+}
+header nav {padding-block:7px; font-size:14px}
+header a {color:inherit; text-decoration:none}
+header a:hover, .back:hover {text-decoration:underline}
+.brand {margin-right:auto; font:clamp(18px,4.5vw,25px) Georgia,serif; gap:7px}
+.brand svg {color:#e2c891; width:26px}
+.brand i {color:#d6e7df}
+#language {background:none; border-color:#ffffff64; padding:0 9px}
+#language span {display:none}
+h1, h2 {font:normal clamp(32px,5vw,49px)/1.12 Georgia,serif; letter-spacing:-.024em; text-wrap:balance}
+h2 {font-size:clamp(24px,3.2vw,31px)}
+main {padding-block:clamp(22px,4vw,48px)}
+.lede {max-width:66ch; margin:10px 0 24px; color:var(--muted)}
+.shelf, .overview, .reader {display:grid; gap:20px}
+.shelf {grid-template-columns:minmax(0,1fr)}
+.jacket, .reading, .contents {
+  border:1px solid var(--line); border-radius:14px; background:var(--paper);
+  box-shadow:0 3px 10px #19353406; min-width:0;
+}
+.jacket {
+  display:grid; position:relative; grid-template-columns:34% minmax(0,1fr); grid-template-rows:1fr auto auto;
+  gap:16px; padding:16px 16px 5px; align-items:start;
+}
+.cover {
+  position:relative; aspect-ratio:8.5/11; width:100%; border-radius:2px 5px 5px 2px;
+  background:var(--deep); overflow:hidden; box-shadow:1px 2px 4px #18352630,3px 7px 13px #1835261c;
+}
+.cover img {display:block; width:100%; height:100%; object-fit:cover}
+.cover::after {
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(90deg,#0003,transparent 2.5%,#fff2 4%,#0002 5%,transparent 7%);
+  box-shadow:inset 0 0 0 1px #19353418;
+}
+.eyebrow {display:block; font:700 12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; text-transform:uppercase; letter-spacing:.085em; color:var(--rust)}
+.summary h2, .summary h1 {font-size:clamp(22px,4.8vw,30px); margin-top:5px}
+.summary h2 a {color:inherit; text-decoration:none}
+.summary h2 a::after {content:""; position:absolute; inset:0; border-radius:14px}
+.summary h2 a:hover {color:var(--blue); text-decoration:underline; text-decoration-thickness:1px}
+.summary p {font-size:15px; color:var(--muted); margin-top:9px}
+.actions, .print {position:relative; grid-column:1/-1; gap:16px; flex-wrap:wrap; font-size:15px}
+.actions a, .print a, .pdf {display:inline-flex; align-items:center; justify-content:center}
+.primary, .jump button {background:var(--deep); color:white; text-decoration:none; border:0; font-weight:600}
+.primary {border-radius:9px; padding:0 16px; gap:13px}
+.primary:hover, .jump button:hover {background:var(--blue)}
+.primary::after, .prev::before, .next::after, .links a::after, .contents a::after {
+  content:""; flex:none; width:7px; height:7px; border:solid currentColor; border-width:2px 2px 0 0; transform:rotate(45deg);
+}
+.print {border-top:1px solid var(--line); color:var(--muted); gap:14px; font-size:14px}
+.print span {margin-right:auto}
+.print a::before {content:"↓"; margin-right:4px; text-decoration:none}
+.overview, .reader {grid-template-columns:minmax(0,1fr)}
+.book > .jump {margin-top:16px; justify-content:center}
+.jump, .jump label {gap:8px; flex-wrap:wrap; font-size:15px}
+.jump input {font-size:16px; width:58px; padding:4px; text-align:center; appearance:textfield; -moz-appearance:textfield}
+.jump input::-webkit-inner-spin-button, .jump input::-webkit-outer-spin-button {-webkit-appearance:none; margin:0}
+.contents {align-self:start; position:relative; padding:12px 16px}
+.contents h2 {margin:4px 0 14px}
+.contents li, .links li {border-top:1px solid #dbe4dd}
+.contents a, .links a {
+  display:flex; min-height:50px; padding:10px 4px; gap:14px; align-items:center; line-height:1.35; text-decoration:none;
+}
+.contents a {color:var(--ink)}
+.folio {color:var(--rust); font-variant-numeric:tabular-nums; font-size:14px; flex:none; white-space:nowrap}
+.contents .folio {min-width:2ch; text-align:right}
+.contents a::after, .links a::after {margin-left:auto; color:#648c81; border-width:1.5px 1.5px 0 0; margin-right:5px}
+.contents a:hover, .contents a[aria-current], .links a:hover, .pager a:hover {background:var(--wash)}
+.contents a[aria-current] {font-weight:600; color:var(--blue)}
+.reader .contents {display:none}
+main:has(.reader) {padding-top:10px}
+.back {text-decoration:none; font-weight:600; justify-content:space-between; margin-bottom:8px; line-height:1.25}
+.back span {font-weight:400; font-size:14px; text-decoration:underline}
+.reading {padding:0 clamp(16px,4vw,36px)}
+.page-tools {justify-content:space-between; border-bottom:1px solid var(--line); padding:12px 0; gap:4px 12px; font-size:15px; flex-wrap:wrap}
+.reading h1 {font-size:clamp(28px,4vw,40px); margin:22px 0; text-wrap:pretty}
+.reading .eyebrow {margin:24px 0 8px}
+.links a {scroll-margin-bottom:80px}
+.links a:hover {text-decoration:underline}
+.prose {font:normal clamp(18px,2.3vw,20px)/1.6 Georgia,serif; margin:0 0 1em; white-space:pre-line}
+.hint {color:var(--muted); margin-block:16px}
+.pager {
+  position:sticky; bottom:0; border-top:1px solid var(--line); background:var(--paper);
+  padding:8px 0 max(8px, env(safe-area-inset-bottom)); gap:5px; justify-content:space-between; font-size:15px;
+}
+.pager a {text-decoration:none; font-weight:600; border-radius:7px; padding-inline:6px}
+.prev::before {transform:rotate(-135deg)}
+.pager > span:not(.folio) {visibility:hidden}
+.page > .print {border:0; margin:8px 0}
+footer {padding-bottom:calc(44px + env(safe-area-inset-bottom)); font-size:15px; color:var(--muted)}
+footer h2 {border-top:1px solid var(--line); padding-top:22px; color:var(--ink); font-size:24px}
+footer p {max-width:85ch; margin-top:8px}
+@media (max-width:379px) {
+  .brand i {display:none}
+  .jacket {gap:12px; padding-inline:12px}
+  .actions {font-size:14px; gap:12px}
+  .primary {padding-inline:12px}
+  .print {gap:10px}
+  .page-tools, .page-tools label {font-size:14px; gap:5px}
+  .jump input {width:44px}
+  .page-tools .jump {gap:5px}
+}
+@media (min-width:480px) {
+  .jacket {gap:18px 24px; padding:24px 24px 8px; grid-template-columns:35% minmax(0,1fr)}
+  .cover {grid-row:1/3; align-self:center}
+  .actions {grid-column:2}
+  .contents {padding:20px 24px}
+}
+@media (min-width:700px) {
+  header nav {padding-block:12px; gap:25px; font-size:16px}
+  .brand svg {width:34px}
+  .brand {gap:11px}
+  #language span {display:inline}
+  #language b {display:none}
+  #language {padding-inline:14px}
+  .lede {font-size:18px; margin-bottom:32px}
+  .overview {grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .reader {grid-template-columns:minmax(0,1fr) minmax(250px,32%)}
+  .reader .contents {display:block; position:sticky; top:16px; max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); overflow:auto; margin-top:52px}
+  .reader .contents a {font-size:15px; scroll-margin-top:60px}
+  .reader .contents h2 {position:sticky; top:0; z-index:1; padding:14px 0; margin:0; background:var(--paper); font-size:24px}
+  .reader .contents {padding-top:0}
+  .book {align-self:start; position:sticky; top:16px}
+  main:has(.reader) {padding-top:20px}
+}
+@media (min-width:700px) and (max-width:999px) {
+  .shelf, .library {max-width:720px; margin-inline:auto}
+  .overview .jacket {gap:16px; padding:16px 16px 5px}
+  .overview .cover {grid-row:auto}
+  .overview .actions {grid-column:1/-1}
+  .contents {padding:14px}
+}
+@media (min-width:1000px) {
+  .shelf {grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px}
+  .summary p {font-size:16px}
+  .reader {gap:32px}
+  .overview {gap:32px}
+}
+@media (max-height:560px) {
+  .book {position:static}
+  .pager {position:static}
+}
+
+.page-scan {margin:0 0 20px; border-block:1px solid var(--line)}
+.page-scan summary {cursor:pointer; padding:12px 0; color:var(--blue); font-weight:600}
+.facsimile {display:block; margin-bottom:18px; cursor:zoom-in}
+.facsimile img {width:100%; height:auto; display:block; border:1px solid var(--line)}
+.reading .subhead {font-size:24px; margin:1.35em 0 .45em; color:var(--rust)}

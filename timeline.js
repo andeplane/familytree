@@ -3,7 +3,7 @@
 export function record(id,p,locations=[]){
   const dated=locations.filter(l=>l.type==='home'&&l.year).sort((a,b)=>a.year-b.year);
   const dates=[...p.y.matchAll(/\b\d{4}\b/g)].map(m=>+m[0]);
-  const years=dates.concat(dated.map(l=>l.year));
+  const years=dates.concat(locations.filter(l=>l.year).map(l=>l.year));
   return {id,p,locations,dated,first:Math.min(...years),last:Math.max(...years)};
 }
 export function locationAt(r,year){

@@ -28,13 +28,28 @@ The [map](https://andeplane.github.io/familytree/map.html?year=1801&lang=en) cou
 - **Read a family line.** Hover over a connecting line to see the parents or partners and their children. Click or tap the line to keep the family panel open. Select the same line again or close the panel to return to the profile.
 - **Focus or clear.** Choose **Ancestors** to isolate the selected person and their ancestors, or **Everyone** to restore the other branches. On a phone, tap **Profile** or swipe up on the name. Swipe down from the handle to return to the tree. The bottom panel has shortcuts to ancestors, siblings and available books. Choose **Clear**, select the same card again or tap empty space to deselect. `Esc` closes an open panel or dialogue first, then clears the selection.
 
+## Familiebøker på papir og mobil
+
+[Åpne familiebiblioteket](https://andeplane.github.io/familytree/books/?lang=nb). Velg en bok og slå opp siden i innholdslisten. Les teksten direkte på telefonen eller åpne hele siden. Trykk på en kilde for å se dokumentet.
+
+Hent **Innmat** og **Omslag** fra samme bok og språk. Velg myk perm, hvitt papir og fargetrykk i premiumkvalitet. Innmaten måler 21,59 × 27,94 cm (8,5 × 11 tommer) uten utfallende trykk. Omslaget inkluderer 3,175 mm utfallende trykk, og ryggen er tilpasset sidetallet. Avklar papir og ryggbredde med trykkeriet og kontroller et prøveeksemplar før du bestiller flere. Materialet er samlet til privat familiebruk. Enkelte avissider har vilkår som begrenser videre bruk. Rettigheter må avklares før salg.
+
+| Bok | Skjermutgave | Innmat med tittelside og innholdsliste | Omslag |
+| --- | ---: | --- | --- |
+| [Til Anne Nytrøen](https://andeplane.github.io/familytree/books/?lang=nb#anne) | 60 | [62 sider](books/anne-nytroen.nb.pdf) | [Omslag](books/anne-nytroen-cover.nb.pdf) |
+| [Jan Jakob og Lasse](https://andeplane.github.io/familytree/books/?lang=nb#brothers) | 28 | [30 sider](books/jan-jakob-lars-anders.nb.pdf) | [Omslag](books/jan-jakob-lars-anders-cover.nb.pdf) |
+| [Familiehistorien](https://andeplane.github.io/familytree/books/?lang=nb#history) | 46 | [48 sider](books/history.nb.pdf) | [Omslag](books/history-cover.nb.pdf) |
+| [Slektstavlene](https://andeplane.github.io/familytree/books/?lang=nb#charts) | 24 | [26 sider](books/charts.nb.pdf) | [Omslag](books/charts-cover.nb.pdf) |
+
 ## Family histories and downloads
+
+The [family library](https://andeplane.github.io/familytree/books/?lang=en) also offers English print interiors and matching wraparound covers. The first two unnumbered pages in each print edition are the title and contents. The page codes match the numbered screen edition. The mobile reading text accompanies the image of the full page. For columns, diagrams, full captions and handwriting, open the page image or the PDF.
 
 Open **Archive** in the tree for the edition in your selected language. Anne’s profile links to her family history. Jan Jakob and Lars Anders (Lasse) share a history linked from both profiles.
 
 | Publication | Norsk bokmål | English |
 | --- | --- | --- |
-| Illustrated family history · 30 pages | [PDF](history.nb.pdf) | [PDF](history.pdf) |
+| Illustrated family history · 46 pages | [PDF](history.nb.pdf) | [PDF](history.pdf) |
 | [Anne Nytrøen](https://andeplane.github.io/familytree/#3) · Nytrøen and Christensen | [PDF](anne-nytroen.nb.pdf) | [PDF](anne-nytroen.pdf) |
 | [Jan Jakob](https://andeplane.github.io/familytree/#2) and [Lars Anders Hafreager](https://andeplane.github.io/familytree/#10030) · Hafreager and Fehn | [PDF](jan-jakob-lars-anders.nb.pdf) | [PDF](jan-jakob-lars-anders.pdf) |
 | Printable ancestor charts and cousin branches | [PDF](charts.nb.pdf) | [PDF](charts.pdf) |

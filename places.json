@@ -5403,6 +5403,24 @@
         "key": "ref-666",
         "area": "Åmot"
       }
+    ],
+    "3": [
+      {
+        "type": "birth",
+        "place": "Rikshospitalet, Oslo",
+        "year": 1963,
+        "key": "ref-503",
+        "area": "Oslo"
+      }
+    ],
+    "10002": [
+      {
+        "type": "birth",
+        "place": "Rikshospitalet, Oslo",
+        "year": 1963,
+        "key": "ref-503",
+        "area": "Oslo"
+      }
     ]
   }
 }

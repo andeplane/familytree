@@ -49,7 +49,9 @@
       "history.nb.pdf",
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-002",
     "kind": "text",
@@ -1043,7 +1045,9 @@
       "history.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-035",
     "kind": "scan",
@@ -1070,7 +1074,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-036",
     "kind": "scan",
@@ -1877,7 +1883,9 @@
       "history.nb.pdf",
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-068",
     "kind": "text",
@@ -1902,7 +1910,9 @@
       "history.nb.pdf",
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-069",
     "kind": "text",
@@ -2478,7 +2488,9 @@
       "history.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-093",
     "kind": "document",
@@ -2807,7 +2819,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-097",
     "kind": "text",
@@ -2951,7 +2965,13 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-103",
     "kind": "text",
@@ -2998,7 +3018,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-105",
     "kind": "text",
@@ -3026,7 +3048,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-106",
     "kind": "text",
@@ -3051,7 +3075,9 @@
       "history.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-107",
     "kind": "text",
@@ -3353,7 +3379,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-118",
     "kind": "text",
@@ -3376,7 +3404,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-119",
     "kind": "text",
@@ -3531,7 +3561,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-125",
     "kind": "text",
@@ -3585,7 +3617,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-127",
     "kind": "text",
@@ -3681,7 +3715,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-131",
     "kind": "text",
@@ -3763,7 +3799,9 @@
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
       "family.nb.ged",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-134",
     "kind": "text",
@@ -3847,7 +3885,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-137",
     "kind": "text",
@@ -4417,7 +4457,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-157",
     "kind": "text",
@@ -4706,7 +4748,9 @@
       "family.nb.csv",
       "family.nb.ged",
       "records/guide.nb.txt",
-      "SOURCES.nb.md"
+      "SOURCES.nb.md",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-167",
     "kind": "text",
@@ -4802,7 +4846,9 @@
       "family.nb.csv",
       "family.nb.ged",
       "records/guide.nb.txt",
-      "SOURCES.nb.md"
+      "SOURCES.nb.md",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-170",
     "kind": "text",
@@ -4833,7 +4879,9 @@
       "history.nb.pdf",
       "family.nb.csv",
       "family.nb.ged",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-171",
     "kind": "text",
@@ -5005,7 +5053,9 @@
       "history.nb.pdf",
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-178",
     "kind": "scan",
@@ -5257,7 +5307,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-187",
     "kind": "scan",
@@ -5278,7 +5330,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-188",
     "kind": "scan",
@@ -5299,7 +5353,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-189",
     "kind": "scan",
@@ -5320,7 +5376,13 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-190",
     "kind": "scan",
@@ -5341,7 +5403,13 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-191",
     "kind": "scan",
@@ -5383,7 +5451,13 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-193",
     "kind": "scan",
@@ -5488,7 +5562,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-198",
     "kind": "scan",
@@ -5567,7 +5643,13 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-201",
     "kind": "scan",
@@ -5588,7 +5670,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-202",
     "kind": "scan",
@@ -5609,7 +5693,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-203",
     "kind": "scan",
@@ -5630,7 +5716,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-204",
     "kind": "scan",
@@ -5651,7 +5739,13 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-205",
     "kind": "scan",
@@ -5693,7 +5787,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-207",
     "kind": "scan",
@@ -5714,7 +5810,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-208",
     "kind": "scan",
@@ -5798,7 +5896,13 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-212",
     "kind": "scan",
@@ -5819,7 +5923,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-213",
     "kind": "scan",
@@ -5840,7 +5946,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-214",
     "kind": "scan",
@@ -5924,7 +6032,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-218",
     "kind": "scan",
@@ -5987,7 +6097,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-221",
     "kind": "scan",
@@ -6029,7 +6141,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-223",
     "kind": "scan",
@@ -6071,7 +6185,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-225",
     "kind": "scan",
@@ -6113,7 +6229,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-227",
     "kind": "scan",
@@ -6134,7 +6252,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "history.nb.pdf",
+      "history.pdf"
     ],
     "key": "ref-228",
     "kind": "scan",
@@ -6218,7 +6338,13 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-232",
     "kind": "scan",
@@ -6260,7 +6386,9 @@
     "sources": [
       "Gallery",
       "Record guide",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-234",
     "kind": "scan",
@@ -6326,7 +6454,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-237",
     "kind": "text",
@@ -8750,7 +8880,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-329",
     "kind": "text",
@@ -9272,7 +9404,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-350",
     "kind": "text",
@@ -9297,7 +9431,9 @@
       "history.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-351",
     "kind": "text",
@@ -9320,7 +9456,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-352",
     "kind": "text",
@@ -9343,7 +9481,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-353",
     "kind": "text",
@@ -9372,7 +9512,9 @@
       "history.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-354",
     "kind": "text",
@@ -9403,7 +9545,9 @@
       "family.csv",
       "family.nb.csv",
       "family.nb.ged",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-355",
     "kind": "text",
@@ -9536,7 +9680,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-360",
     "kind": "text",
@@ -9561,7 +9707,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-361",
     "kind": "text",
@@ -9641,7 +9789,9 @@
       "family.csv",
       "family.nb.csv",
       "family.nb.ged",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-364",
     "kind": "text",
@@ -9723,7 +9873,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-367",
     "kind": "text",
@@ -9806,7 +9958,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-370",
     "kind": "text",
@@ -10113,7 +10267,9 @@
       "family.csv",
       "family.nb.csv",
       "family.nb.ged",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-380",
     "kind": "text",
@@ -10415,7 +10571,9 @@
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
       "family.nb.ged",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-390",
     "kind": "text",
@@ -10460,7 +10618,9 @@
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
       "family.nb.ged",
-      "records/guide.nb.txt"
+      "records/guide.nb.txt",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-391",
     "kind": "text",
@@ -11897,7 +12057,11 @@
       "history.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-445",
     "kind": "text",
@@ -11929,7 +12093,11 @@
       "history.nb.pdf",
       "family.nb.csv",
       "family.nb.ged",
-      "SOURCES.nb.md"
+      "SOURCES.nb.md",
+      "jan-jakob-lars-anders.nb.pdf",
+      "jan-jakob-lars-anders.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-446",
     "kind": "text",
@@ -12196,7 +12364,9 @@
       "anne-nytroen.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-456",
     "kind": "scan",
@@ -12224,7 +12394,9 @@
       "anne-nytroen.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-457",
     "kind": "scan",
@@ -12252,7 +12424,9 @@
       "anne-nytroen.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-458",
     "kind": "scan",
@@ -12420,7 +12594,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-464",
     "kind": "scan",
@@ -13175,7 +13351,9 @@
       "history.nb.pdf",
       "family.nb.csv",
       "family.nb.ged",
-      "SOURCES.nb.md"
+      "SOURCES.nb.md",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-490",
     "kind": "scan",
@@ -13248,7 +13426,9 @@
       "family.ged",
       "family.csv",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "anne-nytroen.nb.pdf",
+      "anne-nytroen.pdf"
     ],
     "key": "ref-493",
     "kind": "scan",
@@ -13353,7 +13533,9 @@
       "anne-nytroen.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-497",
     "kind": "scan",
@@ -13381,7 +13563,9 @@
       "anne-nytroen.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-498",
     "kind": "scan",
@@ -13521,7 +13705,9 @@
       "anne-nytroen.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-503",
     "kind": "scan",
@@ -13603,7 +13789,9 @@
       "anne-nytroen.pdf",
       "history.nb.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-506",
     "kind": "scan",
@@ -14089,7 +14277,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-523",
     "kind": "scan",
@@ -14225,7 +14415,9 @@
       "history.pdf",
       "history.nb.pdf",
       "jan-jakob-lars-anders.nb.pdf",
-      "jan-jakob-lars-anders.pdf"
+      "jan-jakob-lars-anders.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-528",
     "kind": "scan",
@@ -14256,7 +14448,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-529",
     "kind": "scan",
@@ -14312,7 +14506,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-531",
     "kind": "scan",
@@ -14361,7 +14557,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-533",
     "kind": "scan",
@@ -14436,7 +14634,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-536",
     "kind": "scan",
@@ -14464,7 +14664,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-537",
     "kind": "scan",
@@ -14606,7 +14808,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-542",
     "kind": "scan",
@@ -14729,7 +14933,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-547",
     "kind": "scan",
@@ -14750,7 +14956,9 @@
       "history.pdf",
       "history.nb.pdf",
       "jan-jakob-lars-anders.nb.pdf",
-      "jan-jakob-lars-anders.pdf"
+      "jan-jakob-lars-anders.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-548",
     "kind": "scan",
@@ -14799,7 +15007,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-550",
     "kind": "scan",
@@ -15407,7 +15617,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-573",
     "kind": "scan",
@@ -15620,7 +15832,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-581",
     "kind": "scan",
@@ -15641,7 +15855,9 @@
       "history.pdf",
       "history.nb.pdf",
       "jan-jakob-lars-anders.nb.pdf",
-      "jan-jakob-lars-anders.pdf"
+      "jan-jakob-lars-anders.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-582",
     "kind": "scan",
@@ -15893,7 +16109,11 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "scan",
     "path": "references/da/fs10761816210187.jpg",
@@ -15918,7 +16138,11 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "scan",
     "path": "references/da/fs10761816210249.jpg",
@@ -16123,7 +16347,9 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "document",
     "path": "references/other/hbr.pdf",
@@ -16181,7 +16407,11 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "family.nb.csv",
-      "family.nb.ged"
+      "family.nb.ged",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "text",
     "path": "references/da/bf01073839002530.html",
@@ -17955,7 +18185,11 @@
     "images": [],
     "sources": [
       "jan-jakob-lars-anders.nb.pdf",
-      "jan-jakob-lars-anders.pdf"
+      "jan-jakob-lars-anders.pdf",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "scan",
     "path": "records/images/03-Fen-Sigrid-census.jpg",
@@ -17980,7 +18214,11 @@
       "family.csv",
       "family.nb.csv",
       "family.ged",
-      "family.nb.ged"
+      "family.nb.ged",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "scan",
     "path": "references/da/kb20051004020636.jpg",
@@ -18005,7 +18243,11 @@
       "family.csv",
       "family.nb.csv",
       "family.ged",
-      "family.nb.ged"
+      "family.nb.ged",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "text",
     "path": "references/da/pg00000007756903.html",
@@ -18030,7 +18272,11 @@
       "family.csv",
       "family.nb.csv",
       "family.ged",
-      "family.nb.ged"
+      "family.nb.ged",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "kind": "text",
     "path": "references/da/pf01036524001141.html",
@@ -18108,7 +18354,11 @@
       "family.csv",
       "family.nb.csv",
       "family.ged",
-      "family.nb.ged"
+      "family.nb.ged",
+      "history.nb.pdf",
+      "history.pdf",
+      "charts.nb.pdf",
+      "charts.pdf"
     ],
     "key": "ref-679",
     "kind": "scan",
