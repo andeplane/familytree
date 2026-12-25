@@ -16,7 +16,11 @@ Trykk på et navn. I panelet nederst kan du åpne søskenlisten, se anene eller 
 
 Åpne [kartet i 1801](https://andeplane.github.io/familytree/map.html?year=1801&lang=nb), velg **Spill av** eller dra årstallet frem og tilbake. Trykk på en sirkel for å se personene der. Zoom inn med to fingre for å skille steder som ligger tett. Under **Alle år** finner du også dem som mangler årstall. **Uten punkt** viser dem som ikke kan plasseres på kartet for det valgte året.
 
+[Se 1963](https://andeplane.github.io/familytree/map.html?year=1963&lang=nb). Buen følger Karl og Bodil fra oppføringen på Værøy i 1958 til Larvik i 1963. Selve flytteåret og reiseruten er ukjent. Det grønne plusstegnet viser at Anne og Odd kommer med på kartet for første gang. Trykk på oppsummeringen under kartet for å se kildene, spille året om igjen eller følge én person med **Vis på kartet**. **Neste stedsskifte** hopper til neste år med et nytt registrert sted. Ved 5× og 10× eller redusert bevegelse vises markørene uten animasjon.
+
 The [map](https://andeplane.github.io/familytree/map.html?year=1801&lang=en) counts each person once. The time window uses the first and last years in the profile and dated residence evidence. A single date counts for that year alone. The map uses the latest recorded home up to that year, then birthplace or stated origin. A marker represents an approximate area. Read the date and the linked source before inferring a move or continuous residence.
+
+[Watch 1963](https://andeplane.github.io/familytree/map.html?year=1963&lang=en). The arc links Karl and Bodil’s records on Værøy in 1958 and in Larvik in 1963. The actual moving date and route are unknown. The green plus shows Anne and Odd appearing on the map for the first time. Select the summary below the map for sources, replay or **Show on map** to follow one person. **Next place change** jumps to the next year with a change. Markers stay still at 5× and 10× or when reduced motion is enabled.
 
 [places.json](places.json) links each event to its profile and reference key. Both area centres and [the local coastline](norway.json) use ETRS89 / UTM zone 33N in kilometres with an offset of +140 km east and a vertical axis of 8000 km minus northing. Modern boundaries, coastline and lakes are simplified from Natural Earth 1:10m, public domain.
 

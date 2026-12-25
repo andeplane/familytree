@@ -1,5 +1,6 @@
 import {placeLabel,copyLink} from './places.js';
-import {record,locationAt,visibleIn} from './timeline.js';
+import {record,locationAt,visibleIn,changesAt} from './timeline.js?v=2';
+import {startMotion,paintMotion} from './atlas-motion.js';
 import {fitDialogs} from './mobile.js';
 const $=id=>document.getElementById(id);
 const nb=()=>document.documentElement.lang==='nb';
@@ -13,6 +14,8 @@ const firstChoice=location.hash.slice(1);
 let chosen,db,records,places,outline,translation;
 let year=1801,first,last,all=false,timer=null,speed=1,selection=null,others=false;
 let matches=[],unplaced=[],groups=[],frame=0,width=0,height=0,scale=1,base=1,tx=0,ty=0;
+let changes=changesAt([],Infinity),moveYears=[],skipYear;
+let spotlight=null,framed=false;
 const mobile=()=>getComputedStyle($('toggle')).display!=='none';
 function openList(value){
   $('panel').classList.toggle('open',value&&mobile());
@@ -31,39 +34,153 @@ function setPlayback(){
   $('symbol').setAttribute('d',timer?'M5 4h5v16H5zm9 0h5v16h-5Z':'M6 3l14 9L6 21Z');
 }
 function pause(){
-  if(timer){clearInterval(timer);timer=null;updateURL()}
+  if(timer){clearTimeout(timer);timer=null;updateURL()}
   setPlayback();
+}
+function advance(){
+  // Leave time to follow the people across the map at normal speed.
+  const delay=changes.moves.length?2850:changes.arrivals.length?1250:matches.length?720:230;
+  timer=setTimeout(()=>{
+    year++;
+    startMotion(speed);
+    render();
+    if(year>=last)pause();
+    else advance();
+  },delay/speed);
 }
 function play(){
   if(timer){pause();return}
   openList(false);
+  resetFocus();
   if(year===last)year=first;
   all=false;
-  resetFilter();
+  selection=null;others=false;
+  startMotion(speed);
   render();
-  timer=setInterval(()=>{
-    year++;
-    if(year>=last){year=last;pause()}
-    render();
-  },720/speed);
+  advance();
   setPlayback();
 }
 function changeYear(value,overview=false){
   pause();
+  resetFocus();
   all=overview;
   year=Math.max(first,Math.min(last,+value));
   selection=null;
+  startMotion(1);
   render();updateURL();
 }
 function resetFilter(){
   selection=null;others=false;$('query').value='';
+}
+function project(area){
+  const [x,y]=places.areas[area];
+  return [x*scale+tx,y*scale+ty];
+}
+function routeLength({from,to}){
+  const [x,y]=places.areas[from.area],[u,v]=places.areas[to.area];
+  return Math.hypot(x-u,y-v);
+}
+// Only a deliberate jump or an individual replay adjusts the camera.
+// Continuous playback, the year slider and annual steps never pan the map.
+function resetFocus(){
+  spotlight=null;
+  if(framed)fit();
+  framed=false;
+}
+function frameEvent({from,to}){
+  const [x,y]=places.areas[from?.area||to.area],[u,v]=places.areas[to.area];
+  const w=width-2*Math.min(width*.24,87),h=height-2*Math.min(height*.24,90);
+  scale=Math.max(base,Math.min(54*base,w/(Math.abs(x-u)||1),h/(Math.abs(y-v)||1),from?Infinity:5));
+  tx=width/2-(x+u)*scale/2;ty=height/2-(y+v)*scale/2;
+  framed=true;
+  schedule();
+}
+function jump(){
+  changeYear(skipYear);
+  const m=changes.moves[0];
+  if(!m)return;
+  const outside=([x,y])=>x<25||y<30||x>width-25||y>height-30;
+  if(routeLength(m)*scale<95||outside(project(m.from.area))||outside(project(m.to.area)))frameEvent(m);
+}
+function effects(){
+  if(!spotlight)return changes;
+  return {moves:changes.moves.filter(m=>m.r===spotlight),arrivals:changes.arrivals.filter(m=>m.r===spotlight)};
+}
+function activity(){
+  const {moves,arrivals}=effects();
+  const n=arrivals.length;
+  const newPeople=n+t(n===1?' ny på kartet':' nye på kartet',' new on the map');
+  const story=$('story');
+  story.classList.toggle('moving',!!moves.length);
+  if(moves.length){
+    const {from,to}=moves[0];
+    const same=moves.every(m=>m.from.area===from.area&&m.to.area===to.area);
+    const who=moves.length===1?moves[0].r.p.n:same&&moves.length===2?moves.map(m=>m.r.p.n.split(' ')[0]).join(t(' og ',' and ')):
+      moves.length+t(' stedsskifter',' place changes');
+    $('headline').textContent=who+(n?' · '+n+t(n===1?' ny':' nye',' new'):'');
+    const date=y=>same&&y?'<time> '+y+'</time>':'';
+    $('detail').innerHTML=esc(from.area)+date(from.year)+' → '+esc(to.area)+date(year);
+    $('detail').classList.toggle('long',from.area.length+to.area.length>12);
+  }else if(n){
+    $('headline').textContent=n===1?arrivals[0].r.p.n:newPeople;
+    const areas=[...new Set(arrivals.map(a=>a.to.area))];
+    $('detail').textContent=n===1?newPeople+' · '+areas[0]:areas.length<=2?areas.join(t(' og ',' and ')):
+      areas.length+t(' steder · Se navn',' places · See names');
+  }
+  story.hidden=!moves.length&&!n;
+  // Selecting the next year with a route should keep an active name filter.
+  const candidates=moveYears.filter(m=>m.records.some(r=>r.inFilter));
+  const next=candidates.find(m=>m.year>year);
+  skipYear=(next||candidates[0])?.year;
+  $('skip').hidden=!skipYear||skipYear===year;
+  $('skip-label').textContent=next?t('Neste stedsskifte','Next place change'):t('Første stedsskifte','First place change');
+  $('skip-year').textContent=skipYear||'';
+  $('activity').hidden=all||story.hidden&&$('skip').hidden;
+  $('view').classList.toggle('overview',$('activity').hidden);
+}
+function showChanges(){
+  pause();
+  $('change-year').textContent=t('På kartet i ','On the map in ')+year;
+  const {moves,arrivals}=changes;
+  function evidence(r,event){
+    const item=r.p.src.find(s=>s[2]===event.key);
+    const label=esc(placeLabel(event,nb()));
+    return item?'<a target="_blank" rel="noopener" href="'+esc(copyLink(item[1],nb()))+'">'+label+
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>':label;
+  }
+  function entries(events){
+    return events.map(({r,from,to})=>'<div class="event"><a href="'+linkTo(r.id)+'">'+esc(r.p.n)+' ›</a>'+
+      '<button data-person="'+r.id+'" aria-label="'+t('Vis på kartet','Show on map')+' · '+esc(r.p.n)+'">'+
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>'+
+      t('Vis på kartet','Show on map')+'</button><div>'+(from?evidence(r,from):'')+evidence(r,to)+'</div></div>').join('');
+  }
+  let text='';
+  if(moves.length)text+='<h3>'+t('Nytt sted i kildene','New recorded place')+'</h3><p>'+
+    t('Buen knytter sammen to oppføringer. Selve flyttingen kan ha skjedd tidligere, og reiseruten er ukjent.',
+      'The arc links two records. The move may have happened earlier and the route is unknown.')+'</p>'+entries(moves);
+  if(arrivals.length)text+='<h3>'+t('Nye på kartet','New on the map')+'</h3><p>'+
+    t('Første år vi kan plassere personen på kartet. Det kan være senere enn fødselsåret.',
+      'The first year we can place someone on the map. This can be later than their birth year.')+'</p>'+entries(arrivals);
+  $('events').innerHTML=text;
+  for(const btn of $('events').querySelectorAll('[data-person]')){
+    btn.onclick=()=>{
+      const event=[...moves,...arrivals].find(e=>e.r.id===btn.dataset.person);
+      $('changes').close();
+      spotlight=event.r;
+      selection=null;others=false;
+      frameEvent(event);startMotion(1);render();
+    };
+  }
+  $('changes').showModal();
+  $('changes').scrollTop=0;
 }
 function panel(keepPosition=false){
   const title=selection?selection[0]+(selection.length>1?' +'+(selection.length-1)+t(' steder',' more places'):''):t('Hele Norge','All Norway');
   const displayed=selection?matches.filter(r=>selection.includes(r.loc.area)):matches;
   const list=others?unplaced:displayed;
   const date=all?t('Alle år','All years'):String(year);
-  $('mobile-label').textContent=(selection?title+' · ':'')+total(list.length)+
+  const query=$('query').value.trim();
+  $('mobile-label').textContent=(query?'«'+query+'» · ':selection?title+' · ':'')+total(list.length)+
     (others?t(' uten punkt',' without a location'):t(' på kartet',' mapped'))+'  ·  '+t('Vis liste','View list');
   if($('panel').classList.contains('open'))$('mobile-label').textContent=t('Tilbake til kartet','Back to the map');
   $('strap').textContent=date+'  /  '+t('Slektssteder','Family places');
@@ -78,12 +195,15 @@ function panel(keepPosition=false){
   if(!$('panel').classList.contains('open')&&mobile())return;
   const prev=$('rows').scrollTop;
   let text=selection?'<button class="reset" id="see-all">← '+t('Hele Norge','All Norway')+'</button>':'';
-  const sorted=[...list].sort((a,b)=>(b.id===chosen)-(a.id===chosen)||
+  const moves=new Set(changes.moves.map(m=>m.r)),arrivals=new Set(changes.arrivals.map(m=>m.r));
+  function priority(r){return r===spotlight?4:r.id===chosen?3:moves.has(r)?2:arrivals.has(r)?1:0}
+  const sorted=[...list].sort((a,b)=>priority(b)-priority(a)||
     (a.loc?.area||'').localeCompare(b.loc?.area||'','nb')||a.p.n.localeCompare(b.p.n,'nb'));
   let heading='';
   for(const r of sorted){
     const e=r.loc,p=r.p;
-    const area=r.id===chosen?t('Fra treet','From the tree'):e?.area||t('Uten kartpunkt','No map point');
+    const area=r.id===chosen?t('Fra treet','From the tree'):moves.has(r)?t('Nytt sted i kildene','New recorded place'):
+      arrivals.has(r)?t('Nye på kartet','New on the map'):e?.area||t('Uten kartpunkt','No map point');
     if(area!==heading){
       text+='<h3>'+esc(area)+'</h3>';
       heading=area;
@@ -103,12 +223,15 @@ function render(keepPosition=false){
   const when=all?Infinity:year;
   const words=fold($('query').value.trim()).split(/\s+/);
   matches=[];unplaced=[];
-  const active=records.filter(r=>visibleIn(r,when));
-  for(const r of active){
+  for(const r of records){
+    r.inFilter=words.every(w=>r.search.includes(w));
+    if(!r.inFilter||!visibleIn(r,when))continue;
     r.loc=locationAt(r,when);
-    if(!words.every(w=>r.search.includes(w)))continue;
     (r.loc?.area?matches:unplaced).push(r);
   }
+  changes=changesAt(matches,when);
+  changes.moves.sort((a,b)=>routeLength(b)-routeLength(a));
+  activity();
   $('tree').href=chosen?linkTo(chosen):'./?lang='+t('nb','en');
   $('stamp').textContent=all?t('Alle','All'):year;
   $('year').value=year;
@@ -172,6 +295,7 @@ function draw(){
   paintPins();
 }
 function zoom(factor,x=width/2,y=height/2,dx=0,dy=0){
+  framed=false;
   const next=Math.max(base,Math.min(base*54,scale*factor));
   tx=x+dx-(x-tx)*next/scale;ty=y+dy-(y-ty)*next/scale;scale=next;
   tx=Math.min(width*.85-120*scale,Math.max(width*.15-1220*scale,tx));
@@ -184,8 +308,8 @@ function paintPins(){
   for(const r of matches){
     const area=r.loc.area;
     if(!points.has(area)){
-      const [x,y]=places.areas[area];
-      points.set(area,{area,x:x*scale+tx,y:y*scale+ty,n:0,picked:false});
+      const [x,y]=project(area);
+      points.set(area,{area,x,y,n:0,picked:false});
     }
     const p=points.get(area);p.n++;
     if(r.id===chosen)p.picked=true;
@@ -207,10 +331,17 @@ function paintPins(){
   const fits=([x,y,r,b])=>x>=5&&y>3&&r<width-5&&b<height-3&&cover.every(([a,c,d,e])=>x>d||y>e||r<a||b<c);
   const fragment=document.createDocumentFragment();
   const focus=document.activeElement?.closest('.pin')?.dataset.area;
+  const events=effects();
+  const destinations=events.moves.map(m=>m.to.area);
+  if(spotlight)destinations.push(spotlight.loc.area);
   groups.forEach(g=>{
+    const destination=destinations.find(area=>g.names.includes(area));
+    if(destination)g.names=[destination,...g.names.filter(area=>area!==destination)];
     const pin=document.createElement('button');
+    g.pin=pin;
     const picked=selection?g.names.some(s=>selection.includes(s)):g.picked;
     pin.className='pin'+(picked?' active':'');
+    pin.classList.toggle('near-top',g.y<36);pin.classList.toggle('near-right',g.x>width-64);
     pin.setAttribute('aria-pressed',String(picked));
     pin.dataset.area=g.names[0];
     const label=g.names[0]+(g.names.length>1?' +'+(g.names.length-1):'');
@@ -234,6 +365,7 @@ function paintPins(){
     fragment.append(pin);
   });
   $('pins').replaceChildren(fragment);
+  paintMotion(events,groups,project);
   if(focus)Array.from($('pins').children).find(el=>el.dataset.area===focus)?.focus({preventScroll:true});
   $('minus').disabled=scale<=base*1.001;
   $('plus').disabled=scale>=base*53.99;
@@ -296,6 +428,10 @@ async function load(){
   });
   first=Math.min(...records.map(r=>r.first));
   last=Math.max(...records.map(r=>r.last));
+  const dates=new Set(records.flatMap(r=>r.dated.map(e=>e.year)));
+  moveYears=[...dates].sort((a,b)=>a-b).map(y=>({
+    year:y,records:changesAt(records,y).moves.map(m=>m.r)
+  })).filter(m=>m.records.length);
   if(db[firstChoice])chosen=firstChoice;
   const r=records.find(p=>p.id===chosen);
   if(params.get('year')==='all')all=true;
@@ -316,29 +452,32 @@ async function load(){
   $('prev').onclick=()=>changeYear(year-1);
   $('next').onclick=()=>changeYear(year+1);
   $('year').oninput=e=>changeYear(e.target.value);
+  $('skip').onclick=jump;
+  $('story').onclick=showChanges;
+  $('replay').onclick=()=>{$('changes').close();changeYear(year)};
   $('speed').onclick=()=>{
     speed=({1:2,2:5,5:10,10:1})[speed];
     $('speed').textContent=speed+'×';
-    if(timer){pause();play()}
+    if(timer){clearTimeout(timer);advance()}
   };
   $('every').onclick=()=>{resetFilter();changeYear(year,true)};
   $('dated').onclick=()=>{resetFilter();changeYear(year)};
   $('toggle').onclick=()=>{openList(!$('panel').classList.contains('open'));panel()};
   $('plus').onclick=()=>zoom(1.8);
   $('minus').onclick=()=>zoom(1/1.8);
-  $('fit').onclick=()=>{resetFilter();fit();render()};
-  $('query').oninput=()=>{pause();selection=null;render();if(!matches.length&&unplaced.length)others=true;else if(matches.length)others=false;panel()};
+  $('fit').onclick=()=>{spotlight=null;framed=false;selection=null;fit();render()};
+  $('query').oninput=()=>{pause();resetFocus();selection=null;render();if(!matches.length&&unplaced.length)others=true;else if(matches.length)others=false;panel()};
   $('query').onfocus=pause;
   $('rows').addEventListener('pointerdown',pause);
   $('mapped').onclick=()=>{others=false;panel()};
   $('unmapped').onclick=()=>{pause();selection=null;others=true;panel();paintPins()};
   $('info').onclick=()=>{pause();$('about').showModal()};
-  window.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('about').open){pause();openList(false);selection=null;render()}});
+  window.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')){pause();openList(false);selection=null;render()}});
   window.addEventListener('family-language',()=>{setPlayback();render(true);schedule()});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
   window.addEventListener('pagehide',pause);
   new ResizeObserver(resize).observe(surface);
-  fitDialogs();gestures();resize();fit();setPlayback();render();
+  fitDialogs();gestures();resize();fit();setPlayback();startMotion(1);render();
   $('loading').hidden=true;
 }
 load().catch(error=>{$('loading').textContent=t('Kunne ikke laste kartet. Last inn siden på nytt.','Unable to load map. Reload the page.');console.error(error)});

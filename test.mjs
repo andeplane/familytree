@@ -208,7 +208,7 @@ console.log('Selected-person layouts passed');
 
 // Map facts must point back to the same person's sources. Do not backdate
 // a later residence or count people without dated evidence in any one year.
-import { record, locationAt, visibleIn } from './timeline.js';
+import { record, locationAt, visibleIn, changesAt } from './timeline.js';
 import { placeLabel } from './places.js';
 const places = JSON.parse(readFileSync(new URL('./places.json',import.meta.url),'utf8'));
 const records = {};
@@ -242,6 +242,47 @@ assert.ok(!visibleIn(records[1],1801));
 for (const id of [3,10002]) {
   assert.equal(locationAt(records[id],1963).area,'Oslo');
   assert.ok(visibleIn(records[id],1963) && !visibleIn(records[id],1962));
+}
+
+// A first appearance on the map is distinct from a change of residence.
+{
+  const all = Object.values(records);
+  const { moves, arrivals } = changesAt(all, 1963);
+  for (const id of [3, 10002]) {
+    assert.ok(arrivals.some(({r,to}) => r.id === id && to.type === 'birth' && to.area === 'Oslo'));
+    assert.ok(!moves.some(({r}) => r.id === id));
+  }
+  for (const id of [6, 7]) {
+    assert.ok(moves.some(({r,from,to}) => r.id === id && from.area === 'Værøy' && to.area === 'Larvik'));
+  }
+  assert.ok(changesAt([records[9]], 1920).moves.some(({from,to}) =>
+    from.type === 'birth' && from.area === 'Skien' && to.area === 'Notodden'));
+  assert.ok(changesAt([records[42]], 1801).arrivals.some(({to}) => to.area === 'Holla'));
+  assert.equal(changesAt([records[204]], 1842).moves.length, 1, 'Two entries for one home');
+  assert.deepEqual(changesAt(all, Infinity), {moves: [], arrivals: []});
+  for (const year of [1952, 1991, 2015]) {
+    assert.equal(changesAt([records[4], records[5]], year).moves.length, 0, 'Origins cannot anchor moves');
+  }
+
+  // Different levels of geographic detail need not indicate a move in either direction.
+  for (const [a,b] of [['Rendalen','Ytre Rendal'], ['Rendalen','Øvre Rendal'],
+                       ['Nome','Holla'], ['Skien','Gjerpen']]) {
+    const r = record(1, {y: ''}, [a,b,a].map((area,i) => ({type: 'home', area, year: 1900+i})));
+    for (const year of [1901, 1902]) assert.deepEqual(changesAt([r], year), {moves: [], arrivals: []});
+  }
+  for (let year = 1590; year <= 2017; year++) {
+    const { moves, arrivals } = changesAt(all, year);
+    const changes = [...moves, ...arrivals];
+    assert.equal(new Set(changes.map(({r}) => r.id)).size, changes.length, 'Duplicate map change in '+year);
+    for (const {r,to} of changes) {
+      assert.ok(visibleIn(r, year) && to.area && (!to.year || to.year <= year));
+    }
+    for (const {from,to} of moves) {
+      assert.ok(from.area && from.area !== to.area && ['home','birth'].includes(from.type));
+      assert.ok(!from.year || from.year < year);
+      assert.ok(to.type === 'home' && to.year === year);
+    }
+  }
 }
 console.log('Map and timeline passed');
 

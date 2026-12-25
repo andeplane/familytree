@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-visual">
 <meta name="theme-color" content="#143f3d">
 <title data-en="Hafreager · Family map">Hafreager · Slektskart</title>
-<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="atlas.css?v=2">
 <script src="language.js"></script>
-<script type="module" src="atlas.js"></script>
+<script type="module" src="atlas.js?v=2"></script>
 </head>
 <body>
 <header>
@@ -20,7 +20,9 @@
  <section id="view" aria-label="Slektskart" data-en-aria-label="Family map">
   <div id="surface" tabindex="0" role="group" aria-label="Kart over Norge. Bruk piltastene for å flytte kartet og pluss og minus for å zoome." data-en-aria-label="Map of Norway. Pan with arrow keys, zoom with plus and minus.">
    <canvas aria-hidden="true" id="land"></canvas>
+   <svg aria-hidden="true" id="trails"></svg>
    <div id="pins"></div>
+   <div aria-hidden="true" id="travellers"></div>
   </div>
   <div id="modes"><button id="dated" aria-pressed="true" data-en="Timeline">Tidslinje</button><button id="every" aria-pressed="false" data-en="All years">Alle år</button></div>
   <div id="control">
@@ -28,6 +30,15 @@
    <button id="plus" aria-label="Zoom inn" data-en-aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom ut" data-en-aria-label="Zoom out">−</button>
   </div>
   <span id="credit">Natural Earth</span>
+  <div id="activity">
+   <button id="story" aria-haspopup="dialog" aria-controls="changes">
+    <svg class="route" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="3"/><circle cx="19" cy="6" r="3"/><path d="M8 18h9a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h9"/></svg>
+    <svg class="arrival" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 20v-2a7 5 0 0 1 14 0v2M17 10h6m-3-3v6"/></svg>
+    <span><strong id="headline"></strong><span id="detail"></span></span>
+    <svg class="more" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+   </button>
+   <button id="skip"><span><span id="skip-label"></span><b id="skip-year"></b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 6 8 6-8 6zm13 0v12"/></svg></button>
+  </div>
   <div id="loading" role="status" data-en="Loading the map…">Laster kartet …</div>
  </section>
  <aside id="panel">
@@ -55,9 +66,16 @@
    </div>
  </section>
 </main>
+<dialog id="changes" aria-labelledby="change-year">
+ <form method="dialog"><h2 id="change-year"></h2><button aria-label="Lukk" data-en-aria-label="Close">×</button></form>
+ <button id="replay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 1.6 6"/></svg><span data-en="Replay this year">Spill året om igjen</span></button>
+ <div id="events"></div>
+</dialog>
 <dialog id="about">
  <form method="dialog"><h2 data-en="Reading the map">Slik leser du kartet</h2><button aria-label="Lukk" data-en-aria-label="Close">×</button></form>
  <p data-en="Each circle counts people once. Select it to see their names, dates and records. Drag or pinch to explore.">Hver person telles én gang. Trykk på en sirkel for å se navn, årstall og kilder. Dra med én finger og zoom med to.</p>
+ <h3 data-en="What changes each year?">Hva skjer fra år til år?</h3>
+ <p data-en="A green + shows people appearing on the map for the first time. A copper line links two recorded places in the year of the later record. The actual route and moving date may be unknown. Zoom in to separate nearby places. Select the summary below the map for names, sources and replay.">Grønt plusstegn viser hvem som dukker opp på kartet for første gang. En kobberfarget bue forbinder to steder i det året den nyeste kilden gjelder. Vi kjenner ikke alltid reiseruten eller flytteåret. Zoom inn for å skille steder som ligger tett. Trykk på oppsummeringen under kartet for å se navn, åpne kilder eller spille året om igjen.</p>
  <h3 data-en="Who lived at the same time?">Hvem levde samtidig?</h3>
  <p data-en="The timeline spans the first and last recorded years of each life. It uses birth and death dates, including approximate dates, or baptism, burial and dated residences where known. With only one year of evidence a person appears in that year only. All years includes undated profiles.">Tidslinjen går fra første til siste kjente år i hver persons liv. Vi bruker fødsel og død, også omtrentlige år, eller dåp, gravlegging og daterte bosteder der det finnes. Har vi bare ett år, vises personen kun det året. «Alle år» tar også med personer uten årstall.</p>
  <h3 data-en="Where did they live?">Hvor bodde de?</h3>

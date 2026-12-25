@@ -15,3 +15,29 @@ export function locationAt(r,year){
 export function visibleIn(r,year){
   return year===Infinity||r.first<=year&&r.last>=year;
 }
+
+// A broader place name can refer to the very same home.
+const includesArea={
+  Rendalen:['Ytre Rendal','Øvre Rendal'],
+  Nome:['Holla','Lunde'],
+  Skien:['Gjerpen']
+};
+
+// Always compare with the preceding calendar year, even after a seek.
+// Never derive a journey from changing zoom, filters or cluster centres.
+export function changesAt(records,year){
+  const moves=[],arrivals=[];
+  if(Number.isFinite(year))for(const r of records){
+    if(!visibleIn(r,year))continue;
+    const to=locationAt(r,year);
+    if(!to?.area)continue;
+    const from=visibleIn(r,year-1)&&locationAt(r,year-1);
+    if(!from?.area)arrivals.push({r,to});
+    else if(to.type==='home'&&to.year===year&&['home','birth'].includes(from.type)&&
+      from.area!==to.area&&!includesArea[from.area]?.includes(to.area)&&
+      !includesArea[to.area]?.includes(from.area)){
+      moves.push({r,from,to});
+    }
+  }
+  return {moves,arrivals};
+}
