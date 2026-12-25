@@ -1,0 +1,52 @@
+Stiftstidende · 2. august 1968 · s. 3
+=================================
+
+Bare katalogopplysninger. Bruk lenken til biblioteket for å se den opphavsrettslig beskyttede siden.
+Denne oppføringen identifiserer kilden. Verken skanning eller avskrift er tilgjengelig her.
+
+Nasjonalbiblioteket
+Katalogtittel   Stiftstidende
+Utgitt  1968-08-02
+Utgave           122-176-1
+Omfang    10 sider i katalogen
+URN       URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1
+Tilgang    EVERYWHERE
+Rettigheter    copyrighted
+
+Henvisning til bryllupsannonsen for Sigrid Nytrøen og Jon-Erik Brun.
+
+Kildehenvisning
+https://www.nb.no/items/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null
+
+Katalogoppføring
+https://api.nb.no/catalog/v1/items/b0563b7f9e21c86d1ab98d6b4380b21b
+
+REF-539 · Katalogopplysninger hentet 2026-12-25
+
+
+English
+-------
+Stiftstidende · 2 Aug 1968 · p. 3
+=================================
+
+Catalogue record only. View this copyrighted page at the library link.
+This record identifies the source. It contains no page image or transcription.
+
+National Library of Norway (Nasjonalbiblioteket)
+Catalogue title   Stiftstidende
+Publication date  1968-08-02
+Edition           122-176-1
+Digital extent    10 pages in the catalogue record
+Library URN       URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1
+Library access    EVERYWHERE
+Library rights    copyrighted
+
+Research reference to the marriage notice for Sigrid Nytrøen and Jon-Erik Brun.
+
+Original citation
+https://www.nb.no/items/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null
+
+Catalogue record
+https://api.nb.no/catalog/v1/items/b0563b7f9e21c86d1ab98d6b4380b21b
+
+REF-539 · Catalogue information retrieved 2026-12-25

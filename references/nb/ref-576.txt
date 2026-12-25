@@ -1,0 +1,50 @@
+Varden · 3. januar 2026 · s. 27
+===========================
+
+Bare katalogopplysninger. Full tilgang krever bruk av bibliotekets lesetjeneste.
+Denne oppføringen identifiserer kilden. Verken skanning eller avskrift er tilgjengelig her.
+
+Nasjonalbiblioteket
+Katalogtittel   Varden
+Utgitt  2026-01-03
+Utgave           151-2-1
+Omfang    36 sider i katalogen
+URN       URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1
+Tilgang    LIBRARY
+Rettigheter    copyrighted
+
+
+Kildehenvisning
+https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1-1_027_hovedavis
+
+Katalogoppføring
+https://api.nb.no/catalog/v1/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1
+
+REF-576 · Katalogopplysninger hentet 2026-12-25
+
+
+English
+-------
+Varden · 3 Jan 2026 · p. 27
+===========================
+
+Catalogue record only. The library restricts full access to its reading service.
+This record identifies the source. It contains no page image or transcription.
+
+National Library of Norway (Nasjonalbiblioteket)
+Catalogue title   Varden
+Publication date  2026-01-03
+Edition           151-2-1
+Digital extent    36 pages in the catalogue record
+Library URN       URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1
+Library access    LIBRARY
+Library rights    copyrighted
+
+
+Original citation
+https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1-1_027_hovedavis
+
+Catalogue record
+https://api.nb.no/catalog/v1/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1
+
+REF-576 · Catalogue information retrieved 2026-12-25
