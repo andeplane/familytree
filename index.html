@@ -1,73 +1,88 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+
+<html lang="nb">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#143f3d">
-  <title>Hafreager · Family tree</title>
-  <meta name="description" content="Explore the Hafreager, Fehn, Christensen and Nytrøen families of Norway through a family tree, historical records and personal stories.">
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#143f3d" name="theme-color"/>
+<title data-en="Hafreager · Family tree">Hafreager · Slektstre</title>
+<meta content="Utforsk slektene Hafreager, Fehn, Christensen og Nytrøen gjennom et slektstre, historiske kilder og familiehistorier." data-en-content="Explore the Hafreager, Fehn, Christensen and Nytrøen families of Norway through a family tree, historical records and personal stories." name="description"/>
+<link href="style.css" rel="stylesheet"/>
+<script src="app.js" type="module"></script>
+<script src="language.js"></script>
+
 </head>
 <body>
-  <header>
-    <a class="brand" href="#1" data-go="1" aria-label="Hafreager family tree home">
-      <svg width="34" height="36" viewBox="0 0 36 38" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-        <path d="M18 35V10M18 27 5 15m13 12 13-12M18 19 9 10m9 9 9-9M10 35h16"/>
-        <g fill="currentColor" stroke="none"><circle cx="18" cy="6" r="4"/><circle cx="8" cy="8" r="3"/><circle cx="28" cy="8" r="3"/><circle cx="4" cy="15" r="3"/><circle cx="32" cy="15" r="3"/></g>
-      </svg><span>Hafreager <i>family tree</i></span>
-    </a>
-    <button id="directory" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Find a person</span><kbd>/</kbd></button>
-    <nav><a href="history.pdf" class="book">History</a><button id="library" aria-haspopup="dialog">Archive</button></nav>
-  </header>
-  <main>
-    <section id="map" aria-label="Scrollable family tree">
-      <div class="controls">
-        <div class="mode"><button id="all" aria-pressed="true">Everyone</button><button id="anc" aria-pressed="false">Ancestors</button></div>
-        <span id="lineage" role="status" class="lineage"></span>
-        <button id="locate" title="Centre on the selected person" aria-label="Centre on the selected person">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="7.8"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg>
-        </button>
-        <div class="zoom"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button></div>
-      </div>
-      <div id="viewport" tabindex="0" aria-label="Family tree. Scroll or drag to explore, then select a card.">
-        <div id="plane"><div id="canvas"></div></div>
-      </div>
-      <div id="hint" role="status">Loading the family tree…</div>
-    </section>
-    <aside id="sheet" aria-label="Selected person">
-      <button id="expand" aria-label="Expand profile" aria-expanded="false"><span></span></button>
-      <div id="details" tabindex="0"></div>
-    </aside>
-  </main>
-  <dialog id="finder" aria-labelledby="people-title">
-    <div class="modal-bar"><h2 id="people-title">Find a person</h2><button data-close aria-label="Close search">×</button></div>
-    <div class="form">
-      <input id="search" type="search" placeholder="Name, farm, place or keyword" aria-label="Name, farm, place or keyword" autocomplete="off" autofocus>
-      <select id="filter" aria-label="Filter relatives">
-        <option value="all">All people</option><option value="direct">Selected person’s ancestors</option>
-        <option value="father">Jan Jakob’s side</option><option value="mother">Anne’s side</option>
-        <option value="first">First cousins</option><option value="second">Second cousins</option>
-        <option value="cousins">All cousin generations</option><option value="early">Before 1700</option>
-        <option value="check">Probable links</option><option value="core">Exclude unverified single-source entries</option><option value="leads">One source · unverified</option>
-      </select>
-      <div id="count" aria-live="polite"></div>
-    </div>
-    <div class="results" id="results"></div>
-  </dialog>
-  <dialog id="archive" aria-labelledby="archive-title">
-    <div class="modal-bar"><h2 id="archive-title">Family archive</h2><button data-close aria-label="Close archive">×</button></div>
-    <div class="library-body">
-      <p>Explore the stories behind the names, from the farms of Telemark and Østerdalen to the island of Værøy.</p>
-      <a href="history.pdf"><b>Family history</b><small>30 illustrated pages · PDF</small></a>
-      <a href="records/"><b>Original records</b><small>58 archival scans and a farm photograph</small></a>
-      <a href="charts.pdf"><b>Printable trees</b><small>Two ancestor charts and selected cousin branches · PDF</small></a>
-      <a href="family.csv" download><b>Family index</b><small>Names, relationships, notes and record links · CSV</small></a>
-      <a href="family.ged" download><b>Genealogy data</b><small>GEDCOM 5.5.1 with provisional links explained in notes</small></a>
-      <a href="https://github.com/andeplane/familytree/blob/main/SOURCES.md"><b>Research sources</b><small>How to interpret the records and evidence labels</small></a>
-      <footer>Anders Hafreager · <a href="https://github.com/andeplane/familytree">Open source on GitHub</a></footer>
-    </div>
-  </dialog>
-  <noscript>Enable JavaScript to explore the family tree or <a href="history.pdf">read the history</a>.</noscript>
+<header>
+<a aria-label="Hafreager slektstre · hjem" class="brand" data-en-aria-label="Hafreager family tree home" data-go="1" href="#1">
+<svg aria-hidden="true" fill="none" height="36" stroke="currentColor" stroke-width="1.6" viewBox="0 0 36 38" width="34">
+<path d="M18 35V10M18 27 5 15m13 12 13-12M18 19 9 10m9 9 9-9M10 35h16"></path>
+<g fill="currentColor" stroke="none"><circle cx="18" cy="6" r="4"></circle><circle cx="8" cy="8" r="3"></circle><circle cx="28" cy="8" r="3"></circle><circle cx="4" cy="15" r="3"></circle><circle cx="32" cy="15" r="3"></circle></g>
+</svg><span>Hafreager <i data-en="family tree">slektstre</i></span>
+</a>
+<button aria-haspopup="dialog" aria-label="Finn en person" data-en-aria-label="Find a person" id="directory"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg><span data-en="Find a person">Finn en person</span><kbd>/</kbd></button>
+<nav><button aria-label="View in English" id="language" lang="en"><span>English</span><b>EN</b></button><a class="book" data-en="History" data-en-href="history.pdf" href="history.nb.pdf">Historie</a><button aria-haspopup="dialog" data-en="Archive" id="library">Arkiv</button></nav>
+</header>
+<main>
+<section aria-label="Rullbart slektstre" data-en-aria-label="Scrollable family tree" id="map">
+<div class="controls">
+<div class="mode"><button aria-pressed="true" data-en="Everyone" id="all">Alle</button><button aria-pressed="false" data-en="Ancestors" id="anc">Aner</button></div>
+<span class="lineage" id="lineage" role="status"></span>
+<button aria-label="Sentrer på valgt person" data-en-aria-label="Centre on the selected person" data-en-title="Centre on the selected person" id="locate" title="Sentrer på valgt person">
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" width="22"><circle cx="12" cy="12" r="7.8"></circle><circle cx="12" cy="12" fill="currentColor" r="2.4"></circle><path d="M12 1v4m0 14v4M1 12h4m14 0h4"></path></svg>
+</button>
+<div class="zoom"><button aria-label="Zoom ut" data-en-aria-label="Zoom out" id="out">−</button><button aria-label="Zoom inn" data-en-aria-label="Zoom in" id="in">+</button></div>
+</div>
+<div aria-label="Slektstre. Rull eller dra for å utforske, og velg et kort." data-en-aria-label="Family tree. Scroll or drag to explore, then select a card." id="viewport" tabindex="0">
+<div id="plane"><div id="canvas"></div></div>
+</div>
+<div data-en="Loading the family tree…" id="hint" role="status">Laster slektstreet …</div>
+</section>
+<aside aria-label="Valgt person" data-en-aria-label="Selected person" id="sheet">
+<button aria-expanded="false" aria-label="Utvid profilen" data-en-aria-label="Expand profile" id="expand"><span></span></button>
+<button aria-label="Fjern markering" data-en-aria-label="Clear selection" data-en-title="Clear selection (Esc)" hidden="" id="clear" title="Fjern markering (Esc)"><span class="clear-label" data-en="Clear">Fjern</span><span aria-hidden="true">×</span></button>
+<div id="details" tabindex="0"></div>
+<section aria-label="Familien på denne linjen" data-en-aria-label="Family on this line" hidden="" id="family-panel">
+<div class="modal-bar"><h2 data-en="Family on this line">Familien på linjen</h2><button aria-label="Lukk familievisning" data-en-aria-label="Close family" id="close-family">×</button></div>
+<div id="family-list"></div>
+</section>
+</aside>
+</main>
+<dialog aria-labelledby="names-title" id="names">
+<div class="modal-bar"><h2 id="names-title"></h2><button aria-label="Lukk listen" data-close="" data-en-aria-label="Close list">×</button></div>
+<div class="results" id="names-list"></div>
+</dialog>
+<dialog aria-labelledby="people-title" id="finder">
+<div class="modal-bar"><h2 data-en="Find a person" id="people-title">Finn en person</h2><button aria-label="Lukk søk" data-close="" data-en-aria-label="Close search">×</button></div>
+<div class="form">
+<input aria-label="Navn, gård, sted eller søkeord" autocomplete="off" autofocus="" data-en-aria-label="Name, farm, place or keyword" data-en-placeholder="Name, farm, place or keyword" id="search" placeholder="Navn, gård, sted eller søkeord" type="search"/>
+<select aria-label="Filtrer slektninger" data-en-aria-label="Filter relatives" id="filter">
+<option data-en="All people" value="all">Alle personer</option><option data-en="Selected person’s ancestors" value="direct">Aner til valgt person</option>
+<option data-en="Jan Jakob’s side" value="father">Jan Jakobs side</option><option data-en="Anne’s side" value="mother">Annes side</option>
+<option data-en="First cousins" value="first">Søskenbarn</option><option data-en="Second cousins" value="second">Tremenninger</option>
+<option data-en="All cousin generations" value="cousins">Søskenbarn og fjernere slektninger</option><option data-en="Before 1700" value="early">Før 1700</option>
+<option data-en="Probable links" value="check">Sannsynlig slektskap</option><option data-en="Exclude unverified single-source entries" value="core">Skjul ubekreftede opplysninger fra én kilde</option><option data-en="One source · unverified" value="leads">Én kilde · ubekreftet</option>
+</select>
+<div aria-live="polite" id="count"></div>
+</div>
+<div class="results" id="results"></div>
+</dialog>
+<dialog aria-labelledby="archive-title" id="archive">
+<div class="modal-bar"><h2 data-en="Family archive" id="archive-title">Familiearkiv</h2><button aria-label="Lukk arkivet" data-close="" data-en-aria-label="Close archive">×</button></div>
+<div class="library-body">
+<p data-en="Explore the stories behind the names, from the farms of Telemark and Østerdalen to the island of Værøy.">Følg familien fra gårdene i Telemark og Østerdalen til fiskeværet på Værøy.</p>
+<a data-en-href="history.pdf" href="history.nb.pdf"><b data-en="Family history">Familiehistorien</b><small data-en="30 illustrated pages · PDF">30 illustrerte sider · PDF</small></a>
+  <a data-en-href="anne-nytroen.pdf" href="anne-nytroen.nb.pdf"><b data-en="Anne’s family history">Annes familiehistorie</b><small data-en="Nytrøen and Christensen · PDF">Nytrøen og Christensen · PDF</small></a>
+  <a data-en-href="jan-jakob-lars-anders.pdf" href="jan-jakob-lars-anders.nb.pdf"><b data-en="Jan Jakob and Lasse’s family history">Jan Jakob og Lasses familiehistorie</b><small data-en="Hafreager and Fehn · PDF">Hafreager og Fehn · PDF</small></a>
+<a href="records/"><b data-en="Original records">Originaldokumenter</b><small data-en="58 archival scans and a farm photograph">58 skannede arkivdokumenter og et bilde av gården</small></a>
+<a href="references/"><b data-en="Saved sources">Lagrede kilder</b><small data-en="Search the preserved scans, documents and catalogue records">Søk i skannede sider, dokumenter og katalogoppføringer</small></a>
+<a data-en-href="charts.pdf" href="charts.nb.pdf"><b data-en="Printable trees">Slektstavler</b><small data-en="Two ancestor charts and selected cousin branches · PDF">To anetavler og utvalgte slektsgrener · PDF</small></a>
+<a data-en-href="family.csv" download="" href="family.nb.csv"><b data-en="Family index">Personregister</b><small data-en="Names, relationships, notes and record links · CSV">Navn, slektskap, notater og kildelenker · CSV</small></a>
+<a data-en-href="family.ged" download="" href="family.nb.ged"><b data-en="Genealogy data">Slektsdata</b><small data-en="GEDCOM 5.5.1 with provisional links explained in notes">GEDCOM 5.5.1 med merknader om usikre slektskap</small></a>
+<a data-en-href="https://github.com/andeplane/familytree/blob/main/SOURCES.md" href="https://github.com/andeplane/familytree/blob/main/SOURCES.nb.md"><b data-en="Research sources">Kildeveiledning</b><small data-en="How to interpret the records and evidence labels">Slik tolker du kildene og opplysningene i treet</small></a>
+<footer>Anders Hafreager · <a data-en="Open source on GitHub" href="https://github.com/andeplane/familytree">Åpen kildekode på GitHub</a></footer>
+</div>
+</dialog>
+<noscript data-en="Enable JavaScript to explore the family tree or read the history.">Slå på JavaScript for å utforske slektstreet.</noscript>
 </body>
 </html>

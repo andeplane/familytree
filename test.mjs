@@ -1,10 +1,17 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { arrange, W, H, STEP, GAP, GROUP_GAP } from './layout.js';
+import { indexFamilies, traceLineage } from './selection.js';
 
 const people = JSON.parse(readFileSync(new URL('./people.json', import.meta.url), 'utf8'));
 const ids = Object.keys(people).map(Number);
-assert.equal(ids.length, 718, 'Unexpected number of profiles');
+const bokmal = JSON.parse(readFileSync(new URL('./people.nb.json', import.meta.url), 'utf8'));
+assert.deepEqual(Object.keys(bokmal), Object.keys(people), 'Missing translation or orphan profile');
+for (const id of ids) {
+  assert.deepEqual(bokmal[id].fam.map(([partner,kids]) => [partner,kids]),
+    people[id].fam.map(([partner,kids]) => [partner,kids]), 'Family mismatch between languages for ' + id);
+}
+assert.equal(ids.length, 749, 'Unexpected number of profiles');
 assert.ok(STEP > H && GROUP_GAP > GAP && GAP > 0, 'Invalid layout spacing');
 
 for (const id of ids) {
@@ -79,6 +86,57 @@ for(const direct of [true,false]){
   assert.equal(narrow.parents[1].x-narrow.parents[0].x,W+GAP);
   assert.equal(narrow.x,(narrow.parents[0].x+narrow.parents[1].x)/2);
 }
+// A line represents one family, including every sibling stem and only that pair.
+{
+  const graph = arrange(people, false);
+  const families = indexFamilies(graph.links);
+  const familyOf = id => graph.links.find(e => e.child === graph.primary.get(id)).family;
+  const idsOf = cards => cards.map(c => c.id).sort((a, b) => a - b);
+  assert.equal(families.reduce((sum, f) => sum + f.links.length, 0), graph.links.length);
+  for (const link of graph.links) {
+    const f = families[link.family.index];
+    assert.ok(f.links.includes(link));
+    assert.deepEqual(idsOf(f.parents), idsOf(link.pair ?? link.child.parents));
+    assert.ok(f.parents.every(p => p.g === f.parents[0].g));
+  }
+  const fehn = familyOf(5);
+  assert.deepEqual(idsOf(fehn.parents), [10, 11]);
+  assert.deepEqual(idsOf(fehn.children), [5, ...people[5].sib].sort((a, b) => a - b));
+  assert.equal(fehn.children.length, 12, 'Sigrid and eleven siblings');
+  assert.deepEqual(idsOf(familyOf(11).children), [11, 24200, 24201, 24202], 'Gunhild and her three brothers');
+  assert.deepEqual(idsOf(familyOf(10108).parents), [10, 11], 'Martha keeps her birth parents');
+  assert.deepEqual(idsOf(familyOf(24204).parents), [24200, 24203], 'The Larvik branch');
+  assert.equal(fehn.links.filter(link => link.pair).length, 1);
+  assert.deepEqual(idsOf(familyOf(2).children), [2, 10030], 'Sigrid’s own children');
+  assert.deepEqual(idsOf(familyOf(1).children), [1]);
+  assert.deepEqual(idsOf(familyOf(10254).children), [10254, 10255], 'Eline and Erle');
+  assert.deepEqual(idsOf(familyOf(10248).children), [10248, 10249], 'Astri and Oda');
+  assert.deepEqual(idsOf(familyOf(10005).parents), [6], 'Christine’s single recorded parent');
+  assert.deepEqual(idsOf(familyOf(10003).parents), [7, 10004], 'Ola’s parents');
+}
+
+// Screen coordinates must survive compensating shifts and fractional zoom.
+{
+  let before = arrange(people, false);
+  for (const [id, scale, nudge, lift] of [[5, .76, -80, 38], [7, 1.15, 17, 30], [10248, .62, 100, 0]]) {
+    const byCard = new Map(before.nodes.map(n => [n.id + '@' + n.g, n]));
+    const after = arrange(people, false, {id, wide: scale >= 1, anchor: {byCard, scale, nudge, lift}});
+    const {focus, dx, dy} = after;
+    const close = (a, b) => assert.ok(Math.abs(a - b) < 1e-7, `Expected ${a} to equal ${b}`);
+    for (const n of after.nodes) {
+      if (n.g > focus.g) continue;
+      const old = byCard.get(n.id + '@' + n.g);
+      close(n.x * scale - Math.round(dx * scale), old.x * scale);
+      close(n.y * scale - Math.round(dy * scale), old.y * scale);
+    }
+    for (const parent of focus.parents) close(focus.y - parent.y, STEP + lift);
+    close((focus.parents[0].x + focus.parents[1].x) / 2, focus.x + nudge);
+    before = after;
+  }
+}
+assert.deepEqual(traceLineage(null), {cards: new Set(), ids: new Set(), children: new Map(), rows: []});
+console.log('Family lines, deselection and anchored parent spacing passed');
+
 // Derive the expected paths from the records, independently of layout links.
 function checkAncestors({ focus, nodes, links, ancestors: highlighted, ancestorCount }, direct) {
   const key = (id, g) => `${id}@${g}`;
@@ -96,6 +154,19 @@ function checkAncestors({ focus, nodes, links, ancestors: highlighted, ancestorC
   }
   visit(focus.id, focus.g);
   const root = key(focus.id, focus.g);
+  const trace = traceLineage(focus);
+  assert.deepEqual(trace.ids, ancestors, `Traced ancestors for ${root}`);
+  assert.deepEqual(new Set([...trace.cards].map(n => key(n.id, n.g))), cards);
+  assert.equal(trace.rows.flat().length, cards.size + 1);
+  assert.equal(trace.rows[0][0], focus);
+  for (const [depth, row] of trace.rows.entries()) {
+    row.forEach((n, i) => {
+      assert.equal(n.g, focus.g + depth);
+      if (i) assert.ok(row[i - 1].x <= n.x);
+      if (depth) assert.ok(trace.cards.has(n));
+      for (const p of n.parents) assert.ok(trace.children.get(p).includes(n), 'Missing shared path');
+    });
+  }
   const marked = nodes.filter(n => n.ancestor);
   assert.deepEqual(new Set(marked.map(n => key(n.id, n.g))), cards, `Ancestor cards for ${root}`);
   if (direct) {

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-en="Saved sources · Hafreager">Lagrede kilder · Hafreager</title>
+  <script src="../language.js"></script>
+  <link rel="stylesheet" href="sources.css">
+  <script src="entries.js" defer></script>
+  <script src="sources.js" defer></script>
+</head>
+<body>
+<header><nav>
+  <a href="../" data-en="← Family tree">← Slektstreet</a>
+  <a href="../records/" data-en="Record gallery">Bildearkiv</a>
+  <button id="language" lang="en">English</button>
+</nav></header>
+<main>
+  <h1 data-en="Saved sources">Lagrede kilder</h1>
+  <p id="intro"></p>
+  <form id="controls" role="search">
+    <input type="search" id="q" aria-label="Søk i kildene" data-en-aria-label="Search sources" placeholder="Navn, sted, år eller kilde" data-en-placeholder="Name, place, year or record" autocomplete="off">
+    <select id="collection" aria-label="Samling" data-en-aria-label="Collection"></select>
+    <select id="kind" aria-label="Innhold" data-en-aria-label="Contents"></select>
+    <button type="reset" data-en="Clear">Nullstill</button>
+  </form>
+  <div class="bar"><span id="count" role="status"></span><a href="manifest.json" download data-en="Download index · JSON">Last ned register · JSON</a></div>
+  <div id="list"></div>
+  <noscript>Åpne manifest.json for en liste over alle kildene. / See manifest.json for a full list.</noscript>
+</main>
+</body>
+</html>

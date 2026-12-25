@@ -1,42 +1,71 @@
 # The Hafreager family tree
 
-[Explore the family tree](https://andeplane.github.io/familytree/) · [Read the illustrated history](history.pdf) · [Open the printable charts](charts.pdf)
+[Åpne slektstreet på norsk](https://andeplane.github.io/familytree/?lang=nb) · [Open in English](https://andeplane.github.io/familytree/?lang=en) · [Browse saved sources](https://andeplane.github.io/familytree/references/?lang=en)
 
-The tree follows Anders Hafreager’s four grandparents and their families across Norway. Follow [Nils Jakob Hafreager](https://andeplane.github.io/familytree/#4) to Bamble, [Sigrid Marie Fehn](https://andeplane.github.io/familytree/#5) to Fen, [Karl Laurits Arvid Christensen](https://andeplane.github.io/familytree/#6) to Værøy or [Bodil Nytrøen](https://andeplane.github.io/familytree/#7) to Rendalen.
+Explore 749 profiles across both sides of Anders Hafreager’s family. Start with his grandparents, [Nils Jakob Hafreager](https://andeplane.github.io/familytree/#4) in Notodden and Bamble, [Sigrid Marie Fehn](https://andeplane.github.io/familytree/#5) at Fen, [Karl Laurits Arvid Christensen](https://andeplane.github.io/familytree/#6) on Værøy and [Bodil Nytrøen](https://andeplane.github.io/familytree/#7) in Rendalen.
 
-## Find someone
+The site opens in Norwegian Bokmål by default. Choose **English** or **Norsk** in the header. On small screens, look for **EN** or **NO**. The tree, record gallery and source catalogue share the browser’s language preference. The original records retain their own language.
 
-Scroll in either direction or drag the tree. Select a name to see the person’s story, relatives and evidence. On a phone, tap the arrow above the profile to give it more space. Use **Search** or press `/` to look for a person, farm or place. Copy the page address to share the selected profile.
+## Explore the tree
 
-Select a person to highlight their direct ancestors in green across all recorded generations. A darker green marks the parents. The count includes each ancestor once, even if multiple paths lead to them. On a computer, hover over any card to trace that person’s parents without moving the tree.
+- **Find a person.** Press `/` or open **Find a person** to search names, farms, places and notes in either language. Try “Tante Astri” or “Lasse”. Copy the page address to share a profile.
+- **Move around.** Scroll or drag the tree. Use **−** and **+** to zoom. The target button centres the selected person.
+- **Trace both parents.** Select a card to open the profile. The card stays in place as the tree makes room for its parents above it. Green cards trace every recorded generation on both sides. Each ancestor counts once even if they appear in several branches. With a person selected, hover over another card to preview that person’s ancestry.
+- **Read a family line.** Hover over a connecting line to see the parents or partners and their children. Click or tap the line to keep the family panel open. Select the same line again or close the panel to return to the profile.
+- **Focus or clear.** Choose **Ancestors** to isolate the selected person and their ancestors, or **Everyone** to restore the other branches. On a phone, expand the profile with the arrow above it. Choose **Clear**, select the same card again or tap empty space to deselect. `Esc` closes an open panel or dialogue first, then clears the selection.
 
-**Everyone** shows all 718 people. **Ancestors** isolates the selected person and their direct ancestors. Use **Selected person’s ancestors** in search to find a name within this group. Some ancestors appear in multiple generations and share one profile. The route in each profile shows one connection to Anders.
+## Family histories and downloads
 
-## Check the research
+Open **Archive** in the tree for the edition in your selected language. Anne’s profile links to her family history. Jan Jakob and Lars Anders (Lasse) share a history linked from both profiles.
 
-The [source guide](SOURCES.md) explains the evidence labels and links to the grandparents’ records. The tree includes 48 profiles marked **Probable link** and 213 marked **One source** (single-source leads in the data). Treat branches that depend on those connections as provisional. Choose **Exclude unverified single-source entries** to leave those 213 profiles out of search results.
+| Publication | Norsk bokmål | English |
+| --- | --- | --- |
+| Illustrated family history · 30 pages | [PDF](history.nb.pdf) | [PDF](history.pdf) |
+| [Anne Nytrøen](https://andeplane.github.io/familytree/#3) · Nytrøen and Christensen | [PDF](anne-nytroen.nb.pdf) | [PDF](anne-nytroen.pdf) |
+| [Jan Jakob](https://andeplane.github.io/familytree/#2) and [Lars Anders Hafreager](https://andeplane.github.io/familytree/#10030) · Hafreager and Fehn | [PDF](jan-jakob-lars-anders.nb.pdf) | [PDF](jan-jakob-lars-anders.pdf) |
+| Printable ancestor charts and cousin branches | [PDF](charts.nb.pdf) | [PDF](charts.pdf) |
+| Guide to the evidence | [Kildeveiledning](SOURCES.nb.md) | [Source guide](SOURCES.md) |
+| Guide to the handwritten records and photograph | [Text](records/guide.nb.txt) | [Text](records/guide.txt) |
+| Family index with notes and links | [CSV](family.nb.csv) | [CSV](family.csv) |
+| Genealogy software import | [GEDCOM](family.nb.ged) | [GEDCOM](family.ged) |
 
-- [Record gallery](https://andeplane.github.io/familytree/records/) and [plain text guide](records/guide.txt) to the 58 archival scans and one farm photograph
-- [Family index](family.csv) with notes and links
-- [GEDCOM file](family.ged) for genealogy software
-- [Profile data](people.json) used by the app
+The PDFs, CSV files and GEDCOM files are snapshots. Changes to the profile data do not automatically update these downloads. Review the notes on uncertain relationships before merging a GEDCOM file with another tree.
 
-Please include the profile link and supporting record when suggesting a correction. The original archives and photographers retain their respective rights. Check the credits and source websites before reusing images.
+## Check a relationship
 
-## Run and test the app
+A profile shows one route to Anders. Dashed lines mark uncertain connections. The tree has 59 profiles marked **Probable link** and 213 marked **One source**. A branch that depends on an uncertain link shares that uncertainty. Choose **Exclude unverified single-source entries** in search to hide the latter group.
 
-This is a static GitHub Pages site with no build step or third-party scripts. Serve the repository root with `python3 -m http.server 8080` and open <http://localhost:8080/>. Use `node test.mjs` with Node.js 24 to check identifiers, relationship paths, coverage and card spacing in both views.
+Under **Records & sources**, select the source title for the original website or **Saved copy** for the material preserved here. The [source catalogue](https://andeplane.github.io/familytree/references/) covers 687 external links. We saved content for 679 and catalogue details alone for eight. The [record gallery](https://andeplane.github.io/familytree/records/) walks through 58 archival images and a photograph of the family farm.
 
-The interface is in [index.html](index.html), [style.css](style.css) and [app.js](app.js). [layout.js](layout.js) places the cards and draws connections. Each key in `people.json` is a stable numeric profile ID. The URL fragment `#1` opens Anders.
+See [the archive guide](references/README.md) for coverage, offline access, credits and verification. When suggesting a correction, include the profile link and the record that supports it.
 
-| Fields | Meaning |
+## Run and test locally
+
+Download and extract the whole repository or clone it. To use the tree offline, run this command from the repository root and open <http://127.0.0.1:8080/>. The local server lets the browser load the JavaScript modules and JSON files.
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+The site is static and ready for GitHub Pages. The generated source catalogue is included. With Node.js 24, run the tree tests and the independent archive check from the same directory.
+
+```sh
+node test.mjs
+node references/verify.mjs
+```
+
+The tree tests check profile IDs, family groups, relationship paths, ancestor highlighting and card positions. After changing source descriptions, profile names or the manifest, run `node references/build.mjs` to regenerate the catalogue. See the [archive maintenance instructions](references/README.md#maintain-the-catalogue).
+
+## Profile data
+
+[people.json](people.json) holds the relationships and English text. [people.nb.json](people.nb.json) supplies Norwegian notes and dates. Both use the same numeric IDs. For example, `#1` opens Anders. [app.js](app.js) loads the profiles, [layout.js](layout.js) places the cards and [selection.js](selection.js) traces family connections.
+
+| Fields in `people.json` | Meaning |
 | --- | --- |
-| n, r, a | Name, relationship to Anders, direct line including Anders |
-| b, d, y | Birth year when available, detailed dates, short date label |
-| t, note, src | Evidence label, personal history, source titles and links |
-| pa, sib, half | Parents, siblings, siblings through one parent |
-| asParent | Father or mother, drawn from the family records in the GEDCOM file |
-| fam | Family groups with partner ID, child IDs and marriage details |
-| route, shared | Path from Anders and shared ancestor IDs |
-
-The PDF, CSV and GEDCOM files are snapshots. Changes to the profile data alone do not update those downloads.
+| `n`, `r`, `a` | Name, relationship to Anders, direct line including Anders |
+| `b`, `d`, `y` | Birth year when available, detailed dates, short date label |
+| `t`, `note`, `src` | Evidence label, personal history, source titles and URLs |
+| `pa`, `sib`, `half` | Parents, siblings, siblings through one parent |
+| `asParent` | Father or mother as recorded in the family data |
+| `fam` | Family groups with partner ID, child IDs and marriage details |
+| `route`, `shared` | Path from Anders and shared ancestor IDs |

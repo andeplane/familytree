@@ -1,13 +1,30 @@
 // One row per generation, with the oldest records at the top.
 // A person reached at two depths gets two cards, linked to the same profile.
 // Give households more separation than two partners in the same household.
-export const W = 224, H = 118, STEP = 208, GAP = 36, GROUP_GAP = 68;
+export const W = 224, H = 118, STEP = 232, GAP = 36, GROUP_GAP = 68;
 const mean = xs => xs.reduce((a,b) => a+b, 0) / xs.length;
 const edge = (a,b) => Math.min(a,b) + ':' + Math.max(a,b);
 const partners = p => p.fam.map(f => f[0]).filter(Boolean);
 const children = p => p.fam.flatMap(f => f[1]);
 
-export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
+// Both the resting tree and the transition use the same live endpoints.
+export function geometry(link) {
+  const [a,b]=link.pair || link.child.parents;
+  const join=b?'M'+a.x+' '+a.y+' H'+b.x+' ':'';
+  if(link.pair)return {path:join,joint:null};
+  const {x,y}=link.child;
+  const from=b?(a.x+b.x)/2:a.x;
+  const start=a.y+(b?0:H/2);
+  const end=y-H/2;
+  const bend=(a.y+y)/2+link.lane;
+  const stem='M'+from+' '+start;
+  const path=join+stem+(x===from?' V'+end:
+    link.depth!==null ? ' V'+(a.y+H/2)+' C'+from+' '+(end-18)+' '+x+' '+(a.y+H/2+18)+' '+x+' '+end :
+    ' V'+bend+' H'+x+' V'+end);
+  return {path,joint:b?[from,start]:null};
+}
+
+export function arrange(people, directOnly, {id=1, generation, wide=true, anchor=null}={}) {
   const root=directOnly ? id : 1;
   const depth = new Map([[root,0]]);
   const queue = [root];
@@ -183,6 +200,30 @@ export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
   for(const v of nodes) {
     v.x+=bound-min; v.y=bound+(layers.length-1-v.g)*STEP;
   }
+  // Reflow only the generations above a clicked card. Even during a
+  // second click mid-transition, the clicked card keeps its screen position.
+  let dx=0,dy=0;
+  if(anchor){
+    const older=anchor.byCard;
+    const fixed=older.get(focus.id+'@'+focus.g);
+    const left=fixed.x-focus.x+anchor.nudge;
+    for(const v of nodes){
+      const prior=older.get(v.id+'@'+v.g);
+      if(v.g<=focus.g || !focus.parents.length){
+        v.x=prior.x;v.y=prior.y;
+      }else{
+        v.x+=left;
+        v.y=fixed.y-(v.g-focus.g)*STEP-anchor.lift;
+      }
+    }
+    // Grow the scrollable plane as needed but compensate the viewport
+    // by exactly the same number of screen pixels.
+    dx=Math.ceil(Math.max(0,bound-Math.min(...nodes.map(n=>n.x)))*anchor.scale)/anchor.scale;
+    dy=Math.ceil(Math.max(0,bound-Math.min(...nodes.map(n=>n.y)))*anchor.scale)/anchor.scale;
+    for(const v of nodes){v.x+=dx;v.y+=dy;}
+  }
+  const width=Math.max(...nodes.map(n=>n.x))+bound;
+  const height=Math.max(...nodes.map(n=>n.y))+bound;
   for(const row of layers){
     // Siblings share a branching point. Separate overlapping family spans
     // into different horizontal lanes, leaving room at the card edges.
@@ -193,7 +234,7 @@ export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
         const pair=edge(v.id,other)+'@'+v.g;
         if(!u||connected.has(pair))continue;
         connected.add(pair);
-        links.push({ids:[v.id,other],path:'M'+v.x+' '+v.y+' H'+u.x,partners:true});
+        links.push({ids:[v.id,other],pair:[v,u],partners:true});
       }
       if(!v.parents.length)continue;
       const key=v.parents.map(p=>p.id).join(':');
@@ -213,22 +254,15 @@ export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
     }
     for(const f of families.values()){
       for(const v of f.kids){
-        const {x,y,parents,id}=v, [a,b]=parents;
-        const start=a.y+(b?0:H/2);
-        const end=y-H/2;
+        const {parents,id}=v;
         const delta=f.lane-(lanes.length-1)/2;
-        const bend=y-STEP/2+delta*Math.min(12,(STEP-H-32)/Math.max(1,lanes.length-1));
+        const lane=delta*Math.min(12,(STEP-H-32)/Math.max(1,lanes.length-1));
         const depth=v.branch===undefined ? null : v.g-focus.g;
-        const join=b?'M'+a.x+' '+a.y+' H'+b.x+' ':'';
-        // The two parents, their junction and the child are one traceable path.
-        const stem='M'+f.from+' '+start;
-        const path=join+stem+(x===f.from?' V'+end:
-          depth!==null ? ' V'+(a.y+H/2)+' C'+f.from+' '+(end-18)+' '+x+' '+(a.y+H/2+18)+' '+x+' '+end :
-          ' V'+bend+' H'+x+' V'+end);
-        links.push({ids:[id,...parents.map(n=>n.id)],child:v,path,depth,
-          joint:b?[f.from,start]:null,possible:!!people[id].t.match(/Probable|lead/)});
+        links.push({ids:[id,...parents.map(n=>n.id)],child:v,depth,lane,
+          possible:!!people[id].t.match(/Probable|lead/)});
       }
     }
   }
-  return {focus,nodes,links,primary,ancestors,ancestorCount:ancestors.size,width:max-min+2*bound,height:(layers.length-1)*STEP+2*bound};
+  for(const link of links)Object.assign(link,geometry(link));
+  return {focus,nodes,links,primary,ancestors,ancestorCount:ancestors.size,width,height,dx,dy};
 }

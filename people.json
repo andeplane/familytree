@@ -191,7 +191,7 @@
     "d": "b. 27 Oct 1920  ·  d. 2 Mar 2015",
     "y": "b. 1920  ·  d. 2015",
     "b": "1920",
-    "note": "Born in Holla. Unnamed infant at Fen, identified by matching baptism. Physiotherapist in Porsgrunn, also known as Sigrid Marie Hafreager. Died in Porsgrunn. Possibly the sister who ran Fehns fysikalske institutt with Gunhild. The 1969 interview leaves the sister unnamed.",
+    "note": "Born in Holla. Unnamed infant at Fen, identified by matching baptism. Physiotherapist in Porsgrunn, also known as Sigrid Marie Hafreager. Died in Porsgrunn. Possibly the sister who ran Fehns fysikalske institutt with Gunhild. The 1969 interview leaves the sister unnamed. The infant was person 10 on Fen household list 18. Both answers on the reverse confirm that she lived there and was present on census night.",
     "pa": [
       10,
       11
@@ -268,6 +268,18 @@
       [
         "Telemark Arbeiderblad · 13 Nov 1952 · p. 2",
         "https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarkarbeiderblad_null_null_19521113_31_263_1-1_002_null"
+      ],
+      [
+        "Household list · 0018 Fen",
+        "https://www.digitalarkivet.no/census/rural-residence/bf01073839002530"
+      ],
+      [
+        "The baby at Fen · 1 December 1920",
+        "https://www.digitalarkivet.no/fs10761816210275"
+      ],
+      [
+        "Fen 1920 · Sigrid Marie · reverse",
+        "https://media.digitalarkivet.no/fs10761816210276"
       ]
     ],
     "route": [
@@ -439,7 +451,7 @@
     "d": "b. 31 Dec 1870  ·  d. 3 Jan 1949",
     "y": "b. 1870  ·  d. 1949",
     "b": "1870",
-    "note": "Born at Tufte. Farmer and mine worker. Linked to Vibeto, Fæhn and Fen. The 1897 index conflicts with his baptism on his father’s name. The baptism and census are preferred.",
+    "note": "Born at Tufte. Farmer and mine worker. Linked to Vibeto, Fæhn and Fen. The 1897 index conflicts with his baptism on his father’s name. The baptism and census are preferred. At Fen 26/1, the 1920 return counts eleven residents and eleven present. Eight individual entries survive in the online roster. Holla as a whole lacks about 700 person pages. The notice for Anne Helene Fæhn in Varden names Gunhild and Anders Kr. Fæhn alongside Mildrid and A. H. Fæhn.",
     "pa": [
       20,
       21
@@ -490,6 +502,38 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Fen 1920 · Anders",
+        "https://media.digitalarkivet.no/fs10761816207763"
+      ],
+      [
+        "Household list · 0018 Fen",
+        "https://www.digitalarkivet.no/census/rural-residence/bf01073839002530"
+      ],
+      [
+        "Holla · 1920 census, p. 30",
+        "https://www.digitalarkivet.no/ft10101602020414"
+      ],
+      [
+        "Folketellinga 1920 · Holla, krets 9, husliste 18",
+        "https://www.gamleholla.no/Kilder/FolketellingHolla1920.htm"
+      ],
+      [
+        "Historical Population Register · Missing census pages, p. 2",
+        "https://home.nr.no/~holden/HBR-kilder.pdf#page=2"
+      ],
+      [
+        "Fen 1920 · Anders · reverse",
+        "https://media.digitalarkivet.no/fs10761816207764"
+      ],
+      [
+        "Census · 001 Anders Kristensen Fen",
+        "https://www.digitalarkivet.no/census/person/pf01073839002531"
+      ],
+      [
+        "Varden · 6 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null"
       ]
     ],
     "route": [
@@ -509,12 +553,16 @@
     "d": "b. 28 Mar 1880  ·  d. 10 Jul 1947",
     "y": "b. 1880  ·  d. 1947",
     "b": "1880",
-    "note": "Also Marie, Halvorsdatter or Halvorsen. Grew up at Fæhn. Mother of twelve according to the farm history.",
+    "note": "Also Marie, Halvorsdatter or Halvorsen. Grew up at Fæhn. Mother of twelve according to the farm history. Probably the missing second person on the 1920 Fen list. She was number 2 in 1910. Gard Strøm supplies her name in an editorial note. Her individual slip has not been identified. The notice for Anne Helene Fæhn in Varden names Gunhild and Anders Kr. Fæhn alongside Mildrid and A. H. Fæhn.",
     "pa": [
       22,
       23
     ],
-    "sib": [],
+    "sib": [
+      24200,
+      24201,
+      24202
+    ],
     "half": [],
     "fam": [
       [
@@ -552,6 +600,26 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Household list · 0018 Fen",
+        "https://www.digitalarkivet.no/census/rural-residence/bf01073839002530"
+      ],
+      [
+        "Folketellinga 1920 · Holla, krets 9, husliste 18",
+        "https://www.gamleholla.no/Kilder/FolketellingHolla1920.htm"
+      ],
+      [
+        "Historical Population Register · Missing census pages, p. 2",
+        "https://home.nr.no/~holden/HBR-kilder.pdf#page=2"
+      ],
+      [
+        "A second entry for Sigrid Marie · 19 December 1920",
+        "https://www.digitalarkivet.no/kb20060518010480"
+      ],
+      [
+        "Varden · 6 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null"
       ]
     ],
     "route": [
@@ -954,7 +1022,10 @@
       [
         23,
         [
-          11
+          11,
+          24200,
+          24201,
+          24202
         ],
         "Married 7 Mar 1877"
       ]
@@ -995,7 +1066,7 @@
     "d": "b. 1 Nov 1846  ·  d. 3 Apr 1922",
     "y": "b. 1846  ·  d. 1922",
     "b": "1846",
-    "note": "Farmer and owner at Fen in 1900. Her right to a room was reserved in the 1912 deed.",
+    "note": "Also Anne Helene Fæhn. She owned Fen in 1900 and managed the farm for her absent son in 1910. The 1912 deed reserved her a room in the farmhouse. The handwritten register gives Fen as her residence at death on 3 April 1922. The family notice in Varden is dated Fæhn that same day. She is a candidate for the third person missing from the 1920 list. No surviving slip places her there that night.",
     "pa": [
       46,
       47
@@ -1006,7 +1077,10 @@
       [
         22,
         [
-          11
+          11,
+          24200,
+          24201,
+          24202
         ],
         "Married 7 Mar 1877"
       ]
@@ -1023,6 +1097,38 @@
       [
         "gamleholla.no · 26 FenOvre",
         "https://gamleholla.no/Bygdebok/26_FenOvre.htm"
+      ],
+      [
+        "Household list · 0018 Fen",
+        "https://www.digitalarkivet.no/census/rural-residence/bf01073839002530"
+      ],
+      [
+        "Anne Helene Fæhn · Holla death register, 3 Apr 1922",
+        "https://goto.digitalarkivet.no/kb20051004020636"
+      ],
+      [
+        "Anne Helene · Ministerialbok for Holla prestegjeld, Holla sokn 1907-1923",
+        "https://www.digitalarkivet.no/view/267/pg00000007756903"
+      ],
+      [
+        "001 Anne Helene Fæhn · Folketelling 1910 for 0819 Holla herred",
+        "https://www.digitalarkivet.no/census/person/pf01036524001141"
+      ],
+      [
+        "Varden · 3 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220403_48_79_1-1_004_null"
+      ],
+      [
+        "Varden · 5 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220405_48_81_1-1_004_null"
+      ],
+      [
+        "Varden · 6 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null"
+      ],
+      [
+        "Varden · 8 Apr 1922 · p. 7",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220408_48_84_1-1_007_null"
       ]
     ],
     "route": [
@@ -3359,7 +3465,7 @@
     "d": "",
     "y": "",
     "b": "",
-    "note": "Anders’s mother. Odd Nytrøen is her twin. A family announcement says Berit gained a sister and a brother. The notice names Bodil and Karl of Larvik. The twins’ names come from Anders and later family notices. Anne and Ola Nordby are the parents of Astri and Oda.",
+    "note": "Anders’s mother. Odd Nytrøen is her twin. A family announcement says Berit gained a sister and a brother. The notice names Bodil and Karl of Larvik. The twins’ names come from Anders and later family notices. Anne and Ola Nordby are the parents of Astri and Oda. Her great-aunt, remembered as «tante Astri», was Astrid Nytrøen.",
     "pa": [
       6,
       7
@@ -3759,6 +3865,9 @@
       29
     ],
     "sib": [
+      24100,
+      24101,
+      24102,
       10018,
       10019
     ],
@@ -3926,12 +4035,21 @@
     "d": "b. 31 Mar 1875  ·  d. 14 Nov 1939",
     "y": "b. 1875  ·  d. 1939",
     "b": "1875",
-    "note": "Fisherman at Sørland, Værøy. The 1926 marriage entry for his son describes him as a fish buyer and farmer.",
+    "note": "Fisherman at Sørland, Værøy. The 1926 marriage entry for his son describes him as a fish buyer and farmer. The 1875 census calls him Ludvig. His older brother had the same three given names and died in 1873.",
     "pa": [
       48,
       49
     ],
-    "sib": [],
+    "sib": [
+      24000,
+      54,
+      24001,
+      24002,
+      24003,
+      24004,
+      24005,
+      24006
+    ],
     "half": [],
     "fam": [
       [
@@ -3966,6 +4084,14 @@
       [
         "Marriage register · pv00000000622548",
         "https://www.digitalarkivet.no/view/327/pv00000000622548"
+      ],
+      [
+        "Census · 007 Ludvig Kristensen",
+        "https://www.digitalarkivet.no/census/person/pf01052433000324"
+      ],
+      [
+        "Burial · Johannes Ludvig Marius Christensen",
+        "https://www.digitalarkivet.no/view/267/pg00000000500092"
       ]
     ],
     "route": [
@@ -4146,7 +4272,7 @@
     "d": "b. 22 Sep 1858  ·  d. 17 Jul 1936",
     "y": "b. 1858  ·  d. 1936",
     "b": "1858",
-    "note": "Teacher at Hornset. Baptism, confirmation and marriage support 22 September. The 1910 and 1920 censuses give 2 September and the death index differs on year.",
+    "note": "Teacher at Hornset. Baptism, confirmation and marriage support 22 September. The 1910 and 1920 censuses give 2 September and the death index differs on year. Three children were born before the twins, Sigrid in 1892, Ingebjørg in 1894 and Eivind in 1896.",
     "pa": [
       56,
       57
@@ -4157,6 +4283,9 @@
       [
         29,
         [
+          24100,
+          24101,
+          24102,
           14,
           10018,
           10019
@@ -4196,6 +4325,18 @@
       [
         "Marriage register · pv00000004458242",
         "https://www.digitalarkivet.no/view/327/pv00000004458242"
+      ],
+      [
+        "Baptism · Sigrid",
+        "https://www.digitalarkivet.no/view/255/pd00000001927961"
+      ],
+      [
+        "Baptism · Ingebjørg",
+        "https://www.digitalarkivet.no/view/255/pd00000001928228"
+      ],
+      [
+        "Baptism · Eivind",
+        "https://www.digitalarkivet.no/view/255/pd00000001928384"
       ]
     ],
     "route": [
@@ -4216,17 +4357,24 @@
     "d": "b. 20 Jan 1862  ·  d. 8 Sep 1943",
     "y": "b. 1862  ·  d. 1943",
     "b": "1862",
-    "note": "From Strandseje, Stor-Elvdal. Also Olava. The 1900 census records handicrafts and household work at Hornset school.",
+    "note": "From Strandseje, Stor-Elvdal. Also Olava. The 1900 census records handicrafts and household work at Hornset school. Three children were born before the twins, Sigrid in 1892, Ingebjørg in 1894 and Eivind in 1896. At Hansstuen in 1865. Probably the Olava Ingeborg fostered at Bratbakken in 1875. In 1891 she worked at Hornset.",
     "pa": [
       58,
       59
     ],
-    "sib": [],
+    "sib": [
+      24110,
+      24111,
+      24112
+    ],
     "half": [],
     "fam": [
       [
         28,
         [
+          24100,
+          24101,
+          24102,
           14,
           10018,
           10019
@@ -4258,6 +4406,30 @@
       [
         "Marriage register · pv00000000127331",
         "https://www.digitalarkivet.no/view/327/pv00000000127331"
+      ],
+      [
+        "Baptism · Sigrid",
+        "https://www.digitalarkivet.no/view/255/pd00000001927961"
+      ],
+      [
+        "Baptism · Ingebjørg",
+        "https://www.digitalarkivet.no/view/255/pd00000001928228"
+      ],
+      [
+        "Baptism · Eivind",
+        "https://www.digitalarkivet.no/view/255/pd00000001928384"
+      ],
+      [
+        "Census · 006 Olava Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01038047006619"
+      ],
+      [
+        "Census · 004 Olava Ingeborg Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01052078001586"
+      ],
+      [
+        "Census · 012 Ingeborg Olava Strand",
+        "https://www.digitalarkivet.no/census/person/pf01052744000507"
       ]
     ],
     "route": [
@@ -4404,7 +4576,7 @@
     "d": "b. 12 Apr 1830  ·  d. 19 Dec 1903",
     "y": "b. 1830  ·  d. 1903",
     "b": "1830",
-    "note": "Fisherman and tenant farmer, Sørland.",
+    "note": "Fisherman and tenant farmer, Sørland. Anne descends from this couple through two sons, Johan Petter Edvard and Johannes Ludvig Marius, born in 1860 and 1875.",
     "pa": [
       96,
       97
@@ -4415,7 +4587,15 @@
       [
         49,
         [
-          24
+          24000,
+          54,
+          24001,
+          24002,
+          24003,
+          24004,
+          24005,
+          24,
+          24006
         ],
         "Married 11 Oct 1857"
       ]
@@ -4436,6 +4616,14 @@
       [
         "Marriage register · pv00000001044654",
         "https://www.digitalarkivet.no/view/327/pv00000001044654"
+      ],
+      [
+        "Baptism · Johan Petter Edvard",
+        "https://www.digitalarkivet.no/view/255/pd00000003012211"
+      ],
+      [
+        "Baptism · Johannes Ludvig Marius",
+        "https://www.digitalarkivet.no/view/255/pd00000003014110"
       ]
     ],
     "route": [
@@ -4454,10 +4642,10 @@
     "r": "3× great-grandmother",
     "a": true,
     "t": "",
-    "d": "bapt. 30 Jun 1834  ·  d. 15 Apr 1917",
-    "y": "bapt. 1834  ·  d. 1917",
+    "d": "b. 30 Jun 1834  ·  d. 15 Apr 1917",
+    "y": "b. 1834  ·  d. 1917",
     "b": "1834",
-    "note": "Baptized 25 July. The confirmation and baptism resolve inconsistent ages in later sources.",
+    "note": "Baptized 25 July. The confirmation and baptism resolve inconsistent ages in later sources. Anne descends from this couple through two sons, Johan Petter Edvard and Johannes Ludvig Marius, born in 1860 and 1875.",
     "pa": [
       98,
       99
@@ -4468,7 +4656,15 @@
       [
         48,
         [
-          24
+          24000,
+          54,
+          24001,
+          24002,
+          24003,
+          24004,
+          24005,
+          24,
+          24006
         ],
         "Married 11 Oct 1857"
       ]
@@ -4497,6 +4693,14 @@
       [
         "Marriage register · pv00000000352976",
         "https://www.digitalarkivet.no/view/327/pv00000000352976"
+      ],
+      [
+        "Baptism · Johan Petter Edvard",
+        "https://www.digitalarkivet.no/view/255/pd00000003012211"
+      ],
+      [
+        "Census · 007 Ludvig Kristensen",
+        "https://www.digitalarkivet.no/census/person/pf01052433000324"
       ]
     ],
     "route": [
@@ -4712,16 +4916,28 @@
     "asParent": "Mother"
   },
   "54": {
-    "n": "Johan Petter Kristensen",
+    "n": "Johan Petter Edvard Kristensen",
     "r": "3× great-grandfather",
     "a": true,
     "t": "",
-    "d": "b. c. 1860  ·  d. 27 Jun 1917",
-    "y": "b. c. 1860  ·  d. 1917",
+    "d": "b. 10 Aug 1860  ·  d. 27 Jun 1917",
+    "y": "b. 1860  ·  d. 1917",
     "b": "1860",
-    "note": "Fisherman and farmer on Værøy.",
-    "pa": [],
-    "sib": [],
+    "note": "Fisherman and farmer at Sørland. His baptism and confirmation identify Christen Olai and Bolette Andrea as his parents. In 1875 he and his younger brother Ludvig are in the same household. The baptism gives 10 August, while the 1910 entry tentatively reads 10 July.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      24000,
+      24001,
+      24002,
+      24003,
+      24004,
+      24005,
+      24,
+      24006
+    ],
     "half": [],
     "fam": [
       [
@@ -4748,6 +4964,18 @@
       [
         "Marriage register · pv00000000622272",
         "https://www.digitalarkivet.no/view/327/pv00000000622272"
+      ],
+      [
+        "Baptism · Johan Petter Edvard",
+        "https://www.digitalarkivet.no/view/255/pd00000003012211"
+      ],
+      [
+        "Confirmation · Boletta Andrea Vold",
+        "https://www.digitalarkivet.no/view/279/pk00000000262092"
+      ],
+      [
+        "Census · 007 Ludvig Kristensen",
+        "https://www.digitalarkivet.no/census/person/pf01052433000324"
       ]
     ],
     "route": [
@@ -4926,20 +5154,30 @@
     "r": "3× great-grandfather",
     "a": true,
     "t": "",
-    "d": "",
-    "y": "",
-    "b": "",
-    "note": "Cottager at Strandseje, father of Ingeborg Olava.",
-    "pa": [],
-    "sib": [],
+    "d": "b. 20 Sep 1820",
+    "y": "b. 1820",
+    "b": "1820",
+    "note": "Cottager at Strandseje, father of Ingeborg Olava. The 1836 confirmation gives both parents and date of birth. The baptism index is uncertain about his father’s name. The 1848 marriage names Hans Olsen. The link to the 1820 birth rests on the combination of records.",
+    "pa": [
+      116,
+      117
+    ],
+    "sib": [
+      24115,
+      24116,
+      24117
+    ],
     "half": [],
     "fam": [
       [
         59,
         [
+          24110,
+          24111,
+          24112,
           29
         ],
-        ""
+        "Married 29 Jun 1848"
       ]
     ],
     "src": [
@@ -4950,6 +5188,38 @@
       [
         "Marriage register · pv00000004458242",
         "https://www.digitalarkivet.no/view/327/pv00000004458242"
+      ],
+      [
+        "Marriage · Ole Hansen",
+        "https://www.digitalarkivet.no/view/327/pv00000008901492"
+      ],
+      [
+        "Census · 006 Olava Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01038047006619"
+      ],
+      [
+        "Baptism · Anne Olsdr",
+        "https://www.digitalarkivet.no/view/255/pd00000038733305"
+      ],
+      [
+        "Baptism · Hans Olsen",
+        "https://www.digitalarkivet.no/view/255/pd00000038734010"
+      ],
+      [
+        "Baptism · Eline",
+        "https://www.digitalarkivet.no/view/255/pd00000033521500"
+      ],
+      [
+        "Åmot 1836 · Ole Hansen’s confirmation, p. 654",
+        "https://goto.digitalarkivet.no/kb20070603350077"
+      ],
+      [
+        "Baptism · Ole",
+        "https://www.digitalarkivet.no/view/255/pd00000043933474"
+      ],
+      [
+        "Ole and Inger · Marriage no. 15, p. 200",
+        "https://goto.digitalarkivet.no/kb20070126630228"
       ]
     ],
     "route": [
@@ -4971,23 +5241,61 @@
     "d": "",
     "y": "",
     "b": "",
-    "note": "At Strandseje in 1862.",
-    "pa": [],
+    "note": "At Strandseje in 1862. Her marriage names only her father’s given name, Even. Inger born 10 January 1823 and confirmed in 1838 is a possible match. The parents on that record remain tentative.",
+    "pa": [
+      118,
+      119
+    ],
     "sib": [],
     "half": [],
     "fam": [
       [
         58,
         [
+          24110,
+          24111,
+          24112,
           29
         ],
-        ""
+        "Married 29 Jun 1848"
       ]
     ],
     "src": [
       [
         "Baptism register · pd00000030861010",
         "https://www.digitalarkivet.no/view/255/pd00000030861010"
+      ],
+      [
+        "Marriage · Ole Hansen",
+        "https://www.digitalarkivet.no/view/327/pv00000008901492"
+      ],
+      [
+        "Census · 006 Olava Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01038047006619"
+      ],
+      [
+        "Baptism · Anne Olsdr",
+        "https://www.digitalarkivet.no/view/255/pd00000038733305"
+      ],
+      [
+        "Baptism · Hans Olsen",
+        "https://www.digitalarkivet.no/view/255/pd00000038734010"
+      ],
+      [
+        "Baptism · Eline",
+        "https://www.digitalarkivet.no/view/255/pd00000033521500"
+      ],
+      [
+        "Baptism · Inger",
+        "https://www.digitalarkivet.no/view/255/pd00000043934938"
+      ],
+      [
+        "Åmot 1838 · Inger Evensdatter’s confirmation, p. 661",
+        "https://goto.digitalarkivet.no/kb20070603350080"
+      ],
+      [
+        "Ole and Inger · Marriage no. 15, p. 200",
+        "https://goto.digitalarkivet.no/kb20070126630228"
       ]
     ],
     "route": [
@@ -5009,7 +5317,7 @@
     "d": "b. 30 Mar 1842  ·  d. 27 Nov 1901",
     "y": "b. 1842  ·  d. 1901",
     "b": "1842",
-    "note": "Born at Nedre Lombnes. Farmer and timber supervisor. Midwife Kari Quernes baptized him at home.",
+    "note": "Born at Nedre Lombnes. Farmer and master timberman. Midwife Kari Quernes baptized him at home.",
     "pa": [
       120,
       121
@@ -5320,10 +5628,10 @@
     "r": "4× great-grandfather",
     "a": true,
     "t": "",
-    "d": "",
-    "y": "",
+    "d": "d. 29 Jan 1881",
+    "y": "d. 1881",
     "b": "",
-    "note": "Named as Bolette’s father at her marriage. Parish clerk and schoolmaster. Also Wold. Married Bolette in November 1828.",
+    "note": "Named as Bolette’s father at her marriage. Parish clerk and schoolmaster. Also Wold. Married Bolette in November 1828. The 1881 death register calls him a church singer and teacher from Flakstad. The ages in the marriage and burial entries imply different birth years, around 1805–07.",
     "pa": [],
     "sib": [],
     "half": [],
@@ -5352,6 +5660,10 @@
       [
         "slekt.net · pil",
         "https://slekt.net/tng/getperson.php?personID=I39534&tree=1"
+      ],
+      [
+        "Burial · Johannes Larsen Vold",
+        "https://www.digitalarkivet.no/view/267/pg00000000523171"
       ]
     ],
     "route": [
@@ -14410,12 +14722,15 @@
     "d": "b. 1 Sep 1898  ·  d. 9 Dec 1991",
     "y": "b. 1898  ·  d. 1991",
     "b": "1898",
-    "note": "Twin of Odd, aunt to Bodil. In 1920 she taught in Hammerfest. Very likely the older Tante Astri remembered by Anne.",
+    "note": "Anders confirms that Anne’s «tante Astri» was Astrid Nytrøen, Odd’s twin and Bodil’s aunt. She taught in Hammerfest in 1920. In 1934 the bridge magazine listed Astrid and Yngvar Nytrøen as a pair from Hammerfest.",
     "pa": [
       28,
       29
     ],
     "sib": [
+      24100,
+      24101,
+      24102,
       14,
       10019
     ],
@@ -14445,6 +14760,10 @@
       [
         "Marriage register · pv00000000127331",
         "https://www.digitalarkivet.no/view/327/pv00000000127331"
+      ],
+      [
+        "Nordisk Bridge Magasin · no. 9, 1934, pp. 3–4",
+        "https://www.bridgemagasiner.no/var/fckeditor/bridgemagasiner/file/Nordisk%20Bridgemagasin/1934/nbm_9_1934.pdf#page=6"
       ]
     ],
     "route": [
@@ -14468,12 +14787,15 @@
     "d": "b. 18 Dec 1901  ·  d. 25 Oct 1982",
     "y": "b. 1901  ·  d. 1982",
     "b": "1901",
-    "note": "Younger brother of the twins. Student at Elverum teachers’ college in 1920.",
+    "note": "Younger brother of the twins. Student at Elverum teachers’ college in 1920. A national bridge tournament report in 1934 lists Astrid and Yngvar Nytrøen together under Hammerfest.",
     "pa": [
       28,
       29
     ],
     "sib": [
+      24100,
+      24101,
+      24102,
       14,
       10018
     ],
@@ -14499,6 +14821,10 @@
       [
         "Marriage register · pv00000000127331",
         "https://www.digitalarkivet.no/view/327/pv00000000127331"
+      ],
+      [
+        "Nordisk Bridge Magasin · no. 9, 1934, pp. 3–4",
+        "https://www.bridgemagasiner.no/var/fckeditor/bridgemagasiner/file/Nordisk%20Bridgemagasin/1934/nbm_9_1934.pdf#page=6"
       ]
     ],
     "route": [
@@ -15167,7 +15493,7 @@
     "d": "b. 5 Dec 1897  ·  d. 11 Feb 1968",
     "y": "b. 1897  ·  d. 1968",
     "b": "1897",
-    "note": "At Rauhaug, later ran a factory at Fen.",
+    "note": "At Rauhaug, later ran a factory at Fen. Possibly the agronomist Halvor Fæhn at Ulleren in Øvre Eiker in 1920. The census gives 7 December, two days later than the 5 December birth recorded at baptism.",
     "pa": [
       10,
       11
@@ -15212,6 +15538,22 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Baptism · Halvor",
+        "https://www.digitalarkivet.no/view/255/pd00000019148614"
+      ],
+      [
+        "Census · 009 Halvor Fæhn",
+        "https://www.digitalarkivet.no/census/person/pf01073787003368"
+      ],
+      [
+        "Ulleren 1920 · Halvor Fæhn",
+        "https://media.digitalarkivet.no/fs10761810604425"
+      ],
+      [
+        "Ulleren 1920 · Halvor Fæhn · reverse",
+        "https://media.digitalarkivet.no/fs10761810604426"
       ]
     ],
     "route": [
@@ -15271,6 +15613,18 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Fen 1920 · Kristen",
+        "https://media.digitalarkivet.no/fs10761816207525"
+      ],
+      [
+        "Fen 1920 · Kristen · reverse",
+        "https://media.digitalarkivet.no/fs10761816207526"
+      ],
+      [
+        "Census · 003 Kristen Andersen Fen",
+        "https://www.digitalarkivet.no/census/person/pf01073839002532"
       ]
     ],
     "route": [
@@ -15339,6 +15693,18 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Fen 1920 · Thor",
+        "https://media.digitalarkivet.no/fs10761816207489"
+      ],
+      [
+        "Fen 1920 · Thor · reverse",
+        "https://media.digitalarkivet.no/fs10761816207490"
+      ],
+      [
+        "Census · 004 Thor Andersen Fen",
+        "https://www.digitalarkivet.no/census/person/pf01073839002533"
       ]
     ],
     "route": [
@@ -15362,7 +15728,7 @@
     "d": "b. 29 May 1904  ·  d. 16 Apr 1964",
     "y": "b. 1904  ·  d. 1964",
     "b": "1904",
-    "note": "Possible sponsor at Sigrid’s baptism.",
+    "note": "Possible sponsor at Sigrid’s baptism. She followed Thor and preceded Ingeborg in 1910. This makes her a candidate for the empty fifth place at Fen in 1920. No individual slip confirms this.",
     "pa": [
       10,
       11
@@ -15398,6 +15764,18 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Census · 002 Gunhild Halvorsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01036524002655"
+      ],
+      [
+        "Household list · 0018 Fen",
+        "https://www.digitalarkivet.no/census/rural-residence/bf01073839002530"
+      ],
+      [
+        "Folketellinga 1920 · Holla, krets 9, husliste 18",
+        "https://www.gamleholla.no/Kilder/FolketellingHolla1920.htm"
       ]
     ],
     "route": [
@@ -15452,6 +15830,18 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Fen 1920 · Ingeborg Kristine",
+        "https://media.digitalarkivet.no/fs10761816210331"
+      ],
+      [
+        "Fen 1920 · Ingeborg Kristine · reverse",
+        "https://media.digitalarkivet.no/fs10761816210332"
+      ],
+      [
+        "Census · 006 Ingeborg Kristine Andersen Fen",
+        "https://www.digitalarkivet.no/census/person/pf01073839002534"
       ]
     ],
     "route": [
@@ -15515,6 +15905,18 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Fen 1920 · Agnes Kirstine",
+        "https://media.digitalarkivet.no/fs10761816210357"
+      ],
+      [
+        "Fen 1920 · Agnes Kirstine · reverse",
+        "https://media.digitalarkivet.no/fs10761816210358"
+      ],
+      [
+        "Census · 007 Agnes Kirstine Andersen Fen",
+        "https://www.digitalarkivet.no/census/person/pf01073839002535"
       ]
     ],
     "route": [
@@ -15574,6 +15976,18 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Fen 1920 · Maren Esther",
+        "https://media.digitalarkivet.no/fs10761816210187"
+      ],
+      [
+        "Fen 1920 · Maren Esther · reverse",
+        "https://media.digitalarkivet.no/fs10761816210188"
+      ],
+      [
+        "Census · 008 Maren Esther Andersen Fen",
+        "https://www.digitalarkivet.no/census/person/pf01073839002536"
       ]
     ],
     "route": [
@@ -15645,6 +16059,18 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Fen 1920 · Ragnhild",
+        "https://media.digitalarkivet.no/fs10761816210249"
+      ],
+      [
+        "Fen 1920 · Ragnhild · reverse",
+        "https://media.digitalarkivet.no/fs10761816210250"
+      ],
+      [
+        "Census · 009 Ragnhild Andersen Fen",
+        "https://www.digitalarkivet.no/census/person/pf01073839002537"
       ]
     ],
     "route": [
@@ -15732,6 +16158,10 @@
       [
         "Marriage register · pv00000010996238",
         "https://www.digitalarkivet.no/view/327/pv00000010996238"
+      ],
+      [
+        "Varden · 6 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null"
       ]
     ],
     "route": [
@@ -16690,7 +17120,7 @@
     "d": "b. 3 Aug 1903",
     "y": "b. 1903",
     "b": "1903",
-    "note": "Dairy worker at Lomness in the 1920 census.",
+    "note": "The 1920 census lists her as a milkmaid at Lomness.",
     "pa": [
       30,
       31
@@ -34819,5 +35249,1551 @@
     ],
     "shared": [],
     "asParent": "Mother"
+  },
+  "24000": {
+    "n": "Christoffer Berner Kristensen",
+    "r": "Great-great-great-uncle",
+    "a": false,
+    "t": "",
+    "d": "b. 29 Sep 1858",
+    "y": "b. 1858",
+    "b": "1858",
+    "note": "Home baptism. The 1875 census lists him as helping his father. The register gives the child’s first names. The patronymic follows the family’s usage.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      54,
+      24001,
+      24002,
+      24003,
+      24004,
+      24005,
+      24,
+      24006
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Christoffer Berner",
+        "https://www.digitalarkivet.no/view/255/pd00000003011941"
+      ],
+      [
+        "Census · 007 Ludvig Kristensen",
+        "https://www.digitalarkivet.no/census/person/pf01052433000324"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      24000
+    ],
+    "shared": [
+      48,
+      49
+    ]
+  },
+  "24001": {
+    "n": "Pauline Margrethe",
+    "r": "Great-great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 16 Dec 1862",
+    "y": "b. 1862",
+    "b": "1862",
+    "note": "Baptized 15 February 1863. Only given names appear at baptism.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      24000,
+      54,
+      24002,
+      24003,
+      24004,
+      24005,
+      24,
+      24006
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Pauline Margrethe",
+        "https://www.digitalarkivet.no/view/255/pd00000003012441"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      24001
+    ],
+    "shared": [
+      48,
+      49
+    ]
+  },
+  "24002": {
+    "n": "Christine Birgitte Kristensdatter",
+    "r": "Great-great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 24 Feb 1865",
+    "y": "b. 1865",
+    "b": "1865",
+    "note": "Baptized 17 April 1865. Listed as Kristine in 1875. The register gives the child’s first names. The patronymic follows the family’s usage.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      24000,
+      54,
+      24001,
+      24003,
+      24004,
+      24005,
+      24,
+      24006
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Christine Birgitte",
+        "https://www.digitalarkivet.no/view/255/pd00000003012676"
+      ],
+      [
+        "Census · 007 Ludvig Kristensen",
+        "https://www.digitalarkivet.no/census/person/pf01052433000324"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      24002
+    ],
+    "shared": [
+      48,
+      49
+    ]
+  },
+  "24003": {
+    "n": "Johannes Ludvig Marius Christensen",
+    "r": "Great-great-great-uncle",
+    "a": false,
+    "t": "",
+    "d": "b. 26 Dec 1867  ·  d. 21 Mar 1873",
+    "y": "b. 1867  ·  d. 1873",
+    "b": "1867",
+    "note": "Died in Sørland on 21 March 1873. The dates give an age of five, though the burial index says six. He was buried on 6 April. A younger brother received the same names in 1875.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      24000,
+      54,
+      24001,
+      24002,
+      24004,
+      24005,
+      24,
+      24006
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Johannes Ludvig Marius",
+        "https://www.digitalarkivet.no/view/255/pd00000003013103"
+      ],
+      [
+        "Burial · Johannes Ludvig Marius Christensen",
+        "https://www.digitalarkivet.no/view/267/pg00000000500092"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      24003
+    ],
+    "shared": [
+      48,
+      49
+    ]
+  },
+  "24004": {
+    "n": "Else Christine",
+    "r": "Great-great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 4 Feb 1871",
+    "y": "b. 1871",
+    "b": "1871",
+    "note": "The minister noted that she died before her home baptism could be confirmed in church. Only given names appear at baptism.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      24000,
+      54,
+      24001,
+      24002,
+      24003,
+      24005,
+      24,
+      24006
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Else Christine",
+        "https://www.digitalarkivet.no/view/255/pd00000003013455"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      24004
+    ],
+    "shared": [
+      48,
+      49
+    ]
+  },
+  "24005": {
+    "n": "Jensine Ofredia Kristensdatter",
+    "r": "Great-great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 9 Mar 1872",
+    "y": "b. 1872",
+    "b": "1872",
+    "note": "Listed as Jensine in the 1875 household. The register gives the child’s first names. The patronymic follows the family’s usage.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      24000,
+      54,
+      24001,
+      24002,
+      24003,
+      24004,
+      24,
+      24006
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Jensine Ofredia",
+        "https://www.digitalarkivet.no/view/255/pd00000003013596"
+      ],
+      [
+        "Census · 007 Ludvig Kristensen",
+        "https://www.digitalarkivet.no/census/person/pf01052433000324"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      24005
+    ],
+    "shared": [
+      48,
+      49
+    ]
+  },
+  "24006": {
+    "n": "Hansine Elida",
+    "r": "Great-great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 29 Mar 1878",
+    "y": "b. 1878",
+    "b": "1878",
+    "note": "Baptized at home on 2 April. Only given names appear at baptism.",
+    "pa": [
+      48,
+      49
+    ],
+    "sib": [
+      24000,
+      54,
+      24001,
+      24002,
+      24003,
+      24004,
+      24005,
+      24
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Hansine Elida",
+        "https://www.digitalarkivet.no/view/255/pd00000003014670"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      24006
+    ],
+    "shared": [
+      48,
+      49
+    ]
+  },
+  "24100": {
+    "n": "Sigrid Nytrøen",
+    "r": "Great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 18 Mar 1892  ·  d. 21 Feb 1972",
+    "y": "b. 1892  ·  d. 1972",
+    "b": "1892",
+    "note": "Older sister of Odd and Astrid. She was a nanny at Brotun in 1920 and married Ole Noren in 1921. A different Sigrid Nytrøen was Bodil’s sister.",
+    "pa": [
+      28,
+      29
+    ],
+    "sib": [
+      24101,
+      24102,
+      14,
+      10018,
+      10019
+    ],
+    "half": [],
+    "fam": [
+      [
+        24103,
+        [],
+        "Married 23 Jul 1921"
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Sigrid",
+        "https://www.digitalarkivet.no/view/255/pd00000001927961"
+      ],
+      [
+        "Marriage · Sigrid Nytrøen",
+        "https://www.digitalarkivet.no/view/327/pv00000003351686"
+      ],
+      [
+        "Death index · Sigrid Noren",
+        "https://www.digitalarkivet.no/view/387/pc00000002089412"
+      ],
+      [
+        "Census · 005 Sigrid Nytrøen",
+        "https://www.digitalarkivet.no/census/person/pf01073725001020"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      28,
+      24100
+    ],
+    "shared": [
+      28,
+      29
+    ]
+  },
+  "24101": {
+    "n": "Ingebjørg Nytrøen",
+    "r": "Great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 4 Feb 1894  ·  d. 14 Jul 1989",
+    "y": "b. 1894  ·  d. 1989",
+    "b": "1894",
+    "note": "Teacher at Rød school in Åmot in 1920.",
+    "pa": [
+      28,
+      29
+    ],
+    "sib": [
+      24100,
+      24102,
+      14,
+      10018,
+      10019
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Ingebjørg",
+        "https://www.digitalarkivet.no/view/255/pd00000001928228"
+      ],
+      [
+        "Census · 001 Ingebjørg Nytrøen",
+        "https://www.digitalarkivet.no/census/person/pf01073722003694"
+      ],
+      [
+        "Death index · Ingebjørg Nytrøen",
+        "https://www.digitalarkivet.no/view/387/pc00000003414919"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      28,
+      24101
+    ],
+    "shared": [
+      28,
+      29
+    ]
+  },
+  "24102": {
+    "n": "Eivind Olsen Nytrøen",
+    "r": "Great-great-uncle",
+    "a": false,
+    "t": "",
+    "d": "b. 2 Jul 1896  ·  d. 6 Nov 1918",
+    "y": "b. 1896  ·  d. 1918",
+    "b": "1896",
+    "note": "Teacher. Eivind and Dagny married on his deathbed. The Veldre clerk recorded that he died two hours after the ceremony. The marriage index misreads the surname. A second parish lists 2 November and unmarried. The two local records in Veldre carry more weight.",
+    "pa": [
+      28,
+      29
+    ],
+    "sib": [
+      24100,
+      24101,
+      14,
+      10018,
+      10019
+    ],
+    "half": [],
+    "fam": [
+      [
+        24104,
+        [],
+        "Married 6 Nov 1918"
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Eivind",
+        "https://www.digitalarkivet.no/view/255/pd00000001928384"
+      ],
+      [
+        "Veldre · Clerk’s copy, marriage no. 12",
+        "https://goto.digitalarkivet.no/kb20060724020544"
+      ],
+      [
+        "Eivind and Dagny · Veldre, marriage no. 12, p. 173",
+        "https://goto.digitalarkivet.no/kb20050103020647"
+      ],
+      [
+        "Marriage · Eivind Olsen Nytrøm",
+        "https://www.digitalarkivet.no/view/327/pv00000005076506"
+      ],
+      [
+        "Burial · Eivin Olsen Nytrøon Lærer",
+        "https://www.digitalarkivet.no/view/267/pg00000003125806"
+      ],
+      [
+        "Veldre · Burial register for Eivind, p. 215",
+        "https://goto.digitalarkivet.no/kb20050103020678"
+      ],
+      [
+        "Burial · Eivind Nytrøen",
+        "https://www.digitalarkivet.no/view/267/pg00000004010584"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      28,
+      24102
+    ],
+    "shared": [
+      28,
+      29
+    ]
+  },
+  "24103": {
+    "n": "Ole Noren",
+    "r": "By marriage or partnership",
+    "a": false,
+    "t": "",
+    "d": "b. 1878",
+    "y": "b. 1878",
+    "b": "1878",
+    "note": "Construction worker. Husband of Sigrid Nytrøen.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        24100,
+        [],
+        "Married 23 Jul 1921"
+      ]
+    ],
+    "src": [
+      [
+        "Marriage · Sigrid Nytrøen",
+        "https://www.digitalarkivet.no/view/327/pv00000003351686"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      28,
+      24100,
+      24103
+    ],
+    "shared": []
+  },
+  "24104": {
+    "n": "Dagny Marie Winther",
+    "r": "By marriage or partnership",
+    "a": false,
+    "t": "",
+    "d": "b. 9 May 1892  ·  d. 3 Apr 1982",
+    "y": "b. 1892  ·  d. 1982",
+    "b": "1892",
+    "note": "Teacher from Fredrikshald. In 1920 her surname was Winther-Nytrøen. That census gives 1892, while the marriage index gives 1893. The 1924 entry for her marriage to Finn Lier Tholander supports 1892.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        24102,
+        [],
+        "Married 6 Nov 1918"
+      ]
+    ],
+    "src": [
+      [
+        "Veldre · Clerk’s copy, marriage no. 12",
+        "https://goto.digitalarkivet.no/kb20060724020544"
+      ],
+      [
+        "Marriage · Eivind Olsen Nytrøm",
+        "https://www.digitalarkivet.no/view/327/pv00000005076506"
+      ],
+      [
+        "Census · 001 Dagny Marie Winther-Nytrøen",
+        "https://www.digitalarkivet.no/census/person/pf01073823000630"
+      ],
+      [
+        "Dagny’s second marriage · no. 19, p. 19",
+        "https://goto.digitalarkivet.no/kb10081612120022"
+      ],
+      [
+        "Death index · Dagny Marie Tholander",
+        "https://www.digitalarkivet.no/view/387/pc00000003794017"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      28,
+      24102,
+      24104
+    ],
+    "shared": []
+  },
+  "24110": {
+    "n": "Anne Olsdatter",
+    "r": "Great-great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 24 Sep 1849",
+    "y": "b. 1849",
+    "b": "1849",
+    "note": "Daughter of Ole and Inger. The 1865 census places her at Hansstuen.",
+    "pa": [
+      58,
+      59
+    ],
+    "sib": [
+      24111,
+      24112,
+      29
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Anne Olsdr",
+        "https://www.digitalarkivet.no/view/255/pd00000038733305"
+      ],
+      [
+        "Census · 006 Olava Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01038047006619"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      24110
+    ],
+    "shared": [
+      58,
+      59
+    ]
+  },
+  "24111": {
+    "n": "Hans Olsen",
+    "r": "Great-great-great-uncle",
+    "a": false,
+    "t": "",
+    "d": "b. 2 Jan 1852",
+    "y": "b. 1852",
+    "b": "1852",
+    "note": "Baptized 8 February 1852. Listed with his parents and sisters in 1865.",
+    "pa": [
+      58,
+      59
+    ],
+    "sib": [
+      24110,
+      24112,
+      29
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Hans Olsen",
+        "https://www.digitalarkivet.no/view/255/pd00000038734010"
+      ],
+      [
+        "Census · 006 Olava Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01038047006619"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      24111
+    ],
+    "shared": [
+      58,
+      59
+    ]
+  },
+  "24112": {
+    "n": "Eline Olsdatter",
+    "r": "Great-great-great-aunt",
+    "a": false,
+    "t": "",
+    "d": "b. 25 May 1860",
+    "y": "b. 1860",
+    "b": "1860",
+    "note": "Older sister of Ingeborg Olava at Hansstuen.",
+    "pa": [
+      58,
+      59
+    ],
+    "sib": [
+      24110,
+      24111,
+      29
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Eline",
+        "https://www.digitalarkivet.no/view/255/pd00000033521500"
+      ],
+      [
+        "Census · 006 Olava Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01038047006619"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      24112
+    ],
+    "shared": [
+      58,
+      59
+    ]
+  },
+  "116": {
+    "n": "Hans Olsen",
+    "r": "4× great-grandfather",
+    "a": true,
+    "t": "Probable link",
+    "d": "b. c. 1788  ·  d. 29 Jun 1867",
+    "y": "b. c. 1788  ·  d. 1867",
+    "b": "1788",
+    "note": "Named as Ole’s father at marriage. Probably the smith at Rasten who married Anne in 1819, baptized 10 August 1788. The Strand burial gives age 79. The age of the widower at Hansstuen in 1865 conflicts.",
+    "pa": [
+      232,
+      233
+    ],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        117,
+        [
+          58,
+          24115,
+          24116,
+          24117
+        ],
+        "Married 7 Nov 1819"
+      ]
+    ],
+    "src": [
+      [
+        "Marriage · Ole Hansen",
+        "https://www.digitalarkivet.no/view/327/pv00000008901492"
+      ],
+      [
+        "Åmot 1836 · Ole Hansen’s confirmation, p. 654",
+        "https://goto.digitalarkivet.no/kb20070603350077"
+      ],
+      [
+        "Marriage · Hans Olsen",
+        "https://www.digitalarkivet.no/view/327/pv00000009579498"
+      ],
+      [
+        "Baptism · Hans",
+        "https://www.digitalarkivet.no/view/255/pd00000044522418"
+      ],
+      [
+        "Confirmation · Hans Olsen",
+        "https://www.digitalarkivet.no/view/279/pk00000003157784"
+      ],
+      [
+        "Census · 108 Hans Olsen",
+        "https://www.digitalarkivet.no/census/person/pf01058245002483"
+      ],
+      [
+        "Burial · Hans Olsen",
+        "https://www.digitalarkivet.no/view/267/pg00000003783465"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      116
+    ],
+    "shared": [],
+    "asParent": "Father"
+  },
+  "117": {
+    "n": "Anne Knudsdatter",
+    "r": "4× great-grandmother",
+    "a": true,
+    "t": "Probable link",
+    "d": "b. c. 1785  ·  d. 1 Apr 1832",
+    "y": "b. c. 1785  ·  d. 1832",
+    "b": "1785",
+    "note": "Named in Ole’s confirmation. She probably married Hans Olsen of Rasten. An Anne Knudsdatter died at Hovdenæsset aged 47. She may be the Anne baptized on 19 June 1785 and confirmed on 20 April 1800.",
+    "pa": [
+      234,
+      235
+    ],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        116,
+        [
+          58,
+          24115,
+          24116,
+          24117
+        ],
+        "Married 7 Nov 1819"
+      ]
+    ],
+    "src": [
+      [
+        "Åmot 1836 · Ole Hansen’s confirmation, p. 654",
+        "https://goto.digitalarkivet.no/kb20070603350077"
+      ],
+      [
+        "Baptism · Ole",
+        "https://www.digitalarkivet.no/view/255/pd00000043933474"
+      ],
+      [
+        "Marriage · Hans Olsen",
+        "https://www.digitalarkivet.no/view/327/pv00000009579498"
+      ],
+      [
+        "Burial · Anne Knudsdr",
+        "https://www.digitalarkivet.no/view/267/pg00000008569330"
+      ],
+      [
+        "Baptism · Anne",
+        "https://www.digitalarkivet.no/view/255/pd00000044521731"
+      ],
+      [
+        "Confirmation · Anne Knudsdatter",
+        "https://www.digitalarkivet.no/view/279/pk00000003157608"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      117
+    ],
+    "shared": [],
+    "asParent": "Mother"
+  },
+  "118": {
+    "n": "Even Engebretsen",
+    "r": "4× great-grandfather",
+    "a": true,
+    "t": "Probable link",
+    "d": "",
+    "y": "",
+    "b": "",
+    "note": "Father of the Inger born in 1823. His identification as the father of Olava’s mother is uncertain. The marriage supplies only Even.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        119,
+        [
+          59
+        ],
+        ""
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Inger",
+        "https://www.digitalarkivet.no/view/255/pd00000043934938"
+      ],
+      [
+        "Åmot 1838 · Inger Evensdatter’s confirmation, p. 661",
+        "https://goto.digitalarkivet.no/kb20070603350080"
+      ],
+      [
+        "Marriage · Ole Hansen",
+        "https://www.digitalarkivet.no/view/327/pv00000008901492"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      59,
+      118
+    ],
+    "shared": [],
+    "asParent": "Father"
+  },
+  "119": {
+    "n": "Anne Larsdatter",
+    "r": "4× great-grandmother",
+    "a": true,
+    "t": "Probable link",
+    "d": "",
+    "y": "",
+    "b": "",
+    "note": "Mother of Inger born in 1823. The link depends on the proposed identification of Inger.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        118,
+        [
+          59
+        ],
+        ""
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Inger",
+        "https://www.digitalarkivet.no/view/255/pd00000043934938"
+      ],
+      [
+        "Åmot 1838 · Inger Evensdatter’s confirmation, p. 661",
+        "https://goto.digitalarkivet.no/kb20070603350080"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      59,
+      119
+    ],
+    "shared": [],
+    "asParent": "Mother"
+  },
+  "232": {
+    "n": "Ole Hansen",
+    "r": "5× great-grandfather",
+    "a": true,
+    "t": "Probable link",
+    "d": "b. c. 1736",
+    "y": "b. c. 1736",
+    "b": "1736",
+    "note": "Father of Hans at Rasten. Age estimated from the 1801 census. The link through Hans remains provisional.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        233,
+        [
+          116
+        ],
+        ""
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Hans",
+        "https://www.digitalarkivet.no/view/255/pd00000044522418"
+      ],
+      [
+        "Census · 108 Hans Olsen",
+        "https://www.digitalarkivet.no/census/person/pf01058245002483"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      116,
+      232
+    ],
+    "shared": [],
+    "asParent": "Father"
+  },
+  "233": {
+    "n": "Siri Tollefsdatter",
+    "r": "5× great-grandmother",
+    "a": true,
+    "t": "Probable link",
+    "d": "b. c. 1746",
+    "y": "b. c. 1746",
+    "b": "1746",
+    "note": "Mother of Hans at Rasten. Age estimated from the 1801 census. The link through Hans remains provisional.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        232,
+        [
+          116
+        ],
+        ""
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Hans",
+        "https://www.digitalarkivet.no/view/255/pd00000044522418"
+      ],
+      [
+        "Census · 108 Hans Olsen",
+        "https://www.digitalarkivet.no/census/person/pf01058245002483"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      116,
+      233
+    ],
+    "shared": [],
+    "asParent": "Mother"
+  },
+  "234": {
+    "n": "Knud Knudsen",
+    "r": "5× great-grandfather",
+    "a": true,
+    "t": "Probable link",
+    "d": "b. c. 1755",
+    "y": "b. c. 1755",
+    "b": "1755",
+    "note": "Anne’s father at Hofdnesset. Buried on 4 July 1810. Identification through Anne remains provisional.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        235,
+        [
+          117
+        ],
+        ""
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Anne",
+        "https://www.digitalarkivet.no/view/255/pd00000044521731"
+      ],
+      [
+        "Baptism · Knud",
+        "https://www.digitalarkivet.no/view/255/pd00000044522262"
+      ],
+      [
+        "Census · 006 Knud Knudsen",
+        "https://www.digitalarkivet.no/census/person/pf01058245001481"
+      ],
+      [
+        "Burial · Knud Knudsen",
+        "https://www.digitalarkivet.no/view/267/pg00000000716259"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      117,
+      234
+    ],
+    "shared": [],
+    "asParent": "Father"
+  },
+  "235": {
+    "n": "Dorthe Torgersdatter",
+    "r": "5× great-grandmother",
+    "a": true,
+    "t": "Probable link",
+    "d": "b. c. 1749",
+    "y": "b. c. 1749",
+    "b": "1749",
+    "note": "Anne’s mother at Hofdnesset. Identification through Anne remains provisional.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        234,
+        [
+          117
+        ],
+        ""
+      ]
+    ],
+    "src": [
+      [
+        "Baptism · Anne",
+        "https://www.digitalarkivet.no/view/255/pd00000044521731"
+      ],
+      [
+        "Baptism · Knud",
+        "https://www.digitalarkivet.no/view/255/pd00000044522262"
+      ],
+      [
+        "Census · 006 Knud Knudsen",
+        "https://www.digitalarkivet.no/census/person/pf01058245001481"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      117,
+      235
+    ],
+    "shared": [],
+    "asParent": "Mother"
+  },
+  "24115": {
+    "n": "Knud Hansen",
+    "r": "Great-great-great-great-uncle",
+    "a": false,
+    "t": "Probable link",
+    "d": "b. 4 Jan 1822  ·  d. 24 Jan 1904",
+    "y": "b. 1822  ·  d. 1904",
+    "b": "1822",
+    "note": "Foster father of Olava Ingeborg at Bratbakken in 1875. Possibly her paternal uncle. The link through Ole is probable.",
+    "pa": [
+      116,
+      117
+    ],
+    "sib": [
+      58,
+      24116,
+      24117
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Knud",
+        "https://www.digitalarkivet.no/view/255/pd00000043934418"
+      ],
+      [
+        "Burial · Knut Hanssøn Bratbakken",
+        "https://www.digitalarkivet.no/view/267/pg00000004010184"
+      ],
+      [
+        "Burial · Knut Hansen Bratbakken",
+        "https://www.digitalarkivet.no/view/267/pg00000002149829"
+      ],
+      [
+        "Census · 004 Olava Ingeborg Olsdatter",
+        "https://www.digitalarkivet.no/census/person/pf01052078001586"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      116,
+      24115
+    ],
+    "shared": [
+      116,
+      117
+    ]
+  },
+  "24116": {
+    "n": "Sivert Hansen",
+    "r": "Great-great-great-great-uncle",
+    "a": false,
+    "t": "Probable link",
+    "d": "b. 10 Nov 1823",
+    "y": "b. 1823",
+    "b": "1823",
+    "note": "Also Syver. Married Helene Olsdatter on 3 July 1851. They lived at Hovdnæsset. The link through Ole is probable.",
+    "pa": [
+      116,
+      117
+    ],
+    "sib": [
+      58,
+      24115,
+      24117
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Sivert",
+        "https://www.digitalarkivet.no/view/255/pd00000043936034"
+      ],
+      [
+        "Marriage · Syver Hansen",
+        "https://www.digitalarkivet.no/view/327/pv00000008901827"
+      ],
+      [
+        "Census · 001 Syver Hansen",
+        "https://www.digitalarkivet.no/census/person/pf01038047001289"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      116,
+      24116
+    ],
+    "shared": [
+      116,
+      117
+    ]
+  },
+  "24117": {
+    "n": "Dortheus Hansen",
+    "r": "Great-great-great-great-uncle",
+    "a": false,
+    "t": "Probable link",
+    "d": "b. 14 Jun 1828",
+    "y": "b. 1828",
+    "b": "1828",
+    "note": "Son of Hans and Anne at Hovdenæsset. The link through Ole is probable.",
+    "pa": [
+      116,
+      117
+    ],
+    "sib": [
+      58,
+      24115,
+      24116
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "Baptism · Dortheus",
+        "https://www.digitalarkivet.no/view/255/pd00000043937118"
+      ]
+    ],
+    "route": [
+      1,
+      3,
+      7,
+      14,
+      29,
+      58,
+      116,
+      24117
+    ],
+    "shared": [
+      116,
+      117
+    ]
+  },
+  "24200": {
+    "n": "Anders Halvorsen Fehn",
+    "r": "Great-great-uncle",
+    "a": false,
+    "t": "",
+    "d": "b. 17 Sep 1882  ·  d. 1949",
+    "y": "b. 1882  ·  d. 1949",
+    "b": "1882",
+    "note": "Gunhild’s younger brother. Both he and her husband Anders Kristensen lived at Fæhn in 1900. He took over Fen in 1908. The marriage to Mildrid on 23 June 1915 is recorded in Trondheim’s cathedral parish, entry 119. The Fen history instead names Oslo. In Larvik in 1920 he was an engineer, and his niece Martha was listed as a foster daughter. His mother’s death notice names A. H. Fæhn and Anders Kr. Fæhn separately.",
+    "pa": [
+      22,
+      23
+    ],
+    "sib": [
+      11,
+      24201,
+      24202
+    ],
+    "half": [],
+    "fam": [
+      [
+        24203,
+        [
+          24204
+        ],
+        "Married 23 Jun 1915"
+      ]
+    ],
+    "src": [
+      [
+        "Census · pf01052839002184",
+        "https://www.digitalarkivet.no/census/person/pf01052839002184"
+      ],
+      [
+        "Census · pf01037168002513",
+        "https://www.digitalarkivet.no/census/person/pf01037168002513"
+      ],
+      [
+        "Census · pf01073804010242",
+        "https://www.digitalarkivet.no/census/person/pf01073804010242"
+      ],
+      [
+        "Varden · 6 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null"
+      ],
+      [
+        "gamleholla.no · 26 FenOvre",
+        "https://gamleholla.no/Bygdebok/26_FenOvre.htm"
+      ],
+      [
+        "Anders and Mildrid · Trondheim Domkirken, marriage 119, 1915",
+        "https://goto.digitalarkivet.no/kb20060822010470"
+      ],
+      [
+        "Mildrid Selmer Bergersen · Klokkerbok for Trondheim prestegjeld, Domkirken sokn 1911-1921 (1601M2)",
+        "https://www.digitalarkivet.no/view/327/pv00000000310583"
+      ]
+    ],
+    "route": [
+      1,
+      2,
+      5,
+      11,
+      22,
+      24200
+    ],
+    "shared": [
+      22,
+      23
+    ],
+    "asParent": "Father"
+  },
+  "24201": {
+    "n": "Halvor",
+    "r": "Great-great-uncle",
+    "a": false,
+    "t": "Compiled history",
+    "d": "b. 5 Mar 1885  ·  d. 12 Jul 1885",
+    "y": "b. 1885  ·  d. 1885",
+    "b": "1885",
+    "note": "The Fen farm history is the only source used here. It gives just his first name and says he died at Fæhn at four months old.",
+    "pa": [
+      22,
+      23
+    ],
+    "sib": [
+      11,
+      24200,
+      24202
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "gamleholla.no · 26 FenOvre",
+        "https://gamleholla.no/Bygdebok/26_FenOvre.htm"
+      ]
+    ],
+    "route": [
+      1,
+      2,
+      5,
+      11,
+      22,
+      24201
+    ],
+    "shared": [
+      22,
+      23
+    ]
+  },
+  "24202": {
+    "n": "Johan",
+    "r": "Great-great-uncle",
+    "a": false,
+    "t": "Compiled history",
+    "d": "b. 22 Jun 1886  ·  d. 21 Jan 1887",
+    "y": "b. 1886  ·  d. 1887",
+    "b": "1886",
+    "note": "The Fen farm history is the only source used here. It gives just his first name and says he died at Fen before his first birthday.",
+    "pa": [
+      22,
+      23
+    ],
+    "sib": [
+      11,
+      24200,
+      24201
+    ],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "gamleholla.no · 26 FenOvre",
+        "https://gamleholla.no/Bygdebok/26_FenOvre.htm"
+      ]
+    ],
+    "route": [
+      1,
+      2,
+      5,
+      11,
+      22,
+      24202
+    ],
+    "shared": [
+      22,
+      23
+    ]
+  },
+  "24203": {
+    "n": "Mildrid Selmer Bergersen",
+    "r": "By marriage or partnership",
+    "a": false,
+    "t": "",
+    "d": "b. 30 Jan 1888  ·  d. 3 Feb 1975",
+    "y": "b. 1888  ·  d. 1975",
+    "b": "1888",
+    "note": "Daughter of Bernhard Bergersen and Marie Magdalene Selmer. Baptized at Vår Frue, Trondheim, on 2 April 1888. The clerk’s book and the 1910 and 1920 censuses give 30 January. The ministerial index gives 26 January, but the handwriting is unclear. The 31 August date in the Fen history falls after her baptism. Her marriage to Anders is recorded in Trondheim’s cathedral parish. In Larvik in 1920 they had Martha Fehn as a foster daughter.",
+    "pa": [],
+    "sib": [],
+    "half": [],
+    "fam": [
+      [
+        24200,
+        [
+          24204
+        ],
+        "Married 23 Jun 1915"
+      ]
+    ],
+    "src": [
+      [
+        "Census · pf01073804010242",
+        "https://www.digitalarkivet.no/census/person/pf01073804010242"
+      ],
+      [
+        "Varden · 6 Apr 1922 · p. 4",
+        "https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null"
+      ],
+      [
+        "gamleholla.no · 26 FenOvre",
+        "https://gamleholla.no/Bygdebok/26_FenOvre.htm"
+      ],
+      [
+        "Mildrid Selmer · Vår Frue, Trondheim, baptism 16, 1888",
+        "https://goto.digitalarkivet.no/kb20070824610070"
+      ],
+      [
+        "Anders and Mildrid · Trondheim Domkirken, marriage 119, 1915",
+        "https://goto.digitalarkivet.no/kb20060822010470"
+      ],
+      [
+        "Mildrid Selmer · Vår Frue, ministerial register, baptism 14, 1888",
+        "https://goto.digitalarkivet.no/kb20060126030440"
+      ],
+      [
+        "Mildrid Selmer Bergersen · Klokkerbok for Trondheim prestegjeld, Domkirken sokn 1911-1921 (1601M2)",
+        "https://www.digitalarkivet.no/view/327/pv00000000310583"
+      ],
+      [
+        "Mildred Selmar · Klokkerbok for Trondheim prestegjeld, Vår Frue kirke sokn 1878-1902 (1601M5)",
+        "https://www.digitalarkivet.no/view/255/pd00000031908088"
+      ],
+      [
+        "Mildrid Selmer · Ministerialbok for Trondheim prestegjeld, Vår Frue kirke sokn 1880-1901 (1601M5)",
+        "https://www.digitalarkivet.no/view/255/pd00000005665992"
+      ],
+      [
+        "003 Mildrid Bergersen · Folketelling 1910 for 1601 Trondheim kjøpstad",
+        "https://www.digitalarkivet.no/census/person/pf01036806012713"
+      ]
+    ],
+    "route": [
+      1,
+      2,
+      5,
+      11,
+      22,
+      24200,
+      24203
+    ],
+    "shared": [],
+    "asParent": "Mother"
+  },
+  "24204": {
+    "n": "Halvor Fæhn",
+    "r": "1st cousin twice removed",
+    "a": false,
+    "t": "Compiled history",
+    "d": "",
+    "y": "",
+    "b": "",
+    "note": "The Fen farm history is the only source used here. It lists Halvor as the son of Anders and Mildrid and says he succeeded his father as director of Norsk Impregneringskompani in Larvik. It gives no dates for him.",
+    "pa": [
+      24200,
+      24203
+    ],
+    "sib": [],
+    "half": [],
+    "fam": [],
+    "src": [
+      [
+        "gamleholla.no · 26 FenOvre",
+        "https://gamleholla.no/Bygdebok/26_FenOvre.htm"
+      ]
+    ],
+    "route": [
+      1,
+      2,
+      5,
+      11,
+      22,
+      24200,
+      24204
+    ],
+    "shared": [
+      22,
+      23
+    ]
   }
 }

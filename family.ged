@@ -25,28 +25,32 @@
 1 NOTE Son of Nils Jakob and Sigrid Marie as supplied by Anders. Named in both of his paternal grandparents’ notices. Jan Jakob and Bente Bang Andersen are the parents of Eline and Erle.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19690814_95_185_1-1_010_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19721220_98_295_1-1_010_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19521114_39_264_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarkarbeiderblad_null_null_19521113_31_263_1-1_002_null
 0 @I3@ INDI
 1 NAME Anne /Nytrøen/
 1 SEX F
 1 FAMC @F3@
 1 FAMS @F1@
 1 FAMS @F2117@
-1 NOTE Anders’s mother. Odd Nytrøen is her twin. A family announcement says Berit gained a sister and a brother. The notice names Bodil and Karl of Larvik. The twins’ names come fr
-2 CONC om Anders and later family notices. Anne and Ola Nordby are the parents of Astri and Oda.
+1 NOTE Anders’s mother. Odd Nytrøen is her twin. A family announcement says Berit gained a sister and a brother. The notice names Bodil and Karl of Larvik. The twins’ names come from Anders and later family notices. Anne and Ola Nordby are th
+2 CONC e parents of Astri and Oda. Her great-aunt, remembered as «tante Astri», was Astrid Nytrøen.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19630509_63_105_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19581201_96_278_1-1_004_null
 0 @I4@ INDI
 1 NAME Nils Jakob /Hafreager/
 1 SEX M
 1 BIRT
 2 DATE 24 JUN 1915
 2 PLAC Notodden, Telemark, Norway
+1 CHR
+2 DATE 31 OCT 1915
 1 DEAT
 2 DATE 10 JUN 1991
 2 PLAC Porsgrunn, Telemark, Norway
-1 CHR
-2 DATE 31 OCT 1915
 1 FAMC @F4@
 1 FAMS @F2@
 1 NOTE Born in Notodden. Also written Nils Jacob. Chemical engineer, appointed safety chief at Rafnes. Died in Porsgrunn.
@@ -57,21 +61,25 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19770321_64_67_1-1_008_null
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002548902
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19910612_78_109_1-1_027_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010803337
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011204438
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19521114_39_264_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarkarbeiderblad_null_null_19521113_31_263_1-1_002_null
 0 @I5@ INDI
 1 NAME Sigrid Marie /Fehn/
 1 SEX F
 1 BIRT
 2 DATE 27 OCT 1920
 2 PLAC Holla, Telemark, Norway
+1 CHR
+2 DATE 19 DEC 1920
 1 DEAT
 2 DATE 2 MAR 2015
 2 PLAC Porsgrunn, Telemark, Norway
-1 CHR
-2 DATE 19 DEC 1920
 1 FAMC @F5@
 1 FAMS @F2@
-1 NOTE Born in Holla. Unnamed infant at Fen, identified by matching baptism. Physiotherapist in Porsgrunn, also known as Sigrid Marie Hafreager. Died in Porsgrunn. Possibly the sis
-2 CONC ter who ran Fehns fysikalske institutt with Gunhild. The 1969 interview leaves the sister unnamed.
+1 NOTE Born in Holla. Unnamed infant at Fen, identified by matching baptism. Physiotherapist in Porsgrunn, also known as Sigrid Marie Hafreager. Died in Porsgrunn. Possibly the sister who ran Fehns fysikalske institutt with Gunhild. The 1969 interv
+2 CONC iew leaves the sister unnamed. The infant was person 10 on Fen household list 18. Both answers on the reverse confirm that she lived there and was present on census night.
 1 SOUR https://www.digitalarkivet.no/kb20060518010480
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002538
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
@@ -81,20 +89,27 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20150304_140_53_1-1_020_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19690421_56_90_1-1_006_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19480911_35_210_1-1_006_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19521114_39_264_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarkarbeiderblad_null_null_19521113_31_263_1-1_002_null
+1 SOUR https://www.digitalarkivet.no/census/rural-residence/bf01073839002530
+1 SOUR https://www.digitalarkivet.no/fs10761816210275
+1 SOUR https://media.digitalarkivet.no/fs10761816210276
 0 @I6@ INDI
 1 NAME Karl Laurits Arvid /Christensen/
 1 SEX M
 1 FAMC @F6@
 1 FAMS @F3@
 1 FAMS @F102@
-1 NOTE Seaman from Værøy. Named with Bodil in the 1958 banns and as Karl in the twins’ announcement. Anders recalls his death when Anne was twelve. The date is unverified. The bann
-2 CONC s spell his given names Karl Laurits Arvid. Anders remembered Karl Arvid and a name sounding like Lorentzen.
+1 NOTE Seaman from Værøy. Named with Bodil in the 1958 banns and as Karl in the twins’ announcement. Anders recalls his death when Anne was twelve. The date is unverified. The banns spell his given names Karl Laurits Arvid. Anders remembered Ka
+2 CONC rl Arvid and a name sounding like Lorentzen.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19581201_96_278_1-1_004_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19630509_63_105_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_lofotposten_null_null_19640312_69_61_1-1_014_null
 1 SOUR https://gw.geneanet.org/ingem44?lang=en&n=christensen&p=karl+johan+vold
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlys_null_null_19581202_57_279_1-1_007_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 0 @I7@ INDI
 1 NAME Bodil /Nytrøen/
 1 SEX F
@@ -105,8 +120,8 @@
 1 FAMC @F7@
 1 FAMS @F3@
 1 FAMS @F101@
-1 NOTE From Ytre Rendal. Teacher on Værøy, special educator in Larvik, later with the educational psychology service in Tynset. Also Bodil Christensen and Bodil Nytrøen Høye. Helpe
-2 CONC d children with reading and writing. Elected to the Tynset Venstre board in 1989. Two other granddaughters, Kari and Maren, are Ola and Siri’s children. Anders confirmed the grouping.
+1 NOTE From Ytre Rendal. Teacher on Værøy, special educator in Larvik, later with the educational psychology service in Tynset. Also Bodil Christensen and Bodil Nytrøen Høye. Helped children with reading and writing. Elected to the Tynset Venst
+2 CONC re board in 1989. Two other granddaughters, Kari and Maren, are Ola and Siri’s children. Anders confirmed the grouping.
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003387407
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlandsposten_null_null_19680921_88_219_1-1_004_null
@@ -117,6 +132,11 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_arbeidetsrett_null_null_19871216_81_145_1-1_009_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_arbeidetsrett_null_null_19891211_83_142_1-1_003_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690718_45_162_1-1_002_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003846534
+1 SOUR https://goto.digitalarkivet.no/kb20060626140051
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19581201_96_278_1-1_004_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690701_45_147_1-1_009_null
 0 @I8@ INDI
 1 NAME Lars /Hafreager/
 1 SEX M
@@ -134,6 +154,9 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telen_null_null_19490617_22_136_1-1_002_null
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000001772776
 1 SOUR https://www.grenlandslekt.no/Gravsteder/Bamble.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011468047
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010803337
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011204438
 0 @I9@ INDI
 1 NAME Astrid /Christensen/
 1 SEX F
@@ -152,6 +175,9 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telen_null_null_19721219_45_292_1-1_002_null
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002120711
 1 SOUR https://www.grenlandslekt.no/Gravsteder/Bamble.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011175788
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010803337
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011204438
 0 @I10@ INDI
 1 NAME Anders Kristensen /Fehn/
 1 SEX M
@@ -162,11 +188,22 @@
 2 DATE 3 JAN 1949
 1 FAMC @F10@
 1 FAMS @F5@
-1 NOTE Born at Tufte. Farmer and mine worker. Linked to Vibeto, Fæhn and Fen. The 1897 index conflicts with his baptism on his father’s name. The baptism and census are preferred.
+1 NOTE Born at Tufte. Farmer and mine worker. Linked to Vibeto, Fæhn and Fen. The 1897 index conflicts with his baptism on his father’s name. The baptism and census are preferred. At Fen 26/1, the 1920 return counts eleven residents and eleven p
+2 CONC resent. Eight individual entries survive in the online roster. Holla as a whole lacks about 700 person pages. The notice for Anne Helene Fæhn in Varden names Gunhild and Anders Kr. Fæhn alongside Mildrid and A. H. Fæhn.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000033902872
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052839001952
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002538
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011430147
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://media.digitalarkivet.no/fs10761816207763
+1 SOUR https://www.digitalarkivet.no/census/rural-residence/bf01073839002530
+1 SOUR https://www.digitalarkivet.no/ft10101602020414
+1 SOUR https://www.gamleholla.no/Kilder/FolketellingHolla1920.htm
+1 SOUR https://home.nr.no/~holden/HBR-kilder.pdf#page=2
+1 SOUR https://media.digitalarkivet.no/fs10761816207764
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002531
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null
 0 @I11@ INDI
 1 NAME Gunhild Maria /Fehn/
 1 SEX F
@@ -176,10 +213,17 @@
 2 DATE 10 JUL 1947
 1 FAMC @F11@
 1 FAMS @F5@
-1 NOTE Also Marie, Halvorsdatter or Halvorsen. Grew up at Fæhn. Mother of twelve according to the farm history.
+1 NOTE Also Marie, Halvorsdatter or Halvorsen. Grew up at Fæhn. Mother of twelve according to the farm history. Probably the missing second person on the 1920 Fen list. She was number 2 in 1910. Gard Strøm supplies her name in an editorial note
+2 CONC . Her individual slip has not been identified. The notice for Anne Helene Fæhn in Varden names Gunhild and Anders Kr. Fæhn alongside Mildrid and A. H. Fæhn.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052839002184
 1 SOUR https://www.digitalarkivet.no/census/person/pf01036524002655
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://www.digitalarkivet.no/census/rural-residence/bf01073839002530
+1 SOUR https://www.gamleholla.no/Kilder/FolketellingHolla1920.htm
+1 SOUR https://home.nr.no/~holden/HBR-kilder.pdf#page=2
+1 SOUR https://www.digitalarkivet.no/kb20060518010480
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null
 0 @I12@ INDI
 1 NAME Karl Johan Vold /Christensen/
 1 SEX M
@@ -197,6 +241,8 @@
 1 SOUR https://abcdocz.com/doc/2792220/kirkebladet-for-v%C3%A6r%C3%B8y-og-r%C3%B8st---v%C3%A6r%C3%B8ya.no
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000001944604
 1 SOUR https://www.digitalarkivet.no/fs10771828419041
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000622548
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 0 @I13@ INDI
 1 NAME Konstanse Marie /Hansen/
 1 SEX F
@@ -214,6 +260,8 @@
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002744526
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19960103_134_2_1-1_012_null
 1 SOUR https://www.digitalarkivet.no/fs10771828419049
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000221253
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 0 @I14@ INDI
 1 NAME Odd /Nytrøen/
 1 SEX M
@@ -224,8 +272,8 @@
 2 DATE 26 AUG 1975
 1 FAMC @F14@
 1 FAMS @F7@
-1 NOTE Born at Hornset. Astrid’s twin. Teacher, choirmaster, author of Ytre Rendal, gard og ætt. Detained in 1942 and again in 1944–45 under the German occupation. He led a choir f
-2 CONC or 35 years. The prisoner archive includes a portrait. His illustrated history of Ytre Rendal was published in 1970.
+1 NOTE Born at Hornset. Astrid’s twin. Teacher, choirmaster, author of Ytre Rendal, gard og ætt. Detained in 1942 and again in 1944–45 under the German occupation. He led a choir for 35 years. The prisoner archive includes a portrait. His illu
+2 CONC strated history of Ytre Rendal was published in 1970.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928741
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000565
 1 SOUR https://www.fanger.no/persons/8882
@@ -236,15 +284,19 @@
 1 SOUR https://www.fanger.no/histories/laereraksjonen
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digibok_2018040448112_0682
 1 SOUR https://www.digitalarkivet.no/fs10771817024867
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004458242
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000127331
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003846534
+1 SOUR https://goto.digitalarkivet.no/kb20060626140051
 0 @I15@ INDI
 1 NAME Brynhild Petersdatter /Lomnes/
 1 SEX F
 1 BIRT
 2 DATE 22 APR 1911
-1 DEAT
-2 DATE 18 MAY 1990
 1 CHR
 2 DATE 13 AUG 1911
+1 DEAT
+2 DATE 18 MAY 1990
 1 FAMC @F15@
 1 FAMS @F7@
 1 NOTE Baptized 13 August 1911. Also Lombness, Lombnæs and Nytrøen. Her family notice names Bodil, Anne and Anders.
@@ -253,6 +305,9 @@
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003454011
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
 1 SOUR https://www.digitalarkivet.no/fs10771817025103
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003846534
+1 SOUR https://goto.digitalarkivet.no/kb20060626140051
 0 @I16@ INDI
 1 NAME Jakob Simonsen /Hafreager/
 1 SEX M
@@ -268,6 +323,8 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01037163001343
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nationen_null_null_19270331_10_76_1-1_001_null
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000007740589
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011468047
 0 @I17@ INDI
 1 NAME Jensine /Larsdatter/
 1 SEX F
@@ -283,6 +340,8 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001974
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000007740970
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19320404_19_77_1-1_005_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741695
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011468047
 0 @I18@ INDI
 1 NAME Nils /Christensen/
 1 SEX M
@@ -300,6 +359,7 @@
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000011175788
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052830004908
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_fremskridtskien_null_null_18950724_10_172_1-1_003_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011429138
 0 @I19@ INDI
 1 NAME Severine Jacobsdatter /Follaug/
 1 SEX F
@@ -317,6 +377,7 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01036515006302
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_fremskridtskien_null_null_18950724_10_172_1-1_003_null
 1 SOUR https://www.digitalarkivet.no/view/433/pc00000004186982
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008862945
 0 @I20@ INDI
 1 NAME Christen Andreas /Andersen/
 1 SEX M
@@ -330,6 +391,8 @@
 1 SOUR https://gamleholla.no/Bygdebok/21_VipetoOvre.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038137001797
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052839001952
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008916662
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011430147
 0 @I21@ INDI
 1 NAME Taran /Andersdatter/
 1 SEX F
@@ -343,6 +406,7 @@
 1 SOUR https://gamleholla.no/Bygdebok/61_Klovdal.htm
 1 SOUR https://gamleholla.no/Bygdebok/21_VipetoOvre.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038137001797
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011430147
 0 @I22@ INDI
 1 NAME Halvor Halvorsen /Fæhn/
 1 SEX M
@@ -366,10 +430,19 @@
 2 DATE 3 APR 1922
 1 FAMC @F23@
 1 FAMS @F11@
-1 NOTE Farmer and owner at Fen in 1900. Her right to a room was reserved in the 1912 deed.
+1 NOTE Also Anne Helene Fæhn. She owned Fen in 1900 and managed the farm for her absent son in 1910. The 1912 deed reserved her a room in the farmhouse. The handwritten register gives Fen as her residence at death on 3 April 1922. The family notic
+2 CONC e in Varden is dated Fæhn that same day. She is a candidate for the third person missing from the 1920 list. No surviving slip places her there that night.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052171002040
 1 SOUR https://www.digitalarkivet.no/census/person/pf01037168002513
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
+1 SOUR https://www.digitalarkivet.no/census/rural-residence/bf01073839002530
+1 SOUR https://goto.digitalarkivet.no/kb20051004020636
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000007756903
+1 SOUR https://www.digitalarkivet.no/census/person/pf01036524001141
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220403_48_79_1-1_004_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220405_48_81_1-1_004_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220408_48_84_1-1_007_null
 0 @I24@ INDI
 1 NAME Johannes Ludvig Marius /Kristensen/
 1 SEX M
@@ -379,11 +452,15 @@
 2 DATE 14 NOV 1939
 1 FAMC @F24@
 1 FAMS @F12@
-1 NOTE Fisherman at Sørland, Værøy. The 1926 marriage entry for his son describes him as a fish buyer and farmer.
+1 NOTE Fisherman at Sørland, Værøy. The 1926 marriage entry for his son describes him as a fish buyer and farmer. The 1875 census calls him Ludvig. His older brother had the same three given names and died in 1873.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003014110
 1 SOUR https://www.digitalarkivet.no/census/person/pf01074278000395
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 1 SOUR https://www.digitalarkivet.no/view/433/pc00000004227727
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001044654
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000622548
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000324
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000000500092
 0 @I25@ INDI
 1 NAME Nanna Indianne /Olsen/
 1 SEX F
@@ -398,6 +475,7 @@
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000000622548
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003394996
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000001346912
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001045086
 0 @I26@ INDI
 1 NAME Haakon Edvin Johan /Hansen/
 1 SEX M
@@ -409,6 +487,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003391612
 1 SOUR https://www.digitalarkivet.no/census/person/pf01037535000262
 1 SOUR https://www.digitalarkivet.no/census/person/pf01036933000032
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000221253
 0 @I27@ INDI
 1 NAME Beret Kristine /Johansdatter/
 1 SEX F
@@ -419,6 +498,8 @@
 1 NOTE Also Berit Johansen and Berret Hansen. In 1910 she lived with Haakon and daughters Konstanse and Aslaug.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003391749
 1 SOUR https://www.digitalarkivet.no/census/person/pf01036933000032
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000622272
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000221253
 0 @I28@ INDI
 1 NAME Ole Estensen /Nytrøen/
 1 SEX M
@@ -428,13 +509,19 @@
 2 DATE 17 JUL 1936
 1 FAMC @F28@
 1 FAMS @F14@
-1 NOTE Teacher at Hornset. Baptism, confirmation and marriage support 22 September. The 1910 and 1920 censuses give 2 September and the death index differs on year.
+1 NOTE Teacher at Hornset. Baptism, confirmation and marriage support 22 September. The 1910 and 1920 censuses give 2 September and the death index differs on year. Three children were born before the twins, Sigrid in 1892, Ingebjørg in 1894 and E
+2 CONC ivind in 1896.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000025290781
 1 SOUR https://www.digitalarkivet.no/view/279/pk00000001888104
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000000127331
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052080003326
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000004010969
 1 SOUR https://www.digitalarkivet.no/view/433/pc00000004347421
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004363011
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004458242
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001927961
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928228
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928384
 0 @I29@ INDI
 1 NAME Ingeborg Olava Olsdatter /Strand/
 1 SEX F
@@ -444,11 +531,20 @@
 2 DATE 8 SEP 1943
 1 FAMC @F29@
 1 FAMS @F14@
-1 NOTE From Strandseje, Stor-Elvdal. Also Olava. The 1900 census records handicrafts and household work at Hornset school.
+1 NOTE From Strandseje, Stor-Elvdal. Also Olava. The 1900 census records handicrafts and household work at Hornset school. Three children were born before the twins, Sigrid in 1892, Ingebjørg in 1894 and Eivind in 1896. At Hansstuen in 1865. Proba
+2 CONC bly the Olava Ingeborg fostered at Bratbakken in 1875. In 1891 she worked at Hornset.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000030861010
 1 SOUR https://www.digitalarkivet.no/census/person/pf01037069000122
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000565
 1 SOUR https://www.digitalarkivet.no/view/433/pc00000004281277
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004458242
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000127331
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001927961
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928228
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928384
+1 SOUR https://www.digitalarkivet.no/census/person/pf01038047006619
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052078001586
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052744000507
 0 @I30@ INDI
 1 NAME Peter Sæmingsen /Lomnes/
 1 SEX M
@@ -462,6 +558,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003133155
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000008685588
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000561673
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I31@ INDI
 1 NAME Johanna /Johansdatter/
 1 SEX F
@@ -473,6 +571,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000001925978
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000001305924
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000561849
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I32@ INDI
 1 NAME Simon /Gundersen/
 1 SEX M
@@ -486,6 +586,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000010387143
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001646
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000008240461
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000002535941
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I33@ INDI
 1 NAME Marie Petronelle /Evensdatter/
 1 SEX F
@@ -499,6 +601,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000037038689
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000037000403
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000008239967
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000002536153
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I34@ INDI
 1 NAME Lars /Larsen/
 1 SEX M
@@ -512,6 +616,7 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001974
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000008240920
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000037038833
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741695
 0 @I35@ INDI
 1 NAME Ingeborg Carine /Jensdatter/
 1 SEX F
@@ -525,6 +630,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000037038740
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001974
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000008241044
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009515729
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741695
 0 @I36@ INDI
 1 NAME Christen Nilsen /Ytterbøe/
 1 SEX M
@@ -563,6 +670,7 @@
 1 SOUR https://www.gamlegjerpen.no/Bygdebok/Follaug/Follaug6.htm
 1 SOUR https://www.gamlegjerpen.no/Bygdebok/Bratsberg/Bratsberg33.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038131003341
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008862945
 0 @I39@ INDI
 1 NAME Anne /Svenkesdatter/
 1 SEX F
@@ -576,6 +684,7 @@
 1 SOUR https://www.gamlegjerpen.no/Bygdebok/Follaug/Follaug6.htm
 1 SOUR https://www.gamlegjerpen.no/Bygdebok/Follestad/Follestad1835.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038131003341
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008862945
 0 @I40@ INDI
 1 NAME Anders Andersen /Torsnæs/
 1 SEX M
@@ -588,6 +697,7 @@
 1 NOTE Tenant at Torsnes under Søve. Kirsten was his second wife.
 1 SOUR https://gamleholla.no/Bygdebok/24_Sove.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01058309000326
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008916662
 0 @I41@ INDI
 1 NAME Kirsten /Kjøstolsdatter/
 1 SEX F
@@ -598,6 +708,7 @@
 1 NOTE Also Kirsti or Kjærsti. Associated with Håtveit lille. Living with her son’s family in 1875.
 1 SOUR https://gamleholla.no/Bygdebok/24_Sove.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052171003147
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008916662
 0 @I42@ INDI
 1 NAME Anders /Jonsen/
 1 SEX M
@@ -649,6 +760,7 @@
 1 NOTE Born at Svirehaugen in Lunde, later at Susås.
 1 SOUR https://gamleholla.no/Bygdebok/03_Susaas.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052171000144
+1 SOUR https://gamleholla.no/Bygdebok/04_Fosse.htm
 0 @I46@ INDI
 1 NAME Anders Halvorsen /Fæhn/
 1 SEX M
@@ -672,6 +784,7 @@
 1 FAMS @F23@
 1 NOTE From Moane, Valebø. First wife of Anders Halvorsen.
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
+1 SOUR https://www.gamlevalebo.no/Bygdebok/36_Brenne/Brenne3.htm#Moane
 0 @I48@ INDI
 1 NAME Christen Olai /Christoffersen/
 1 SEX M
@@ -681,25 +794,33 @@
 2 DATE 19 DEC 1903
 1 FAMC @F48@
 1 FAMS @F24@
-1 NOTE Fisherman and tenant farmer, Sørland.
+1 NOTE Fisherman and tenant farmer, Sørland. Anne descends from this couple through two sons, Johan Petter Edvard and Johannes Ludvig Marius, born in 1860 and 1875.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000004680617
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000324
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000000642495
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001044654
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003012211
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003014110
 0 @I49@ INDI
 1 NAME Bolette Andrea Bøjesen /Vold/
 1 SEX F
-1 CHR
+1 BIRT
 2 DATE 30 JUN 1834
+1 CHR
+2 DATE 25 JUL 1834
 1 DEAT
 2 DATE 15 APR 1917
 1 FAMC @F49@
 1 FAMS @F24@
-1 NOTE Baptized 25 July. The confirmation and baptism resolve inconsistent ages in later sources.
+1 NOTE Baptized 25 July. The confirmation and baptism resolve inconsistent ages in later sources. Anne descends from this couple through two sons, Johan Petter Edvard and Johannes Ludvig Marius, born in 1860 and 1875.
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000001044654
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003014110
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000005112576
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000004680972
 1 SOUR https://www.digitalarkivet.no/view/279/pk00000000261502
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000352976
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003012211
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000324
 0 @I50@ INDI
 1 NAME Christian Maas /Olsen/
 1 SEX M
@@ -713,6 +834,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000004681579
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000158
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000000523429
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353036
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001045086
 0 @I51@ INDI
 1 NAME Dorthea Ovidia /Hardie/
 1 SEX F
@@ -726,6 +849,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000004682043
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000000642550
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353159
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001045086
 0 @I52@ INDI
 1 NAME Hans /Eriksen/
 1 SEX M
@@ -742,17 +867,23 @@
 1 NOTE From Sørland. Named in Haakon’s baptism.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003391612
 0 @I54@ INDI
-1 NAME Johan Petter /Kristensen/
+1 NAME Johan Petter Edvard /Kristensen/
 1 SEX M
 1 BIRT
-2 DATE ABT 1860
+2 DATE 10 AUG 1860
 1 DEAT
 2 DATE 27 JUN 1917
+1 FAMC @F24@
 1 FAMS @F27@
-1 NOTE Fisherman and farmer on Værøy.
+1 NOTE Fisherman and farmer at Sørland. His baptism and confirmation identify Christen Olai and Bolette Andrea as his parents. In 1875 he and his younger brother Ludvig are in the same household. The baptism gives 10 August, while the 1910 entry t
+2 CONC entatively reads 10 July.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003391749
 1 SOUR https://www.digitalarkivet.no/census/person/pf01036933000032
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000005112580
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000622272
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003012211
+1 SOUR https://www.digitalarkivet.no/view/279/pk00000000262092
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000324
 0 @I55@ INDI
 1 NAME Kirsten Marie /Johansdatter/
 1 SEX F
@@ -762,6 +893,7 @@
 1 NOTE From Herøy in Helgeland according to the 1910 census.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003391749
 1 SOUR https://www.digitalarkivet.no/census/person/pf01036933000032
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000622272
 0 @I56@ INDI
 1 NAME Esten /Eriksen/
 1 SEX M
@@ -775,6 +907,8 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052747000802
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000003331624
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000003382383
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001330314
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004363011
 0 @I57@ INDI
 1 NAME Sigrid /Olsdatter/
 1 SEX F
@@ -785,19 +919,41 @@
 1 NOTE Also Sigri. From Sørgaard, Tynset.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000039157124
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038050003393
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004363011
 0 @I58@ INDI
 1 NAME Ole /Hansen/
 1 SEX M
+1 BIRT
+2 DATE 20 SEP 1820
+1 FAMC @F58@
 1 FAMS @F29@
-1 NOTE Cottager at Strandseje, father of Ingeborg Olava.
+1 NOTE Cottager at Strandseje, father of Ingeborg Olava. The 1836 confirmation gives both parents and date of birth. The baptism index is uncertain about his father’s name. The 1848 marriage names Hans Olsen. The link to the 1820 birth rests on t
+2 CONC he combination of records.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000030861010
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000004458242
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008901492
+1 SOUR https://www.digitalarkivet.no/census/person/pf01038047006619
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000038733305
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000038734010
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000033521500
+1 SOUR https://goto.digitalarkivet.no/kb20070603350077
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043933474
+1 SOUR https://goto.digitalarkivet.no/kb20070126630228
 0 @I59@ INDI
 1 NAME Inger /Evensdatter/
 1 SEX F
+1 FAMC @F59@
 1 FAMS @F29@
-1 NOTE At Strandseje in 1862.
+1 NOTE At Strandseje in 1862. Her marriage names only her father’s given name, Even. Inger born 10 January 1823 and confirmed in 1838 is a possible match. The parents on that record remain tentative.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000030861010
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008901492
+1 SOUR https://www.digitalarkivet.no/census/person/pf01038047006619
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000038733305
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000038734010
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000033521500
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043934938
+1 SOUR https://goto.digitalarkivet.no/kb20070603350080
+1 SOUR https://goto.digitalarkivet.no/kb20070126630228
 0 @I60@ INDI
 1 NAME Sæming Samuel /Pedersen/
 1 SEX M
@@ -807,10 +963,12 @@
 2 DATE 27 NOV 1901
 1 FAMC @F60@
 1 FAMS @F30@
-1 NOTE Born at Nedre Lombnes. Farmer and timber supervisor. Midwife Kari Quernes baptized him at home.
+1 NOTE Born at Nedre Lombnes. Farmer and master timberman. Midwife Kari Quernes baptized him at home.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000005275477
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052744000607
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000004095837
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000921355
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000561673
 0 @I61@ INDI
 1 NAME Siri /Sæmingsdatter/
 1 SEX F
@@ -824,6 +982,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000005276446
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000004010921
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000921992
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000561673
 0 @I62@ INDI
 1 NAME Johan Johansen /Berget/
 1 SEX M
@@ -837,6 +997,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000005276047
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052744000321
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000004010843
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000561849
 0 @I63@ INDI
 1 NAME Marte /Olsdatter/
 1 SEX F
@@ -847,15 +1008,16 @@
 1 NOTE From Otnæs. Daughter of a farmer and joiner.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000005276872
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000589
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000561849
 0 @I64@ INDI
 1 NAME Gunder /Jacobsen/
 1 SEX M
 1 BIRT
 2 DATE FEB 1774
-1 DEAT
-2 DATE 17 JAN 1842
 1 CHR
 2 DATE 5 MAR 1774
+1 DEAT
+2 DATE 17 JAN 1842
 1 FAMC @F64@
 1 FAMS @F32@
 1 NOTE From Schiærcher, Bamble. The 1801 census gives his age as 27. Baptized 5 March 1774. The handwritten burial register gives 17 January, with burial on 24 January. The index appears to omit the 7.
@@ -873,8 +1035,8 @@
 2 DATE ABT 1780
 1 FAMC @F65@
 1 FAMS @F32@
-1 NOTE From Sødtholdt, age 21 in 1801. Kirstine Marie, aged eight, in the Søtholt estate of 1788. Her father and Gunder’s father appear to have shared a father, Søren Jonsen. The 1
-2 CONC 749 baptism of Søren supports the interpretation that she and Gunder were half first cousins. Baptized 14 May 1780 directly after Gunder’s brother Jon.
+1 NOTE From Sødtholdt, age 21 in 1801. Kirstine Marie, aged eight, in the Søtholt estate of 1788. Her father and Gunder’s father appear to have shared a father, Søren Jonsen. The 1749 baptism of Søren supports the interpretation that she an
+2 CONC d Gunder were half first cousins. Baptized 14 May 1780 directly after Gunder’s brother Jon.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01058306002007
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000002535941
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000010387143
@@ -1203,12 +1365,16 @@
 0 @I98@ INDI
 1 NAME Johannes Larsen /Vold/
 1 SEX M
+1 DEAT
+2 DATE 29 JAN 1881
 1 FAMS @F49@
-1 NOTE Named as Bolette’s father at her marriage. Parish clerk and schoolmaster. Also Wold. Married Bolette in November 1828.
+1 NOTE Named as Bolette’s father at her marriage. Parish clerk and schoolmaster. Also Wold. Married Bolette in November 1828. The 1881 death register calls him a church singer and teacher from Flakstad. The ages in the marriage and burial entrie
+2 CONC s imply different birth years, around 1805–07.
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000001044654
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000004680972
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000000352976
 1 SOUR https://slekt.net/tng/getperson.php?personID=I39534&tree=1
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000000523171
 0 @I99@ INDI
 1 NAME Boletha Andrea /Pilegaard/
 1 SEX F
@@ -1257,6 +1423,7 @@
 1 SOUR https://www.digitalarkivet.no/view/279/pk00000000045337
 1 SOUR https://goto.digitalarkivet.no/kb20050420010027
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 0 @I103@ INDI
 1 NAME Ingeborg Marthe /Evensdatter/
 1 SEX F
@@ -1330,6 +1497,54 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052080003938
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000009326597
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003007388
+0 @I116@ INDI
+1 NAME Hans /Olsen/
+1 SEX M
+1 BIRT
+2 DATE ABT 1788
+1 DEAT
+2 DATE 29 JUN 1867
+1 FAMC @F24113@
+1 FAMS @F58@
+1 NOTE Probable link. Named as Ole’s father at marriage. Probably the smith at Rasten who married Anne in 1819, baptized 10 August 1788. The Strand burial gives age 79. The age of the widower at Hansstuen in 1865 conflicts.
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008901492
+1 SOUR https://goto.digitalarkivet.no/kb20070603350077
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009579498
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044522418
+1 SOUR https://www.digitalarkivet.no/view/279/pk00000003157784
+1 SOUR https://www.digitalarkivet.no/census/person/pf01058245002483
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000003783465
+0 @I117@ INDI
+1 NAME Anne /Knudsdatter/
+1 SEX F
+1 BIRT
+2 DATE ABT 1785
+1 DEAT
+2 DATE 1 APR 1832
+1 FAMC @F24114@
+1 FAMS @F58@
+1 NOTE Probable link. Named in Ole’s confirmation. She probably married Hans Olsen of Rasten. An Anne Knudsdatter died at Hovdenæsset aged 47. She may be the Anne baptized on 19 June 1785 and confirmed on 20 April 1800.
+1 SOUR https://goto.digitalarkivet.no/kb20070603350077
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043933474
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009579498
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000008569330
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044521731
+1 SOUR https://www.digitalarkivet.no/view/279/pk00000003157608
+0 @I118@ INDI
+1 NAME Even /Engebretsen/
+1 SEX M
+1 FAMS @F59@
+1 NOTE Probable link. Father of the Inger born in 1823. His identification as the father of Olava’s mother is uncertain. The marriage supplies only Even.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043934938
+1 SOUR https://goto.digitalarkivet.no/kb20070603350080
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008901492
+0 @I119@ INDI
+1 NAME Anne /Larsdatter/
+1 SEX F
+1 FAMS @F59@
+1 NOTE Probable link. Mother of Inger born in 1823. The link depends on the proposed identification of Inger.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043934938
+1 SOUR https://goto.digitalarkivet.no/kb20070603350080
 0 @I120@ INDI
 1 NAME Peder /Pedersen/
 1 SEX M
@@ -1342,6 +1557,7 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01058246001080
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038048001334
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052078001245
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000921355
 0 @I121@ INDI
 1 NAME Siri /Sevaldsdatter/
 1 SEX F
@@ -1355,6 +1571,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000005275477
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000000139841
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000011747160
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000921355
 0 @I122@ INDI
 1 NAME Seming /Semingsen/
 1 SEX M
@@ -1367,6 +1584,7 @@
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000000921992
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000038847518
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038048001143
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009530516
 0 @I123@ INDI
 1 NAME Berte /Gudmundsdatter/
 1 SEX F
@@ -1417,6 +1635,7 @@
 1 SOUR https://goto.digitalarkivet.no/kb20061201010265
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=19
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
+1 SOUR https://goto.digitalarkivet.no/kb20061201010038
 0 @I129@ INDI
 1 NAME Anne Torbjørnsdatter /Garstad/
 1 SEX F
@@ -1452,6 +1671,7 @@
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=33
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=34
 1 SOUR https://goto.digitalarkivet.no/kb20061201010135
+1 SOUR https://goto.digitalarkivet.no/kb20061201010042
 0 @I135@ INDI
 1 NAME Maria /Rasmusdatter/
 1 SEX F
@@ -1822,6 +2042,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000000955783
 1 SOUR https://www.digitalarkivet.no/census/person/pf01058434005471
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 0 @I205@ INDI
 1 NAME Peternilla Christiana Nicolaisdatter /Kaufman/
 1 SEX F
@@ -1840,6 +2061,7 @@
 1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 1 SOUR https://goto.digitalarkivet.no/kb20071102630469
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001104056
 0 @I206@ INDI
 1 NAME Even /Olsen/
 1 SEX M
@@ -1937,6 +2159,47 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000003007388
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000006889756
 1 SOUR https://www.digitalarkivet.no/census/person/pf01058248003090
+0 @I232@ INDI
+1 NAME Ole /Hansen/
+1 SEX M
+1 BIRT
+2 DATE ABT 1736
+1 FAMS @F24113@
+1 NOTE Probable link. Father of Hans at Rasten. Age estimated from the 1801 census. The link through Hans remains provisional.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044522418
+1 SOUR https://www.digitalarkivet.no/census/person/pf01058245002483
+0 @I233@ INDI
+1 NAME Siri /Tollefsdatter/
+1 SEX F
+1 BIRT
+2 DATE ABT 1746
+1 FAMS @F24113@
+1 NOTE Probable link. Mother of Hans at Rasten. Age estimated from the 1801 census. The link through Hans remains provisional.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044522418
+1 SOUR https://www.digitalarkivet.no/census/person/pf01058245002483
+0 @I234@ INDI
+1 NAME Knud /Knudsen/
+1 SEX M
+1 BIRT
+2 DATE ABT 1755
+1 BURI
+2 DATE 4 JUL 1810
+1 FAMS @F24114@
+1 NOTE Probable link. Anne’s father at Hofdnesset. Buried on 4 July 1810. Identification through Anne remains provisional.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044521731
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044522262
+1 SOUR https://www.digitalarkivet.no/census/person/pf01058245001481
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000000716259
+0 @I235@ INDI
+1 NAME Dorthe /Torgersdatter/
+1 SEX F
+1 BIRT
+2 DATE ABT 1749
+1 FAMS @F24114@
+1 NOTE Probable link. Anne’s mother at Hofdnesset. Identification through Anne remains provisional.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044521731
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044522262
+1 SOUR https://www.digitalarkivet.no/census/person/pf01058245001481
 0 @I240@ INDI
 1 NAME Peder Pedersen /Lombnæs/
 1 SEX M
@@ -1989,6 +2252,7 @@
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000000921992
 1 SOUR https://www.digitalarkivet.no/census/person/pf01058246001453
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000000810280
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009530516
 0 @I245@ INDI
 1 NAME Marit /Simonsdatter/
 1 SEX F
@@ -2036,6 +2300,9 @@
 1 SOUR https://goto.digitalarkivet.no/kb20061201010100
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=32
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
+1 SOUR https://goto.digitalarkivet.no/kb20061201010032
+1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=51
+1 SOUR https://goto.digitalarkivet.no/kb20061201010038
 0 @I257@ INDI
 1 NAME Sara Jacobsdatter /Klepp/
 1 SEX F
@@ -2045,6 +2312,7 @@
 1 SOUR https://goto.digitalarkivet.no/kb20061201010100
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=32
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
+1 SOUR https://goto.digitalarkivet.no/kb20061201010038
 0 @I258@ INDI
 1 NAME Torbjørn Gundersen /Garstad/
 1 SEX M
@@ -2080,6 +2348,8 @@
 1 NOTE Baptized 30 Jan 1729. Listed at age twelve in his father’s 1741 estate. His own probate in October 1774 lists Kirstine, 21, and Jon, 17.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
 1 SOUR https://goto.digitalarkivet.no/kb20061201010088
+1 SOUR https://goto.digitalarkivet.no/kb20061201010035
+1 SOUR https://goto.digitalarkivet.no/kb20061201010042
 0 @I263@ INDI
 1 NAME Anne /Zachariasdatter/
 1 SEX F
@@ -2090,6 +2360,8 @@
 1 NOTE Baptized 13 May 1731. Widow at Bamle in 1774, vol. 9 fol. 40b.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
 1 SOUR https://goto.digitalarkivet.no/kb20061201010092
+1 SOUR https://goto.digitalarkivet.no/kb20061201010035
+1 SOUR https://goto.digitalarkivet.no/kb20061201010042
 0 @I320@ INDI
 1 NAME Anders Andersen /Torsnæs/
 1 SEX M
@@ -2596,6 +2868,7 @@
 1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 1 SOUR https://goto.digitalarkivet.no/kb20071102630469
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001104056
 0 @I411@ INDI
 1 NAME Johanna Margrethe Iversdatter /Lech/
 1 SEX F
@@ -2608,6 +2881,7 @@
 1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 1 SOUR https://goto.digitalarkivet.no/kb20071102630469
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001104056
 0 @I456@ INDI
 1 NAME Peder /Halvorsen/
 1 SEX M
@@ -2760,6 +3034,7 @@
 1 FAMS @F262@
 1 NOTE Bamle estate of 16 May 1741, vol. 4 p. 45b. The estate included Thorsdal.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
+1 SOUR https://goto.digitalarkivet.no/kb20061201010035
 0 @I525@ INDI
 1 NAME Jøran /Jonsdatter/
 1 SEX F
@@ -2767,6 +3042,7 @@
 1 FAMS @F262@
 1 NOTE Widow named with her late father in 1741.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
+1 SOUR https://goto.digitalarkivet.no/kb20061201010035
 0 @I526@ INDI
 1 NAME Zacharias Evensen /Stokke/
 1 SEX M
@@ -2775,6 +3051,7 @@
 1 NOTE Father of Anne according to the 1757 and 1759 Stokke østre estates, vol. 4 p. 487 and vol. 6a fol. 38.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
 1 SOUR https://goto.digitalarkivet.no/kb20061201010092
+1 SOUR https://goto.digitalarkivet.no/kb20061201010035
 0 @I527@ INDI
 1 NAME Tore /Torsdatter/
 1 SEX F
@@ -2785,6 +3062,7 @@
 1 NOTE Baptized at Rogn. Her family is identified in her mother’s 1772 estate, vol. 7 fol. 58.
 1 SOUR https://goto.digitalarkivet.no/kb20061201010057
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
+1 SOUR https://goto.digitalarkivet.no/kb20061201010035
 0 @I640@ INDI
 1 NAME Anders /Stenulfsen/
 1 SEX M
@@ -3279,8 +3557,8 @@
 1 NAME Else /Joensdatter/
 1 SEX F
 1 FAMS @F515@
-1 NOTE Estate of 15 November 1735, vol. 3b p. 248b. Her granddaughter Sara is now married to Søren Joensen Findal. Ødegården suggests links through Jon Jensen Lien and Anne Christe
-2 CONC nsdatter Åfoss to an earlier Gaute Åfoss. Conflicting dates leave the proposed 1500s extension outside the tree.
+1 NOTE Estate of 15 November 1735, vol. 3b p. 248b. Her granddaughter Sara is now married to Søren Joensen Findal. Ødegården suggests links through Jon Jensen Lien and Anne Christensdatter Åfoss to an earlier Gaute Åfoss. Conflicting dates lea
+2 CONC ve the proposed 1500s extension outside the tree.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=68
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=90
@@ -3623,8 +3901,8 @@
 1 NAME Tore /Torsdatter/
 1 SEX F
 1 FAMS @F1054@
-1 NOTE Elder Tore at Rogn. The 1702 estate, vol. 2 p. 207a, lists Tor Tostensen as a son. Further proposed links to Tord Sørensen rest on uncertain dates. The compilation suggests a p
-2 CONC aternal line for her son through Tosten Andersen Rogn and Anders Tordsen to Tord Sørensen Rogn, born perhaps around 1563. The last step lacks a clear citation and is excluded from the tree.
+1 NOTE Elder Tore at Rogn. The 1702 estate, vol. 2 p. 207a, lists Tor Tostensen as a son. Further proposed links to Tord Sørensen rest on uncertain dates. The compilation suggests a paternal line for her son through Tosten Andersen Rogn and Ander
+2 CONC s Tordsen to Tord Sørensen Rogn, born perhaps around 1563. The last step lacks a clear citation and is excluded from the tree.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=100
 1 SOUR https://oursmallworld.org/2011%20Reidar%20Kjellemyr%20Forfedrebok.pdf#page=126
@@ -3763,6 +4041,8 @@
 1 NOTE Anne’s older sister. Anders identifies her and Stein as Simen and Odd’s parents. Named in the twins’ announcement.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19630509_63_105_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19581201_96_278_1-1_004_null
 0 @I10002@ INDI
 1 NAME Odd /Nytrøen/
 1 SEX M
@@ -3770,16 +4050,18 @@
 1 NOTE Anne’s twin brother, as confirmed by Anders. The twins’ birth was announced together in 1963.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19630509_63_105_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19581201_96_278_1-1_004_null
 0 @I10003@ INDI
 1 NAME Ola /Nytrøen Høye/
 1 SEX M
 1 FAMC @F101@
 1 FAMS @F2118@
-1 NOTE Anne’s maternal half-brother. Anders confirmed that Einar was his father. Hild, Gunhild and Ola planned a children’s summer camp at Syringa in 1993. The article explicitly calls Gunhild and Ola Hild’s cousins.
+1 NOTE Anne’s maternal half-brother. Anders confirmed that Einar was his father. Hild, Gunhild and Ola planned a children’s summer camp at Syringa in 1993. The article explicitly calls Gunhild and Ola Hild’s cousins. In 2002, Siri Stokkelan
+2 CONC d and Ola Høye announced the birth of a daughter. The notice does not name her.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19951219_95_294_1-1_031_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20061207_106_284_4-1_045_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19930618_93_136_1-1_007_null
-1 NOTE In 2002, Siri Stokkeland and Ola Høye announced the birth of a daughter. The notice does not name her.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20020821_102_191_1-1_034_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_20020821_32_191_1-1_026_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690718_45_162_1-1_002_null
@@ -3798,6 +4080,8 @@
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002742297
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690701_45_147_1-1_009_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19951219_95_294_1-1_031_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003814701
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19690718_45_162_1-1_002_null
 0 @I10005@ INDI
 1 NAME Christine Turid /Rolsted/
 1 SEX F
@@ -3836,6 +4120,8 @@
 1 NOTE Infant son of Bodil and Karl. Two April notices distinguish this child from the younger twin. Surname taken from his parents.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19610413_61_84_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19610418_61_88_1-1_008_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19581201_96_278_1-1_004_null
 0 @I10010@ INDI
 1 NAME Olav /Nytrøen/
 1 SEX M
@@ -3847,6 +4133,9 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19980313_74_61_1-1_052_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20040329_80_76_1-1_052_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20040326_104_73_1-1_010_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003846534
+1 SOUR https://goto.digitalarkivet.no/kb20060626140051
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19671127_67_275_1-1_005_null
 0 @I10011@ INDI
 1 NAME Meta-Kari /Brændvang/
 1 SEX F
@@ -3854,6 +4143,7 @@
 1 NOTE Teacher from Tynset. Also Meta-Kari Nytrøen. Known to Anne as tante Meta.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19670727_43_170_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20040326_104_73_1-1_010_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19671127_67_275_1-1_005_null
 0 @I10012@ INDI
 1 NAME Sigrid /Nytrøen/
 1 SEX F
@@ -3863,6 +4153,9 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_oestlendingenoesterdoelen_null_null_19750827_75_196_1-1_014_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19680611_44_131_1-1_002_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003846534
+1 SOUR https://goto.digitalarkivet.no/kb20060626140051
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null
 0 @I10013@ INDI
 1 NAME Jon-Erik /Brun/
 1 SEX M
@@ -3875,12 +4168,15 @@
 1 SEX F
 1 FAMC @F104@
 1 FAMS @F2010@
-1 NOTE Probable link. First cousin of Anne. Probable daughter of Olav and Meta-Kari based on both grandmothers’ family notices and the Syringa report. Hild, Gunhild and Ola planned a c
-2 CONC hildren’s summer camp at Syringa in 1993. The article explicitly calls Gunhild and Ola Hild’s cousins. Placement of the parents is probable. Anders also confirmed the family connection.
+1 NOTE Probable link. First cousin of Anne. Probable daughter of Olav and Meta-Kari based on both grandmothers’ family notices and the Syringa report. Hild, Gunhild and Ola planned a children’s summer camp at Syringa in 1993. The article explic
+2 CONC itly calls Gunhild and Ola Hild’s cousins. Placement of the parents is probable. Anders also confirmed the family connection.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_19790606_9_126_1-1_015_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19780622_78_140_1-1_012_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19930618_93_136_1-1_007_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19670727_43_170_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19671127_67_275_1-1_005_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19990828_75_222_1-1_014_null
 0 @I10015@ INDI
 1 NAME Kari /Nytrøen/
 1 SEX F
@@ -3890,6 +4186,9 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_19790606_9_126_1-1_015_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19780622_78_140_1-1_012_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19670727_43_170_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19671127_67_275_1-1_005_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20060804_106_177_1-1_036_null
 0 @I10016@ INDI
 1 NAME Astri /Brun/
 1 SEX F
@@ -3899,16 +4198,21 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900504_90_101_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19880607_88_128_1-1_028_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19680611_44_131_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20060830_106_199_1-1_051_null
 0 @I10017@ INDI
 1 NAME Gunhild /Brun/
 1 SEX F
 1 FAMC @F105@
-1 NOTE Probable link. Sisters, likely daughters of Sigrid and Jon-Erik. Gunhild also appears as Gunnhild in Brynhild’s notice. Hild, Gunhild and Ola planned a children’s summer cam
-2 CONC p at Syringa in 1993. The article explicitly calls Gunhild and Ola Hild’s cousins. Placement of the parents is probable. Anders also confirmed the family connection.
+1 NOTE Probable link. Sisters, likely daughters of Sigrid and Jon-Erik. Gunhild also appears as Gunnhild in Brynhild’s notice. Hild, Gunhild and Ola planned a children’s summer camp at Syringa in 1993. The article explicitly calls Gunhild and O
+2 CONC la Hild’s cousins. Placement of the parents is probable. Anders also confirmed the family connection.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900504_90_101_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19880607_88_128_1-1_028_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19900521_90_114_1-1_032_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19930618_93_136_1-1_007_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19680611_44_131_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null
 0 @I10018@ INDI
 1 NAME Astrid /Nytrøen/
 1 SEX F
@@ -3917,11 +4221,14 @@
 1 DEAT
 2 DATE 9 DEC 1991
 1 FAMC @F14@
-1 NOTE Twin of Odd, aunt to Bodil. In 1920 she taught in Hammerfest. Very likely the older Tante Astri remembered by Anne.
+1 NOTE Anders confirms that Anne’s «tante Astri» was Astrid Nytrøen, Odd’s twin and Bodil’s aunt. She taught in Hammerfest in 1920. In 1934 the bridge magazine listed Astrid and Yngvar Nytrøen as a pair from Hammerfest.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928687
 1 SOUR https://www.digitalarkivet.no/census/person/pf01074319003476
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19911216_67_292_1-1_033_null
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002570384
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004458242
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000127331
+1 SOUR https://www.bridgemagasiner.no/var/fckeditor/bridgemagasiner/file/Nordisk%20Bridgemagasin/1934/nbm_9_1934.pdf#page=6
 0 @I10019@ INDI
 1 NAME Yngvar /Nytrøen/
 1 SEX M
@@ -3930,10 +4237,13 @@
 1 DEAT
 2 DATE 25 OCT 1982
 1 FAMC @F14@
-1 NOTE Younger brother of the twins. Student at Elverum teachers’ college in 1920.
+1 NOTE Younger brother of the twins. Student at Elverum teachers’ college in 1920. A national bridge tournament report in 1934 lists Astrid and Yngvar Nytrøen together under Hammerfest.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01036416000151
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073720005288
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003816808
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000004458242
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000127331
+1 SOUR https://www.bridgemagasiner.no/var/fckeditor/bridgemagasiner/file/Nordisk%20Bridgemagasin/1934/nbm_9_1934.pdf#page=6
 0 @I10020@ INDI
 1 NAME Ludvik Noralf /Christensen/
 1 SEX M
@@ -3943,12 +4253,13 @@
 2 DATE 22 OCT 2012
 1 FAMC @F6@
 1 FAMS @F106@
-1 NOTE Anne’s uncle on Værøy. Eldest of five children. Fisherman, later in the fish and timber trades. The family remembered his birth during lefse baking. The family says he rode 2
-2 CONC 5 kilometres each way over gravel roads on Saturdays to be with Bente. Annette is named as a granddaughter. Her parent is not specified.
+1 NOTE Anne’s uncle on Værøy. Eldest of five children. Fisherman, later in the fish and timber trades. The family remembered his birth during lefse baking. The family says he rode 25 kilometres each way over gravel roads on Saturdays to be wit
+2 CONC h Bente. Annette is named as a granddaughter. Her parent is not specified.
 1 SOUR https://abcdocz.com/doc/2792220/kirkebladet-for-v%C3%A6r%C3%B8y-og-r%C3%B8st---v%C3%A6r%C3%B8ya.no
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003217724
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_lofotposten_null_null_19640312_69_61_1-1_014_null
 1 SOUR https://doczz.net/doc/6910411/kirkebladet-for-v%C3%A6r%C3%B8y-og-r%C3%B8st---v%C3%A6r%C3%B8ya.no
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 0 @I10021@ INDI
 1 NAME Julie Elide /Breivik/
 1 SEX F
@@ -3997,6 +4308,8 @@
 1 FAMC @F107@
 1 NOTE Anders’s second cousin through Karl Johan Vold and Konstanse Marie. The parents named him in a signed newspaper letter.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_tvedestrandsposten_null_null_20070327_135_36_1-1_004_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_lofotposten_null_null_19861231_91_302_1-1_023_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsframtid_null_null_19870126_78_21_1-1_010_null
 0 @I10027@ INDI
 1 NAME Herløv Kjell /Christensen/
 1 SEX M
@@ -4010,6 +4323,7 @@
 1 NOTE Also Herløf in his brother’s memorial. The notice also names grandchildren Ann-Lene, Andreas, Morten, Trine, Kurt, Chris and Joachim. Further placements among his children remain open.
 1 SOUR https://abcdocz.com/doc/2792220/kirkebladet-for-v%C3%A6r%C3%B8y-og-r%C3%B8st---v%C3%A6r%C3%B8ya.no
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002742254
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 0 @I10028@ INDI
 1 NAME Bjarne Håkon /Christensen/
 1 SEX M
@@ -4022,6 +4336,7 @@
 1 NOTE Brother of Ludvik and Karl of Værøy. The notice names grandchildren Karl-Magnus, Solveig Elisabeth, Christian and Sofie. Their respective parents remain open.
 1 SOUR https://abcdocz.com/doc/2792220/kirkebladet-for-v%C3%A6r%C3%B8y-og-r%C3%B8st---v%C3%A6r%C3%B8ya.no
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003323632
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 0 @I10029@ INDI
 1 NAME Reidun /Christensen/
 1 SEX F
@@ -4031,6 +4346,7 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_lofotposten_null_null_19640312_69_61_1-1_014_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlys_null_null_19950825_94_195_1-1_026_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlys_null_null_20050825_104_196_1-1_056_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000006844304
 0 @I10030@ INDI
 1 NAME Lars Anders /Hafreager/
 1 SEX M
@@ -4039,6 +4355,8 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19690814_95_185_1-1_010_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19721220_98_295_1-1_010_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19910612_78_109_1-1_027_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19521114_39_264_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarkarbeiderblad_null_null_19521113_31_263_1-1_002_null
 0 @I10031@ INDI
 1 NAME Bodil /Hafreager/
 1 SEX F
@@ -4050,6 +4368,10 @@
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073830001649
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19690814_95_185_1-1_010_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19721220_98_295_1-1_010_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010803337
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011204438
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarkarbeiderblad_null_null_19381206_17_282_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19381206_25_282_1-1_002_null
 0 @I10100@ INDI
 1 NAME Halvor A. /Fehn/
 1 SEX M
@@ -4059,10 +4381,15 @@
 2 DATE 11 FEB 1968
 1 FAMC @F5@
 1 FAMS @F108@
-1 NOTE At Rauhaug, later ran a factory at Fen.
+1 NOTE At Rauhaug, later ran a factory at Fen. Possibly the agronomist Halvor Fæhn at Ulleren in Øvre Eiker in 1920. The census gives 7 December, two days later than the 5 December birth recorded at baptism.
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000001868179
 1 SOUR https://gamleholla.no/Bygdebok/21_VipetoOvre.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000019148614
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073787003368
+1 SOUR https://media.digitalarkivet.no/fs10761810604425
+1 SOUR https://media.digitalarkivet.no/fs10761810604426
 0 @I10101@ INDI
 1 NAME Kristen A. /Fehn/
 1 SEX M
@@ -4075,6 +4402,10 @@
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000001987968
 1 SOUR https://gamleholla.no/Bygdebok/21_VipetoOvre.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://media.digitalarkivet.no/fs10761816207525
+1 SOUR https://media.digitalarkivet.no/fs10761816207526
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002532
 0 @I10102@ INDI
 1 NAME Thor /Fehn/
 1 SEX M
@@ -4088,6 +4419,10 @@
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002717116
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19950520_121_115_1-1_010_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://media.digitalarkivet.no/fs10761816207489
+1 SOUR https://media.digitalarkivet.no/fs10761816207490
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002533
 0 @I10103@ INDI
 1 NAME Helene /Fehn/
 1 SEX F
@@ -4096,10 +4431,14 @@
 1 DEAT
 2 DATE 16 APR 1964
 1 FAMC @F5@
-1 NOTE Possible sponsor at Sigrid’s baptism.
+1 NOTE Possible sponsor at Sigrid’s baptism. She followed Thor and preceded Ingeborg in 1910. This makes her a candidate for the empty fifth place at Fen in 1920. No individual slip confirms this.
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000001948509
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19640418_90_89_1-1_010_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://www.digitalarkivet.no/census/person/pf01036524002655
+1 SOUR https://www.digitalarkivet.no/census/rural-residence/bf01073839002530
+1 SOUR https://www.gamleholla.no/Kilder/FolketellingHolla1920.htm
 0 @I10104@ INDI
 1 NAME Ingeborg Kristine /Fehn/
 1 SEX F
@@ -4111,6 +4450,10 @@
 1 NOTE Married Oskar Svenkerud.
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003466175
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://media.digitalarkivet.no/fs10761816210331
+1 SOUR https://media.digitalarkivet.no/fs10761816210332
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002534
 0 @I10105@ INDI
 1 NAME Agnes Kristine /Fehn/
 1 SEX F
@@ -4123,6 +4466,10 @@
 1 NOTE Also Kirstine. Bought Fen with her husband in 1963.
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002972960
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://media.digitalarkivet.no/fs10761816210357
+1 SOUR https://media.digitalarkivet.no/fs10761816210358
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002535
 0 @I10106@ INDI
 1 NAME Maren Esther /Fehn/
 1 SEX F
@@ -4133,6 +4480,10 @@
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002538
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003313408
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://media.digitalarkivet.no/fs10761816210187
+1 SOUR https://media.digitalarkivet.no/fs10761816210188
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002536
 0 @I10107@ INDI
 1 NAME Ragnhild /Fehn/
 1 SEX F
@@ -4147,6 +4498,10 @@
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003250038
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19850722_111_165_1-1_009_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20030801_129_176_1-1_031_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://media.digitalarkivet.no/fs10761816210249
+1 SOUR https://media.digitalarkivet.no/fs10761816210250
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073839002537
 0 @I10108@ INDI
 1 NAME Martha /Fehn/
 1 SEX F
@@ -4156,8 +4511,8 @@
 2 DATE 1 OCT 2008
 1 FAMC @F5@
 1 FAMS @F2115@
-1 NOTE Married Einar Hatlo. Listed with Anders H. Fehn and Mildrid as their foster daughter in Larvik in 1920. Her 2008 notice groups Einar, Thomas, Christian, Marte, Anna, Lars, H
-2 CONC ege, Marius, Mari, Martin, Simen and Bendik as apparent grandchildren. The Holla register gives Marta, girls’ entry 16. Baptized on 22 June 1919.
+1 NOTE Married Einar Hatlo. Listed with Anders H. Fehn and Mildrid as their foster daughter in Larvik in 1920. Her 2008 notice groups Einar, Thomas, Christian, Marte, Anna, Lars, Hege, Marius, Mari, Martin, Simen and Bendik as apparent grandchildre
+2 CONC n. The Holla register gives Marta, girls’ entry 16. Baptized on 22 June 1919.
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002517912
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073804010242
@@ -4165,6 +4520,8 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_sandefjordsblad_null_null_19680529_77_122_1-1_002_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlandsposten_null_null_20081003_127_229_1-1_045_null
 1 SOUR https://goto.digitalarkivet.no/kb20060518010470
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null
 0 @I10109@ INDI
 1 NAME Gunhild Marie /Fehn/
 1 SEX F
@@ -4179,6 +4536,7 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19700131_57_26_1-1_008_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19690421_56_90_1-1_006_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19480911_35_210_1-1_006_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
 0 @I10110@ INDI
 1 NAME Kirsten Elise /Fehn/
 1 SEX F
@@ -4188,11 +4546,12 @@
 2 DATE 19 MAR 2012
 1 FAMC @F5@
 1 FAMS @F2114@
-1 NOTE Known as Bibbi. Her notice as Kirsten Elise Fehn Stenstad explicitly identifies her sister Sigrid. Likely grandchildren include Marte, Johan, Hedda, Jaran, Liv Kristin, Kris
-2 CONC ten, Jørgen, Aleksander Dag and Clay Anders. Individual parents unresolved.
+1 NOTE Known as Bibbi. Her notice as Kirsten Elise Fehn Stenstad explicitly identifies her sister Sigrid. Likely grandchildren include Marte, Johan, Hedda, Jaran, Liv Kristin, Kristen, Jørgen, Aleksander Dag and Clay Anders. Individual parents unr
+2 CONC esolved.
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003194414
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20120321_137_69_1-1_036_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000010996238
 0 @I10111@ INDI
 1 NAME Ebba Dortea /Løken/
 1 SEX F
@@ -4212,6 +4571,7 @@
 1 SOUR https://gamleholla.no/Bygdebok/21_VipetoOvre.htm
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20160412_141_84_1-1_032_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20160503_141_102_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20061011_132_248_1-1_032_null
 0 @I10113@ INDI
 1 NAME Bernt Anders /Fehn/
 1 SEX M
@@ -4270,6 +4630,8 @@
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002272997
 1 SOUR https://www.grenlandslekt.no/Gravsteder/Bamble.htm
 1 SOUR https://goto.digitalarkivet.no/kb20051004060415
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011468047
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011098426
 0 @I10122@ INDI
 1 NAME Sigrid /Berg/
 1 SEX F
@@ -4296,6 +4658,7 @@
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000004975642
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19481104_35_256_1-1_002_null
 1 SOUR https://goto.digitalarkivet.no/kb20051004050039
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011098426
 0 @I10124@ INDI
 1 NAME Leif Reidar /Rygh/
 1 SEX M
@@ -4320,6 +4683,7 @@
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000003179692
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19781010_104_234_1-1_018_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19810213_107_37_1-1_018_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19481104_35_256_1-1_002_null
 0 @I10126@ INDI
 1 NAME Simon /Hafreager/
 1 SEX M
@@ -4332,6 +4696,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000022249558
 1 SOUR https://www.digitalarkivet.no/census/person/pf01105385001312
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_mossavis_null_null_19490120_75_16_1-1_005_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011468047
 0 @I10127@ INDI
 1 NAME Nils Ingolf /Hafreager/
 1 SEX M
@@ -4345,6 +4710,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000031309621
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073834001457
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19560524_82_116_1-1_008_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011468047
 0 @I10128@ INDI
 1 NAME Christian /Hafreager/
 1 SEX M
@@ -4357,6 +4723,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000020386426
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073827000201
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19500822_37_191_1-1_002_null
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000011468047
 0 @I10129@ INDI
 1 NAME Therese /Hafreager/
 1 SEX F
@@ -4376,14 +4743,16 @@
 1 FAMC @F15@
 1 NOTE Chauffeur at Lomness in the 1920 census.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I10131@ INDI
 1 NAME Sigrund /Lomnes/
 1 SEX F
 1 BIRT
 2 DATE 3 AUG 1903
 1 FAMC @F15@
-1 NOTE Dairy worker at Lomness in the 1920 census.
+1 NOTE The 1920 census lists her as a milkmaid at Lomness.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I10132@ INDI
 1 NAME Jakob /Lomnes/
 1 SEX M
@@ -4392,6 +4761,7 @@
 1 FAMC @F15@
 1 NOTE Brother of Brynhild at Lomness in the 1920 census.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I10133@ INDI
 1 NAME Gunvor /Lomnes/
 1 SEX F
@@ -4400,6 +4770,7 @@
 1 FAMC @F15@
 1 NOTE Sister of Brynhild at Lomness in the 1920 census.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I10134@ INDI
 1 NAME Gudmund /Lomnes/
 1 SEX M
@@ -4408,6 +4779,7 @@
 1 FAMC @F15@
 1 NOTE Brother of Brynhild at Lomness in the 1920 census.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I10135@ INDI
 1 NAME Fridtjof /Lomnes/
 1 SEX M
@@ -4416,6 +4788,7 @@
 1 FAMC @F15@
 1 NOTE Brother of Brynhild at Lomness in the 1920 census.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I10136@ INDI
 1 NAME Per /Lomnes/
 1 SEX M
@@ -4424,6 +4797,7 @@
 1 FAMC @F15@
 1 NOTE Brother of Brynhild at Lomness in the 1920 census.
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073725000782
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005323938
 0 @I10138@ INDI
 1 NAME Judith
 1 SEX F
@@ -4492,6 +4866,8 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000001572230
 1 SOUR https://www.digitalarkivet.no/census/person/pf01073726001715
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002125361
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001160429
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003814701
 0 @I10148@ INDI
 1 NAME Petrine /Fredriksdatter/
 1 SEX F
@@ -4505,6 +4881,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000021186145
 1 SOUR https://www.digitalarkivet.no/census/person/pf01037072003209
 1 SOUR https://www.digitalarkivet.no/view/387/pc00000002381802
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003814701
 0 @I10150@ INDI
 1 NAME Simon Bernhardt Eriksen /Høye/
 1 SEX M
@@ -4518,6 +4895,7 @@
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000001496149
 1 SOUR https://www.digitalarkivet.no/census/person/pf01052745001713
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000002199890
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001160429
 0 @I10151@ INDI
 1 NAME Goro Severine /Sevatsdatter/
 1 SEX F
@@ -4530,6 +4908,7 @@
 1 NOTE Mother of Sigvald.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000001495168
 1 SOUR https://www.digitalarkivet.no/view/267/pg00000004047032
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001160429
 0 @I10152@ INDI
 1 NAME Fredrik /Olsen/
 1 SEX M
@@ -4595,6 +4974,8 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digibok_2016092848073_0107
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19690814_95_185_1-1_010_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19721220_98_295_1-1_010_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarkarbeiderblad_null_null_19381206_17_282_1-1_002_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_porsgrunnsdagblad_null_null_19381206_25_282_1-1_002_null
 0 @I10161@ INDI
 1 NAME Ove Martin /Martinsen/
 1 SEX M
@@ -4612,6 +4993,7 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20030312_103_60_1-1_036_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20081119_107_270_1-1_054_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19930618_93_136_1-1_007_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19990828_75_222_1-1_014_null
 0 @I10163@ INDI
 1 NAME Guro
 1 SEX F
@@ -4621,6 +5003,7 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20030312_103_60_1-1_036_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20081119_107_270_1-1_054_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_19930618_93_136_1-1_007_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19990828_75_222_1-1_014_null
 0 @I10164@ INDI
 1 NAME Bjørn /Rygh/
 1 SEX M
@@ -4693,6 +5076,7 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19950304_133_54_1-1_012_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_avisanordland_null_null_20020504_1_61_1-1_044_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsframtid_null_null_19951220_86_295_1-1_012_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_avisanordland_null_null_20080515_0_111_1-1_041_null
 0 @I10174@ INDI
 1 NAME William
 1 SEX M
@@ -4701,6 +5085,7 @@
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsposten_null_null_19950304_133_54_1-1_012_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_avisanordland_null_null_20020504_1_61_1-1_044_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_nordlandsframtid_null_null_19951220_86_295_1-1_012_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_avisanordland_null_null_20080515_0_111_1-1_041_null
 0 @I10200@ INDI
 1 NAME Simon /Sørensen/
 1 SEX M
@@ -4739,6 +5124,7 @@
 1 FAMC @F128@
 1 NOTE Named in Søren Jonsen’s 1780 estate and as Sara’s son in the Asdal estate of 1782.
 1 SOUR https://www.sorter.biz/Bamble/bamblesk.htm
+1 SOUR https://goto.digitalarkivet.no/kb20061201010038
 0 @I10205@ INDI
 1 NAME Kirstie /Sørensdatter/
 1 SEX F
@@ -4754,6 +5140,7 @@
 1 FAMC @F16@
 1 NOTE Child of Simon Gundersen and Marie Petronelle Evensdatter in the Bamble parish register. Given names as recorded.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000037045148
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I10211@ INDI
 1 NAME Everin Andreas
 1 SEX M
@@ -4763,6 +5150,7 @@
 1 NOTE Child of Simon Gundersen and Marie Petronelle Evensdatter in the Bamble parish register. Given names as recorded.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000036998621
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001646
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I10212@ INDI
 1 NAME Kirsten Maria
 1 SEX F
@@ -4772,6 +5160,7 @@
 1 NOTE Child of Simon Gundersen and Marie Petronelle Evensdatter in the Bamble parish register. Given names as recorded.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000036999488
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001646
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I10213@ INDI
 1 NAME Birgitte Matthea
 1 SEX F
@@ -4781,6 +5170,7 @@
 1 NOTE Child of Simon Gundersen and Marie Petronelle Evensdatter in the Bamble parish register. Given names as recorded.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000037001477
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001646
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I10214@ INDI
 1 NAME Anders Christian
 1 SEX M
@@ -4790,6 +5180,7 @@
 1 NOTE Child of Simon Gundersen and Marie Petronelle Evensdatter in the Bamble parish register. Given names as recorded.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000037049654
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001646
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I10215@ INDI
 1 NAME Simonine Marie
 1 SEX F
@@ -4799,6 +5190,7 @@
 1 NOTE Child of Simon Gundersen and Marie Petronelle Evensdatter in the Bamble parish register. Given names as recorded.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000023862166
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001646
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I10216@ INDI
 1 NAME Ingeborg Kirstine
 1 SEX F
@@ -4808,6 +5200,7 @@
 1 NOTE Child of Simon Gundersen and Marie Petronelle Evensdatter in the Bamble parish register. Given names as recorded.
 1 SOUR https://www.digitalarkivet.no/view/255/pd00000023863555
 1 SOUR https://www.digitalarkivet.no/census/person/pf01038133001646
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009741295
 0 @I10220@ INDI
 1 NAME Bærulf /Fjeldvik/
 1 SEX M
@@ -4816,6 +5209,7 @@
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19850722_111_165_1-1_009_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19850724_111_167_1-1_003_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20030801_129_176_1-1_031_null
 0 @I10221@ INDI
 1 NAME Georg /Låbakk/
 1 SEX M
@@ -4823,6 +5217,9 @@
 1 NOTE District agronomist, married Ingrid Fehn in 1960.
 1 SOUR https://gamleholla.no/Bygdebok/21_VipetoOvre.htm
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19930505_119_101_1-1_012_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20160412_141_84_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20160503_141_102_1-1_032_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20061011_132_248_1-1_032_null
 0 @I10222@ INDI
 1 NAME Anne Lise /Oksum/
 1 SEX F
@@ -4830,6 +5227,7 @@
 1 NOTE Wife of Bernt Anders Fehn.
 1 SOUR https://gamleholla.no/Bygdebok/21_VipetoOvre.htm
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19930505_119_101_1-1_012_null
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20061011_132_248_1-1_032_null
 0 @I10223@ INDI
 1 NAME Sigrid
 1 SEX F
@@ -5025,8 +5423,7 @@
 1 NAME Siri /Stokkeland/
 1 SEX F
 1 FAMS @F2118@
-1 NOTE Family account. Mother of Kari and Maren with Ola Nytrøen Høye, as Anders confirmed.
-1 NOTE In 2002, Siri Stokkeland and Ola Høye announced the birth of a daughter. The notice does not name her.
+1 NOTE Family account. Mother of Kari and Maren with Ola Nytrøen Høye, as Anders confirmed. In 2002, Siri Stokkeland and Ola Høye announced the birth of a daughter. The notice does not name her.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_ostlendingen_null_null_20020821_102_191_1-1_034_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_hamardagblad_null_null_20020821_32_191_1-1_026_null
 0 @I10251@ INDI
@@ -5066,10 +5463,9 @@
 0 @I10256@ INDI
 1 NAME Mikael Bang /Andersen/
 1 SEX M
-1 DEAT Y
 1 FAMC @F2120@
-1 NOTE Family account. Anders identifies Mikael as the son of Bente Bang Andersen and Geir and as Eline and Erle’s brother through Bente. Both sisters’ family greetings mention Mikael. The newspaper index places his full name and the
-2 CONC  names Bente, Geir, Eline and Erle on the same page of Varden. Anders recalled that Mikael died of cancer. The exact date is unknown.
+1 NOTE Family account. Anders identifies Mikael as the son of Bente Bang Andersen and Geir and as Eline and Erle’s brother through Bente. Both sisters’ family greetings mention Mikael. The newspaper index places his full name and the names Bent
+2 CONC e, Geir, Eline and Erle on the same page of Varden. Anders recalled that Mikael died of cancer. The exact date is unknown.
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_19990705_77_151_1-1_020_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_telemarksavisa_null_null_20070508_85_105_1-1_023_null
 1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1-1_027_hovedavis
@@ -5155,6 +5551,7 @@
 1 FAMC @F205@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 99 under 53. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001104056
 0 @I20100@ INDI
 1 NAME Kirsten Ebrika Aas /Kaufmann/
 1 SEX F
@@ -5164,6 +5561,7 @@
 1 FAMS @F24007@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 100 under 53. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001104056
 0 @I20102@ INDI
 1 NAME Iverina Lech /Kaufman/
 1 SEX F
@@ -5172,6 +5570,7 @@
 1 FAMC @F205@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 102 under 53. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000001104056
 0 @I20103@ INDI
 1 NAME Kirsten Aas /Lech/
 1 SEX F
@@ -5216,6 +5615,7 @@
 1 FAMC @F2202@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 182 under 101. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 0 @I20183@ INDI
 1 NAME Nicolai Conradi /Hardie/
 1 SEX M
@@ -5226,6 +5626,7 @@
 1 FAMC @F2202@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 183 under 101. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 0 @I20184@ INDI
 1 NAME Bertine Henriette /Hardie/
 1 SEX F
@@ -5235,6 +5636,7 @@
 1 FAMS @F24013@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 184 under 101. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 0 @I20185@ INDI
 1 NAME Margrete Christine Caroline /Hardie/
 1 SEX F
@@ -5245,6 +5647,7 @@
 1 FAMC @F2202@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 185 under 101. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 0 @I20186@ INDI
 1 NAME Margrethe Christine Caroline /Hardie/
 1 SEX F
@@ -5255,6 +5658,7 @@
 1 FAMC @F2202@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 186 under 101. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://goto.digitalarkivet.no/kb20050420010163
 0 @I20187@ INDI
 1 NAME Hanna /Schønning/
 1 SEX F
@@ -5397,6 +5801,7 @@
 1 FAMC @F51@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 424 under 181. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353159
 0 @I20426@ INDI
 1 NAME Berthe /Hardie/
 1 SEX F
@@ -5407,6 +5812,7 @@
 1 FAMC @F51@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 426 under 181. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353159
 0 @I20427@ INDI
 1 NAME Sara /Hardie/
 1 SEX F
@@ -5417,6 +5823,7 @@
 1 FAMC @F51@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 427 under 181. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353159
 0 @I20428@ INDI
 1 NAME Joachim Martin /Hardie/
 1 SEX M
@@ -5426,6 +5833,7 @@
 1 FAMS @F24022@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 428 under 181. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353159
 0 @I20429@ INDI
 1 NAME Nicolai Edvard /Hardie/
 1 SEX M
@@ -5434,6 +5842,7 @@
 1 FAMC @F51@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 429 under 181. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353159
 0 @I20430@ INDI
 1 NAME Johan Bertrand /Hardie/
 1 SEX M
@@ -5444,6 +5853,7 @@
 1 FAMC @F51@
 1 NOTE Single-source lead. Berntsen’s Aas genealogy, entry 430 under 181. This branch is derived from one compilation and needs independent checking.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000353159
 0 @I20431@ INDI
 1 NAME Johan Edvard /Raanes/
 1 SEX M
@@ -6747,6 +7157,258 @@
 1 FAMS @F24045@
 1 NOTE Single-source lead. Named as co-parent in entry 1239 of Berntsen’s Aas genealogy. A single-source lead.
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+0 @I24000@ INDI
+1 NAME Christoffer Berner /Kristensen/
+1 SEX M
+1 BIRT
+2 DATE 29 SEP 1858
+1 FAMC @F24@
+1 NOTE Home baptism. The 1875 census lists him as helping his father. The register gives the child’s first names. The patronymic follows the family’s usage.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003011941
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000324
+0 @I24001@ INDI
+1 NAME Pauline Margrethe
+1 SEX F
+1 BIRT
+2 DATE 16 DEC 1862
+1 FAMC @F24@
+1 NOTE Baptized 15 February 1863. Only given names appear at baptism.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003012441
+0 @I24002@ INDI
+1 NAME Christine Birgitte /Kristensdatter/
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1865
+1 FAMC @F24@
+1 NOTE Baptized 17 April 1865. Listed as Kristine in 1875. The register gives the child’s first names. The patronymic follows the family’s usage.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003012676
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000324
+0 @I24003@ INDI
+1 NAME Johannes Ludvig Marius /Christensen/
+1 SEX M
+1 BIRT
+2 DATE 26 DEC 1867
+1 DEAT
+2 DATE 21 MAR 1873
+1 FAMC @F24@
+1 NOTE Died in Sørland on 21 March 1873. The dates give an age of five, though the burial index says six. He was buried on 6 April. A younger brother received the same names in 1875.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003013103
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000000500092
+0 @I24004@ INDI
+1 NAME Else Christine
+1 SEX F
+1 BIRT
+2 DATE 4 FEB 1871
+1 FAMC @F24@
+1 NOTE The minister noted that she died before her home baptism could be confirmed in church. Only given names appear at baptism.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003013455
+0 @I24005@ INDI
+1 NAME Jensine Ofredia /Kristensdatter/
+1 SEX F
+1 BIRT
+2 DATE 9 MAR 1872
+1 FAMC @F24@
+1 NOTE Listed as Jensine in the 1875 household. The register gives the child’s first names. The patronymic follows the family’s usage.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003013596
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052433000324
+0 @I24006@ INDI
+1 NAME Hansine Elida
+1 SEX F
+1 BIRT
+2 DATE 29 MAR 1878
+1 FAMC @F24@
+1 NOTE Baptized at home on 2 April. Only given names appear at baptism.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000003014670
+0 @I24100@ INDI
+1 NAME Sigrid /Nytrøen/
+1 SEX F
+1 BIRT
+2 DATE 18 MAR 1892
+1 DEAT
+2 DATE 21 FEB 1972
+1 FAMC @F14@
+1 FAMS @F24100@
+1 NOTE Older sister of Odd and Astrid. She was a nanny at Brotun in 1920 and married Ole Noren in 1921. A different Sigrid Nytrøen was Bodil’s sister.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001927961
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003351686
+1 SOUR https://www.digitalarkivet.no/view/387/pc00000002089412
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073725001020
+0 @I24101@ INDI
+1 NAME Ingebjørg /Nytrøen/
+1 SEX F
+1 BIRT
+2 DATE 4 FEB 1894
+1 DEAT
+2 DATE 14 JUL 1989
+1 FAMC @F14@
+1 NOTE Teacher at Rød school in Åmot in 1920.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928228
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073722003694
+1 SOUR https://www.digitalarkivet.no/view/387/pc00000003414919
+0 @I24102@ INDI
+1 NAME Eivind Olsen /Nytrøen/
+1 SEX M
+1 BIRT
+2 DATE 2 JUL 1896
+1 DEAT
+2 DATE 6 NOV 1918
+1 FAMC @F14@
+1 FAMS @F24102@
+1 NOTE Teacher. Eivind and Dagny married on his deathbed. The Veldre clerk recorded that he died two hours after the ceremony. The marriage index misreads the surname. A second parish lists 2 November and unmarried. The two local records in Veldr
+2 CONC e carry more weight.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000001928384
+1 SOUR https://goto.digitalarkivet.no/kb20060724020544
+1 SOUR https://goto.digitalarkivet.no/kb20050103020647
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005076506
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000003125806
+1 SOUR https://goto.digitalarkivet.no/kb20050103020678
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000004010584
+0 @I24103@ INDI
+1 NAME Ole /Noren/
+1 SEX M
+1 BIRT
+2 DATE 1878
+1 FAMS @F24100@
+1 NOTE Construction worker. Husband of Sigrid Nytrøen.
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003351686
+0 @I24104@ INDI
+1 NAME Dagny Marie /Winther/
+1 SEX F
+1 BIRT
+2 DATE 9 MAY 1892
+1 DEAT
+2 DATE 3 APR 1982
+1 FAMS @F24102@
+1 NOTE Teacher from Fredrikshald. In 1920 her surname was Winther-Nytrøen. That census gives 1892, while the marriage index gives 1893. The 1924 entry for her marriage to Finn Lier Tholander supports 1892.
+1 SOUR https://goto.digitalarkivet.no/kb20060724020544
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000005076506
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073823000630
+1 SOUR https://goto.digitalarkivet.no/kb10081612120022
+1 SOUR https://www.digitalarkivet.no/view/387/pc00000003794017
+0 @I24110@ INDI
+1 NAME Anne /Olsdatter/
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1849
+1 FAMC @F29@
+1 NOTE Daughter of Ole and Inger. The 1865 census places her at Hansstuen.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000038733305
+1 SOUR https://www.digitalarkivet.no/census/person/pf01038047006619
+0 @I24111@ INDI
+1 NAME Hans /Olsen/
+1 SEX M
+1 BIRT
+2 DATE 2 JAN 1852
+1 FAMC @F29@
+1 NOTE Baptized 8 February 1852. Listed with his parents and sisters in 1865.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000038734010
+1 SOUR https://www.digitalarkivet.no/census/person/pf01038047006619
+0 @I24112@ INDI
+1 NAME Eline /Olsdatter/
+1 SEX F
+1 BIRT
+2 DATE 25 MAY 1860
+1 FAMC @F29@
+1 NOTE Older sister of Ingeborg Olava at Hansstuen.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000033521500
+1 SOUR https://www.digitalarkivet.no/census/person/pf01038047006619
+0 @I24115@ INDI
+1 NAME Knud /Hansen/
+1 SEX M
+1 BIRT
+2 DATE 4 JAN 1822
+1 DEAT
+2 DATE 24 JAN 1904
+1 FAMC @F58@
+1 NOTE Probable link. Foster father of Olava Ingeborg at Bratbakken in 1875. Possibly her paternal uncle. The link through Ole is probable.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043934418
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000004010184
+1 SOUR https://www.digitalarkivet.no/view/267/pg00000002149829
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052078001586
+0 @I24116@ INDI
+1 NAME Sivert /Hansen/
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1823
+1 FAMC @F58@
+1 NOTE Probable link. Also Syver. Married Helene Olsdatter on 3 July 1851. They lived at Hovdnæsset. The link through Ole is probable.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043936034
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008901827
+1 SOUR https://www.digitalarkivet.no/census/person/pf01038047001289
+0 @I24117@ INDI
+1 NAME Dortheus /Hansen/
+1 SEX M
+1 BIRT
+2 DATE 14 JUN 1828
+1 FAMC @F58@
+1 NOTE Probable link. Son of Hans and Anne at Hovdenæsset. The link through Ole is probable.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043937118
+0 @I24200@ INDI
+1 NAME Anders Halvorsen /Fehn/
+1 SEX M
+1 BIRT
+2 DATE 17 SEP 1882
+1 DEAT
+2 DATE 1949
+1 FAMC @F11@
+1 FAMS @F24203@
+1 NOTE Gunhild’s younger brother. Both he and her husband Anders Kristensen lived at Fæhn in 1900. He took over Fen in 1908. The marriage to Mildrid on 23 June 1915 is recorded in Trondheim’s cathedral parish, entry 119. The Fen history instea
+2 CONC d names Oslo. In Larvik in 1920 he was an engineer, and his niece Martha was listed as a foster daughter. His mother’s death notice names A. H. Fæhn and Anders Kr. Fæhn separately.
+1 SOUR https://www.digitalarkivet.no/census/person/pf01052839002184
+1 SOUR https://www.digitalarkivet.no/census/person/pf01037168002513
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073804010242
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null
+1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
+1 SOUR https://goto.digitalarkivet.no/kb20060822010470
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000310583
+0 @I24201@ INDI
+1 NAME Halvor
+1 SEX M
+1 BIRT
+2 DATE 5 MAR 1885
+1 DEAT
+2 DATE 12 JUL 1885
+1 FAMC @F11@
+1 NOTE Compiled history. The Fen farm history is the only source used here. It gives just his first name and says he died at Fæhn at four months old.
+1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
+0 @I24202@ INDI
+1 NAME Johan
+1 SEX M
+1 BIRT
+2 DATE 22 JUN 1886
+1 DEAT
+2 DATE 21 JAN 1887
+1 FAMC @F11@
+1 NOTE Compiled history. The Fen farm history is the only source used here. It gives just his first name and says he died at Fen before his first birthday.
+1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
+0 @I24203@ INDI
+1 NAME Mildrid Selmer /Bergersen/
+1 SEX F
+1 BIRT
+2 DATE 30 JAN 1888
+1 CHR
+2 DATE 2 APR 1888
+1 DEAT
+2 DATE 3 FEB 1975
+1 FAMS @F24203@
+1 NOTE Daughter of Bernhard Bergersen and Marie Magdalene Selmer. Baptized at Vår Frue, Trondheim, on 2 April 1888. The clerk’s book and the 1910 and 1920 censuses give 30 January. The ministerial index gives 26 January, but the handwriting is u
+2 CONC nclear. The 31 August date in the Fen history falls after her baptism. Her marriage to Anders is recorded in Trondheim’s cathedral parish. In Larvik in 1920 they had Martha Fehn as a foster daughter.
+1 SOUR https://www.digitalarkivet.no/census/person/pf01073804010242
+1 SOUR https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_19220406_48_82_1-1_004_null
+1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
+1 SOUR https://goto.digitalarkivet.no/kb20070824610070
+1 SOUR https://goto.digitalarkivet.no/kb20060822010470
+1 SOUR https://goto.digitalarkivet.no/kb20060126030440
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000000310583
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000031908088
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000005665992
+1 SOUR https://www.digitalarkivet.no/census/person/pf01036806012713
+0 @I24204@ INDI
+1 NAME Halvor /Fæhn/
+1 SEX M
+1 FAMC @F24203@
+1 NOTE Compiled history. The Fen farm history is the only source used here. It lists Halvor as the son of Anders and Mildrid and says he succeeded his father as director of Norsk Impregneringskompani in Larvik. It gives no dates for him.
+1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -6854,6 +7516,9 @@
 1 HUSB @I22@
 1 WIFE @I23@
 1 CHIL @I11@
+1 CHIL @I24200@
+1 CHIL @I24201@
+1 CHIL @I24202@
 1 MARR
 2 DATE 7 MAR 1877
 1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
@@ -6874,6 +7539,9 @@
 0 @F14@ FAM
 1 HUSB @I28@
 1 WIFE @I29@
+1 CHIL @I24100@
+1 CHIL @I24101@
+1 CHIL @I24102@
 1 CHIL @I14@
 1 CHIL @I10018@
 1 CHIL @I10019@
@@ -6962,7 +7630,15 @@
 0 @F24@ FAM
 1 HUSB @I48@
 1 WIFE @I49@
+1 CHIL @I24000@
+1 CHIL @I54@
+1 CHIL @I24001@
+1 CHIL @I24002@
+1 CHIL @I24003@
+1 CHIL @I24004@
+1 CHIL @I24005@
 1 CHIL @I24@
+1 CHIL @I24006@
 1 MARR
 2 DATE 11 OCT 1857
 1 SOUR https://www.digitalarkivet.no/view/327/pv00000001044654
@@ -6994,7 +7670,13 @@
 0 @F29@ FAM
 1 HUSB @I58@
 1 WIFE @I59@
+1 CHIL @I24110@
+1 CHIL @I24111@
+1 CHIL @I24112@
 1 CHIL @I29@
+1 MARR
+2 DATE 29 JUN 1848
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000008901492
 0 @F30@ FAM
 1 HUSB @I60@
 1 WIFE @I61@
@@ -7145,6 +7827,23 @@
 1 HUSB @I114@
 1 WIFE @I115@
 1 CHIL @I57@
+0 @F58@ FAM
+1 HUSB @I116@
+1 WIFE @I117@
+1 CHIL @I58@
+1 CHIL @I24115@
+1 CHIL @I24116@
+1 CHIL @I24117@
+1 MARR
+2 DATE 7 NOV 1819
+1 NOTE One or more links are provisional. See the individual notes.
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000009579498
+0 @F59@ FAM
+1 HUSB @I118@
+1 WIFE @I119@
+1 CHIL @I59@
+1 NOTE One or more links are provisional. See the individual notes.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000043934938
 0 @F60@ FAM
 1 HUSB @I120@
 1 WIFE @I121@
@@ -8345,4 +9044,35 @@
 1 WIFE @I23045@
 1 CHIL @I21299@
 1 SOUR https://vestraat.net/ettersl/aas0001.htm
+0 @F24100@ FAM
+1 HUSB @I24103@
+1 WIFE @I24100@
+1 MARR
+2 DATE 23 JUL 1921
+1 SOUR https://www.digitalarkivet.no/view/327/pv00000003351686
+0 @F24102@ FAM
+1 HUSB @I24102@
+1 WIFE @I24104@
+1 MARR
+2 DATE 6 NOV 1918
+1 SOUR https://goto.digitalarkivet.no/kb20060724020544
+0 @F24113@ FAM
+1 HUSB @I232@
+1 WIFE @I233@
+1 CHIL @I116@
+1 NOTE One or more links are provisional. See the individual notes.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044522418
+0 @F24114@ FAM
+1 HUSB @I234@
+1 WIFE @I235@
+1 CHIL @I117@
+1 NOTE One or more links are provisional. See the individual notes.
+1 SOUR https://www.digitalarkivet.no/view/255/pd00000044521731
+0 @F24203@ FAM
+1 HUSB @I24200@
+1 WIFE @I24203@
+1 CHIL @I24204@
+1 MARR
+2 DATE 23 JUN 1915
+1 SOUR https://gamleholla.no/Bygdebok/26_FenOvre.htm
 0 TRLR
