@@ -12,9 +12,17 @@ Dra med én finger for å flytte treet. Bruk to fingre for å zoome der du peker
 
 Trykk på et navn. I panelet nederst kan du åpne søskenlisten, se anene eller lese en familiebok der det finnes en. Trykk på **Profil** eller sveip opp fra navnet for å lese mer. Sveip ned fra håndtaket for å gå tilbake til treet. Trykk på en linje mellom kortene for å se foreldrene og alle barna sammen.
 
+## Slektskart og tidslinje
+
+Åpne [kartet i 1801](https://andeplane.github.io/familytree/map.html?year=1801&lang=nb), velg **Spill av** eller dra årstallet frem og tilbake. Trykk på en sirkel for å se personene der. Zoom inn med to fingre for å skille steder som ligger tett. Under **Alle år** finner du også dem som mangler årstall. **Uten punkt** viser dem som ikke kan plasseres på kartet for det valgte året.
+
+The [map](https://andeplane.github.io/familytree/map.html?year=1801&lang=en) counts each person once. The time window uses the first and last years in the profile and dated residence evidence. A single date counts for that year alone. The map uses the latest recorded home up to that year, then birthplace or stated origin. A marker represents an approximate area. Read the date and the linked source before inferring a move or continuous residence.
+
+[places.json](places.json) links each event to its profile and reference key. Both area centres and [the local coastline](norway.json) use ETRS89 / UTM zone 33N in kilometres with an offset of +140 km east and a vertical axis of 8000 km minus northing. Modern boundaries, coastline and lakes are simplified from Natural Earth 1:10m, public domain.
+
 ## Explore the tree
 
-- **Find a person.** Press `/` or open **Find a person** to search names, farms, places and notes in either language. Try “Tante Astri” or “Lasse”. Copy the page address to share a profile.
+- **Find a person.** Press `/` or open **Find a person** to search names, farms, places and notes in either language. Try “Tante Astrid” or “Lasse”. Copy the page address to share a profile.
 - **Move around.** Scroll or drag the tree. Use **−** and **+** to zoom. On a phone, drag with one finger or pinch with two. The target button centres the selected person and restores the fitted scale on a phone.
 - **Trace both parents.** Select a card to open the profile. The card stays in place as the tree makes room for its parents above it. Green cards trace every recorded generation on both sides. Each ancestor counts once even if they appear in several branches. With a person selected, hover over another card to preview that person’s ancestry.
 - **Read a family line.** Hover over a connecting line to see the parents or partners and their children. Click or tap the line to keep the family panel open. Select the same line again or close the panel to return to the profile.
@@ -41,7 +49,7 @@ The PDFs, CSV files and GEDCOM files are snapshots. Changes to the profile data 
 
 A profile shows one route to Anders. Dashed lines mark uncertain connections. The tree has 59 profiles marked **Probable link** and 213 marked **One source**. A branch that depends on an uncertain link shares that uncertainty. Choose **Exclude unverified single-source entries** in search to hide the latter group.
 
-Under **Records & sources**, select the source title for the original website or **Saved copy** for the material preserved here. The [source catalogue](https://andeplane.github.io/familytree/references/) covers 687 external links. We saved content for 679 and catalogue details alone for eight. The [record gallery](https://andeplane.github.io/familytree/records/) walks through 58 archival images and a photograph of the family farm.
+Under **Records & sources**, select the title to open the saved material or **Details** for the catalogue and original source. The [source catalogue](https://andeplane.github.io/familytree/references/) covers 687 external links. We saved content for 679 and catalogue details alone for eight. The [record gallery](https://andeplane.github.io/familytree/records/) walks through 58 archival images and a photograph of the family farm.
 
 See [the archive guide](references/README.md) for coverage, offline access, credits and verification. When suggesting a correction, include the profile link and the record that supports it.
 
@@ -60,7 +68,7 @@ node test.mjs
 node references/verify.mjs
 ```
 
-The tree tests check profile IDs, family groups, relationship paths, ancestor highlighting and card positions. After changing source descriptions, profile names or the manifest, run `node references/build.mjs` to regenerate the catalogue. See the [archive maintenance instructions](references/README.md#maintain-the-catalogue).
+The tree tests check profile IDs, family groups, relationship paths, ancestor highlighting, card positions, place sources and timeline behaviour. After changing source descriptions, profile names or the manifest, run `node references/build.mjs` to regenerate the catalogue. See the [archive maintenance instructions](references/README.md#maintain-the-catalogue).
 
 ## Profile data
 
@@ -70,7 +78,7 @@ The tree tests check profile IDs, family groups, relationship paths, ancestor hi
 | --- | --- |
 | `n`, `r`, `a` | Name, relationship to Anders, direct line including Anders |
 | `b`, `d`, `y` | Birth year when available, detailed dates, short date label |
-| `t`, `note`, `src` | Evidence label, personal history, source titles and URLs |
+| `t`, `note`, `src` | Evidence label, personal history, source titles with saved paths and reference keys |
 | `pa`, `sib`, `half` | Parents, siblings, siblings through one parent |
 | `asParent` | Father or mother as recorded in the family data |
 | `fam` | Family groups with partner ID, child IDs and marriage details |

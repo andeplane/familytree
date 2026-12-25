@@ -302,3 +302,23 @@ input,select{display:block;width:100%;background:white;border:1px solid #9eb2ab;
   #family-panel .modal-bar,#family-list{padding-right:max(12px,env(safe-area-inset-right))}
 }
 @media(prefers-reduced-motion:reduce){#sheet{transition:none}}
+
+/* Geography, with the long place name and its evidence in the profile. */
+#atlas-link{gap:6px;font-weight:600}
+.person{gap:4px;padding:8px 13px 8px 15px}
+.person .place{font-size:13px;color:#32625d;line-height:1.2;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.person .place.unknown{color:#667771}
+.person.selected .place{color:#e0f5ed}
+.person .place:first-letter{font-weight:500}
+.place-links a{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:6px 0;min-height:44px;text-decoration:none;color:var(--blue);border-bottom:1px solid #dae4dd}
+.place-links a small{flex:none;font-size:12px;color:var(--muted)}
+.place-links a:hover{text-decoration:underline}
+.place-links .open-map{font-weight:600}
+@media(max-width:1150px){#directory{width:min(26vw,300px)}}
+@media(max-width:950px){.brand i{display:none}}
+@media(max-width:700px){#directory{width:44px;height:44px;padding:0;justify-content:center}#directory span{display:none}
+  #atlas-link{font-size:14px;padding:0 6px;gap:4px}header{padding-inline:9px}
+  .person .place{font-size:14px}.person:has(.flag){gap:3px}}
+@media(max-width:420px){.brand svg{display:none}}
+@media(max-width:374px){#atlas-link svg{display:none}header{gap:2px;padding-inline:6px}.brand{font-size:18px}#library{padding-inline:6px}}
+@media(max-width:339px){.brand{font-size:16px}#atlas-link{padding:0 3px}#library{font-size:14px}nav{gap:0}}

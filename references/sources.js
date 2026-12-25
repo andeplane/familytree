@@ -24,6 +24,10 @@ function filters(field,all,options){
 function article(r){
   const meta=r.kind==='metadata';
   const ext=r.path.split('.').pop().toUpperCase();
+  const original=r.access==='blocked' ? '<span>'+t('Begrenset tilgang','Access limited')+'</span>' :
+    '<a href="'+escapeHTML(r.url)+'" target="_blank" rel="noopener noreferrer">'+
+      (r.collection==='National Library of Norway'?t('Hos NB ›','At NB ›'):t('Originalkilde ›','Original ›'))+'</a>';
+  const viewer=r.viewer?'<a href="'+escapeHTML(r.viewer)+'" target="_blank" rel="noopener">'+t('Les avissiden hos NB','Read the page at NB')+'</a>':'';
   const profiles=r.people.map(i=>'<a href="../#'+i+'">'+escapeHTML(names[i])+'</a>').join('');
   const n=r.people.length;
   const links=n?'<details><summary>'+n+t(n===1?' tilknyttet person':' tilknyttede personer',n===1?' linked person':' linked people')+'</summary><div>'+profiles+'</div></details>':'';
@@ -33,7 +37,7 @@ function article(r){
     t(...archive[r.collection])+' <time>'+t('Lagret ','Saved ')+r.captured+'</time></div>'+
     '<h2>'+escapeHTML(t(r.nbTitle,r.title))+'</h2><p>'+escapeHTML(t(r.nbNote,r.note))+'</p>'+links+
     '</div><div class="actions"><a class="copy" href="'+escapeHTML(path)+'" target="_blank" rel="noopener">'+copy+' · '+ext+'</a>'+
-    '<a href="'+escapeHTML(r.url)+'" target="_blank" rel="noopener noreferrer">'+t('Originalkilde ›','Original ›')+'</a></div></article>';
+    viewer+original+'</div></article>';
 }
 function list(){
   const q=flat(get('q').value.trim()).split(/\s+/);

@@ -15,7 +15,7 @@ Rettigheter    copyrighted
 
 
 Kildehenvisning
-https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1-1_027_hovedavis
+https://www.nb.no/items/40648ce36d19533754ab141c0b83d6a7?page=26
 
 Katalogoppføring
 https://api.nb.no/catalog/v1/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1
@@ -42,7 +42,7 @@ Library rights    copyrighted
 
 
 Original citation
-https://www.nb.no/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1-1_027_hovedavis
+https://www.nb.no/items/40648ce36d19533754ab141c0b83d6a7?page=26
 
 Catalogue record
 https://api.nb.no/catalog/v1/items/URN:NBN:no-nb_digavis_varden_null_null_20260103_151_2_1

@@ -1,0 +1,5408 @@
+{
+  "areas": {
+    "Notodden": [
+      315.9,
+      1383.6
+    ],
+    "Bamble": [
+      327.8,
+      1446.1
+    ],
+    "Skien": [
+      332.4,
+      1424.1
+    ],
+    "Porsgrunn": [
+      334.7,
+      1432.1
+    ],
+    "Hjartdal": [
+      281.6,
+      1373.7
+    ],
+    "Holla": [
+      313.7,
+      1414.7
+    ],
+    "Gjerpen": [
+      333.2,
+      1421.9
+    ],
+    "Værøy": [
+      542.1,
+      492.1
+    ],
+    "Larvik": [
+      355.0,
+      1443.8
+    ],
+    "Tynset": [
+      421.1,
+      1087.5
+    ],
+    "Ytre Rendal": [
+      438.4,
+      1146.6
+    ],
+    "Rendalen": [
+      434.0,
+      1131.9
+    ],
+    "Øvre Rendal": [
+      433.5,
+      1131.8
+    ],
+    "Elverum": [
+      453.3,
+      1245.7
+    ],
+    "Herøy": [
+      516.9,
+      679.7
+    ],
+    "Stor-Elvdal": [
+      430.3,
+      1167.4
+    ],
+    "Sør-Odal": [
+      456.3,
+      1316.1
+    ],
+    "Øyer": [
+      395.5,
+      1199.7
+    ],
+    "Alvdal": [
+      412.1,
+      1105.9
+    ],
+    "Åmot": [
+      444.5,
+      1217.3
+    ],
+    "Trondheim": [
+      410.6,
+      958.3
+    ],
+    "Ofoten": [
+      739.3,
+      407.2
+    ],
+    "Brevik": [
+      336.1,
+      1442.3
+    ],
+    "Hammerfest": [
+      959.9,
+      137.6
+    ],
+    "Øvre Eiker": [
+      354.3,
+      1363.2
+    ],
+    "Nome": [
+      304.2,
+      1412.8
+    ],
+    "Drammen": [
+      370.3,
+      1367.8
+    ],
+    "Oslo": [
+      402.4,
+      1351.0
+    ],
+    "Flakstad": [
+      566.3,
+      446.0
+    ],
+    "Ringsaker": [
+      419.7,
+      1243.8
+    ],
+    "Halden": [
+      433.4,
+      1441.0
+    ],
+    "Stavern": [
+      354.6,
+      1449.3
+    ],
+    "Sarpsborg": [
+      418.4,
+      1422.3
+    ],
+    "Stange": [
+      432.2,
+      1262.4
+    ],
+    "Kviteseid": [
+      271.3,
+      1397.4
+    ],
+    "Heddal": [
+      311.0,
+      1380.9
+    ],
+    "Vaksdal": [
+      132.1,
+      1259.3
+    ],
+    "Valebø": [
+      321.0,
+      1409.8
+    ],
+    "Eidsvoll": [
+      433.5,
+      1306.0
+    ],
+    "Luksefjell": [
+      335.1,
+      1398.6
+    ],
+    "Solum": [
+      327.6,
+      1427.1
+    ],
+    "Sauherad": [
+      313.3,
+      1400.1
+    ],
+    "Tinn": [
+      294.1,
+      1336.8
+    ],
+    "Melum": [
+      321.0,
+      1423.2
+    ],
+    "Drangedal": [
+      300.0,
+      1433.7
+    ],
+    "Lunde": [
+      304.3,
+      1411.7
+    ],
+    "Tørdal": [
+      285.1,
+      1414.4
+    ],
+    "Seljord": [
+      279.5,
+      1389.2
+    ],
+    "Eidanger": [
+      336.8,
+      1434.5
+    ],
+    "Gjerstad": [
+      295.5,
+      1457.9
+    ],
+    "Narvik": [
+      739.6,
+      406.1
+    ],
+    "Ankenes": [
+      738.1,
+      409.5
+    ],
+    "Tromsø": [
+      793.6,
+      268.2
+    ],
+    "Evenes": [
+      709.6,
+      404.9
+    ],
+    "Bjerkvik": [
+      744.4,
+      393.6
+    ],
+    "Sunndal": [
+      310.5,
+      1034.7
+    ],
+    "Kirkenes": [
+      1216.8,
+      192.7
+    ],
+    "Misvær": [
+      639.6,
+      555.2
+    ],
+    "Tysfjord": [
+      697.0,
+      445.4
+    ],
+    "Moskenes": [
+      557.7,
+      467.0
+    ],
+    "Bodø": [
+      614.1,
+      537.3
+    ],
+    "Kvæfjord": [
+      687.7,
+      370.8
+    ],
+    "Sør-Varanger": [
+      1216.9,
+      196.1
+    ],
+    "Molde": [
+      240.1,
+      1019.0
+    ],
+    "Bjørnevatn": [
+      1216.1,
+      200.9
+    ],
+    "Tyssedal": [
+      171.2,
+      1305.2
+    ]
+  },
+  "people": {
+    "10": [
+      {
+        "type": "birth",
+        "place": "Tufte, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-170",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Vibeto, Holla",
+        "year": 1891,
+        "key": "ref-135",
+        "area": "Holla"
+      }
+    ],
+    "11": [
+      {
+        "type": "birth",
+        "place": "Fen, Holla",
+        "key": "ref-391",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Toreskaas, Holla",
+        "year": 1910,
+        "key": "ref-097",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1891,
+        "key": "ref-136",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "20": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-116",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Vibeto, Holla",
+        "year": 1891,
+        "key": "ref-135",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Vibeto, Holla",
+        "year": 1865,
+        "key": "ref-116",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Torsnes under Søve, Holla",
+        "key": "ref-011",
+        "area": "Holla"
+      }
+    ],
+    "21": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-116",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Vibeto, Holla",
+        "year": 1865,
+        "key": "ref-116",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Klovdal store, Helgen, Holla",
+        "key": "ref-011",
+        "area": "Holla"
+      }
+    ],
+    "22": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-121",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1891,
+        "key": "ref-136",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Susås, Holla",
+        "year": 1875,
+        "key": "ref-121",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Susås, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "23": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-122",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1910,
+        "key": "ref-676",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1900,
+        "key": "ref-106",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1875,
+        "key": "ref-122",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "36": [
+      {
+        "type": "birth",
+        "place": "Bergan, Melum",
+        "key": "ref-025",
+        "area": "Melum"
+      }
+    ],
+    "37": [
+      {
+        "type": "birth",
+        "place": "Nordstå, Helgen, Holla",
+        "key": "ref-450",
+        "area": "Holla"
+      }
+    ],
+    "38": [
+      {
+        "type": "birth",
+        "place": "Gjerpen",
+        "key": "ref-113",
+        "area": "Gjerpen"
+      },
+      {
+        "type": "home",
+        "place": "Bratsberg, Skien",
+        "year": 1865,
+        "key": "ref-113",
+        "area": "Skien"
+      },
+      {
+        "type": "origin",
+        "place": "Skauen, Bratsberg, Gjerpen",
+        "key": "ref-441",
+        "area": "Gjerpen"
+      }
+    ],
+    "39": [
+      {
+        "type": "birth",
+        "place": "Skien",
+        "key": "ref-113",
+        "area": "Skien"
+      },
+      {
+        "type": "home",
+        "place": "Bratsberg, Skien",
+        "year": 1865,
+        "key": "ref-113",
+        "area": "Skien"
+      },
+      {
+        "type": "origin",
+        "place": "Follestad, Gjerpen",
+        "key": "ref-441",
+        "area": "Gjerpen"
+      }
+    ],
+    "40": [
+      {
+        "type": "birth",
+        "place": "Torsnes, Holla",
+        "key": "ref-384",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Holla",
+        "year": 1801,
+        "key": "ref-151",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Torsnes under Søve, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "41": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-124",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Langland, Holla",
+        "year": 1875,
+        "key": "ref-124",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Håtveit lille, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "42": [
+      {
+        "type": "birth",
+        "place": "Kåsa",
+        "key": "ref-027"
+      },
+      {
+        "type": "home",
+        "place": "Klovdal, Holla",
+        "year": 1875,
+        "key": "ref-123",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Holla",
+        "year": 1801,
+        "key": "ref-152",
+        "area": "Holla"
+      }
+    ],
+    "43": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-117",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Klovdal, Holla",
+        "year": 1865,
+        "key": "ref-117",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Klovdal, Holla",
+        "year": 1801,
+        "key": "ref-153",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Klovdal, Holla",
+        "key": "ref-027",
+        "area": "Holla"
+      }
+    ],
+    "44": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-121",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Susås, Holla",
+        "year": 1875,
+        "key": "ref-121",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Susås, Holla",
+        "key": "ref-007",
+        "area": "Holla"
+      }
+    ],
+    "45": [
+      {
+        "type": "birth",
+        "place": "Sviverhaugen under Funnemark, Lunde",
+        "key": "ref-008",
+        "area": "Lunde"
+      },
+      {
+        "type": "home",
+        "place": "Susås, Holla",
+        "year": 1875,
+        "key": "ref-121",
+        "area": "Holla"
+      }
+    ],
+    "46": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-136",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1891,
+        "key": "ref-136",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "47": [
+      {
+        "type": "origin",
+        "place": "Moane under Brenne, Valebø",
+        "key": "ref-015",
+        "area": "Valebø"
+      }
+    ],
+    "72": [
+      {
+        "type": "birth",
+        "place": "Munken under Langeland",
+        "key": "ref-025"
+      }
+    ],
+    "73": [
+      {
+        "type": "origin",
+        "place": "Vasdalen, Valebø",
+        "key": "ref-025",
+        "area": "Valebø"
+      }
+    ],
+    "74": [
+      {
+        "type": "origin",
+        "place": "Vasdalen, Valebø",
+        "key": "ref-450",
+        "area": "Valebø"
+      }
+    ],
+    "75": [
+      {
+        "type": "birth",
+        "place": "Munken",
+        "key": "ref-450"
+      }
+    ],
+    "76": [
+      {
+        "type": "origin",
+        "place": "Gråten, Solum",
+        "key": "ref-440",
+        "area": "Solum"
+      }
+    ],
+    "77": [
+      {
+        "type": "origin",
+        "place": "Melum",
+        "key": "ref-441",
+        "area": "Melum"
+      }
+    ],
+    "78": [
+      {
+        "type": "origin",
+        "place": "Skauen, Bratsberg, Gjerpen",
+        "key": "ref-442",
+        "area": "Gjerpen"
+      }
+    ],
+    "79": [
+      {
+        "type": "origin",
+        "place": "Øvald under Eidanger prestegård, Eidanger",
+        "key": "ref-442",
+        "area": "Eidanger"
+      }
+    ],
+    "80": [
+      {
+        "type": "home",
+        "place": "Holla",
+        "year": 1801,
+        "key": "ref-151",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Torsnes under Søve, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "82": [
+      {
+        "type": "origin",
+        "place": "Håtveit lille, Holla",
+        "key": "ref-010",
+        "area": "Holla"
+      }
+    ],
+    "83": [
+      {
+        "type": "origin",
+        "place": "Ødegården, Fen øvre, Holla",
+        "key": "ref-010",
+        "area": "Holla"
+      }
+    ],
+    "84": [
+      {
+        "type": "home",
+        "place": "Holla",
+        "year": 1801,
+        "key": "ref-152",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Vale store, Valebø",
+        "key": "ref-444",
+        "area": "Valebø"
+      }
+    ],
+    "85": [
+      {
+        "type": "home",
+        "place": "Holla",
+        "year": 1801,
+        "key": "ref-152",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Fjelldalen store, Gjerpen",
+        "key": "ref-444",
+        "area": "Gjerpen"
+      }
+    ],
+    "86": [
+      {
+        "type": "origin",
+        "place": "Klovdal, Holla",
+        "key": "ref-027",
+        "area": "Holla"
+      }
+    ],
+    "87": [
+      {
+        "type": "home",
+        "place": "Klovdal, Holla",
+        "year": 1801,
+        "key": "ref-153",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Helgen vestre, Holla",
+        "key": "ref-027",
+        "area": "Holla"
+      }
+    ],
+    "88": [
+      {
+        "type": "origin",
+        "place": "Susås, Holla",
+        "key": "ref-007",
+        "area": "Holla"
+      }
+    ],
+    "89": [
+      {
+        "type": "origin",
+        "place": "Graver, Valebø",
+        "key": "ref-007",
+        "area": "Valebø"
+      }
+    ],
+    "90": [
+      {
+        "type": "origin",
+        "place": "Godtid under Funnemark, Lunde",
+        "key": "ref-008",
+        "area": "Lunde"
+      }
+    ],
+    "91": [
+      {
+        "type": "origin",
+        "place": "Skoe, Lunde",
+        "key": "ref-008",
+        "area": "Lunde"
+      }
+    ],
+    "92": [
+      {
+        "type": "origin",
+        "place": "Vibeto øvre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "93": [
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1801,
+        "key": "ref-150",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Omtvedt, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "94": [
+      {
+        "type": "origin",
+        "place": "Brenne vestre, Valebø",
+        "key": "ref-449",
+        "area": "Valebø"
+      }
+    ],
+    "95": [
+      {
+        "type": "origin",
+        "place": "Namløs, Holla",
+        "key": "ref-449",
+        "area": "Holla"
+      }
+    ],
+    "146": [
+      {
+        "type": "origin",
+        "place": "Vasdalen lille, Melum, Solum",
+        "key": "ref-450",
+        "area": "Solum"
+      }
+    ],
+    "147": [
+      {
+        "type": "origin",
+        "place": "Rugla under Omdal, Melum",
+        "key": "ref-450",
+        "area": "Melum"
+      }
+    ],
+    "160": [
+      {
+        "type": "origin",
+        "place": "Torsnes under Søve, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "161": [
+      {
+        "type": "origin",
+        "place": "Juvet under Håtveit store, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "164": [
+      {
+        "type": "origin",
+        "place": "Håtveit lille, Holla",
+        "key": "ref-010",
+        "area": "Holla"
+      }
+    ],
+    "165": [
+      {
+        "type": "origin",
+        "place": "Hegland, Lunde",
+        "key": "ref-010",
+        "area": "Lunde"
+      }
+    ],
+    "166": [
+      {
+        "type": "origin",
+        "place": "Omtvedt, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "167": [
+      {
+        "type": "origin",
+        "place": "Ytterbø nordre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "168": [
+      {
+        "type": "origin",
+        "place": "Vale store, Valebø",
+        "key": "ref-443",
+        "area": "Valebø"
+      }
+    ],
+    "169": [
+      {
+        "type": "origin",
+        "place": "Baksås, Holla",
+        "key": "ref-443",
+        "area": "Holla"
+      }
+    ],
+    "171": [
+      {
+        "type": "origin",
+        "place": "Bestul, Luksefjell",
+        "key": "ref-005",
+        "area": "Luksefjell"
+      }
+    ],
+    "173": [
+      {
+        "type": "origin",
+        "place": "Melum",
+        "key": "ref-027",
+        "area": "Melum"
+      }
+    ],
+    "174": [
+      {
+        "type": "origin",
+        "place": "Roa under Helgen store, Holla",
+        "key": "ref-024",
+        "area": "Holla"
+      }
+    ],
+    "175": [
+      {
+        "type": "origin",
+        "place": "Klovdal, Holla",
+        "key": "ref-024",
+        "area": "Holla"
+      }
+    ],
+    "176": [
+      {
+        "type": "birth",
+        "place": "Baksås, Holla",
+        "key": "ref-007",
+        "area": "Holla"
+      }
+    ],
+    "177": [
+      {
+        "type": "origin",
+        "place": "Romnes vestre, Holla",
+        "key": "ref-007",
+        "area": "Holla"
+      }
+    ],
+    "178": [
+      {
+        "type": "origin",
+        "place": "Graver, Valebø",
+        "key": "ref-445",
+        "area": "Valebø"
+      }
+    ],
+    "179": [
+      {
+        "type": "origin",
+        "place": "Vale store, Valebø",
+        "key": "ref-445",
+        "area": "Valebø"
+      }
+    ],
+    "184": [
+      {
+        "type": "origin",
+        "place": "Håtveit store østre, Holla",
+        "key": "ref-011",
+        "area": "Holla"
+      }
+    ],
+    "185": [
+      {
+        "type": "origin",
+        "place": "Vibeto øvre, Holla",
+        "key": "ref-011",
+        "area": "Holla"
+      }
+    ],
+    "186": [
+      {
+        "type": "origin",
+        "place": "Omtvedt, Holla",
+        "key": "ref-022",
+        "area": "Holla"
+      }
+    ],
+    "187": [
+      {
+        "type": "origin",
+        "place": "Verket, Holla",
+        "key": "ref-022",
+        "area": "Holla"
+      }
+    ],
+    "188": [
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-448",
+        "area": "Holla"
+      }
+    ],
+    "189": [
+      {
+        "type": "origin",
+        "place": "Nistugu Åse, Sauherad",
+        "key": "ref-448",
+        "area": "Sauherad"
+      }
+    ],
+    "190": [
+      {
+        "type": "origin",
+        "place": "Namløs midtre, Holla",
+        "key": "ref-016",
+        "area": "Holla"
+      }
+    ],
+    "191": [
+      {
+        "type": "origin",
+        "place": "Jøntvedt midtre, Holla",
+        "key": "ref-016",
+        "area": "Holla"
+      }
+    ],
+    "320": [
+      {
+        "type": "origin",
+        "place": "Torsnes under Søve, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "321": [
+      {
+        "type": "origin",
+        "place": "Graver, Valebø",
+        "key": "ref-013",
+        "area": "Valebø"
+      }
+    ],
+    "323": [
+      {
+        "type": "origin",
+        "place": "Fenshagen under Fen nordre, Holla",
+        "key": "ref-009",
+        "area": "Holla"
+      }
+    ],
+    "328": [
+      {
+        "type": "origin",
+        "place": "Sagbruket, Holla",
+        "key": "ref-010",
+        "area": "Holla"
+      }
+    ],
+    "329": [
+      {
+        "type": "origin",
+        "place": "Hanes, Solum",
+        "key": "ref-010",
+        "area": "Solum"
+      }
+    ],
+    "332": [
+      {
+        "type": "origin",
+        "place": "Graver, Valebø",
+        "key": "ref-022",
+        "area": "Valebø"
+      }
+    ],
+    "333": [
+      {
+        "type": "origin",
+        "place": "Bø under Nås, Drangedal",
+        "key": "ref-022",
+        "area": "Drangedal"
+      }
+    ],
+    "334": [
+      {
+        "type": "origin",
+        "place": "Nås, Drangedal",
+        "key": "ref-025",
+        "area": "Drangedal"
+      }
+    ],
+    "335": [
+      {
+        "type": "origin",
+        "place": "Holte, Drangedal",
+        "key": "ref-025",
+        "area": "Drangedal"
+      }
+    ],
+    "336": [
+      {
+        "type": "origin",
+        "place": "Vale store, Valebø",
+        "key": "ref-443",
+        "area": "Valebø"
+      }
+    ],
+    "337": [
+      {
+        "type": "origin",
+        "place": "Vale store, Valebø",
+        "key": "ref-443",
+        "area": "Valebø"
+      }
+    ],
+    "338": [
+      {
+        "type": "origin",
+        "place": "Eie øvre, Holla",
+        "key": "ref-006",
+        "area": "Holla"
+      }
+    ],
+    "339": [
+      {
+        "type": "origin",
+        "place": "Graver, Valebø",
+        "key": "ref-006",
+        "area": "Valebø"
+      }
+    ],
+    "340": [
+      {
+        "type": "origin",
+        "place": "Brekke / Svalastoga, Flatdal, Seljord",
+        "key": "ref-005",
+        "area": "Seljord"
+      }
+    ],
+    "342": [
+      {
+        "type": "origin",
+        "place": "Haukedalen, Hovin, Tinn",
+        "key": "ref-004",
+        "area": "Tinn"
+      }
+    ],
+    "343": [
+      {
+        "type": "origin",
+        "place": "Tuddal, Hjartdal",
+        "key": "ref-004",
+        "area": "Hjartdal"
+      }
+    ],
+    "344": [
+      {
+        "type": "origin",
+        "place": "Løyte, Gjerstad",
+        "key": "ref-027",
+        "area": "Gjerstad"
+      }
+    ],
+    "345": [
+      {
+        "type": "origin",
+        "place": "Melås",
+        "key": "ref-027"
+      }
+    ],
+    "352": [
+      {
+        "type": "origin",
+        "place": "Østenå, Kviteseid",
+        "key": "ref-007",
+        "area": "Kviteseid"
+      }
+    ],
+    "353": [
+      {
+        "type": "origin",
+        "place": "Fjågesund, Kviteseid",
+        "key": "ref-007",
+        "area": "Kviteseid"
+      }
+    ],
+    "354": [
+      {
+        "type": "origin",
+        "place": "Voje, Drangedal",
+        "key": "ref-018",
+        "area": "Drangedal"
+      }
+    ],
+    "355": [
+      {
+        "type": "birth",
+        "place": "Ausland, Gjerstad",
+        "key": "ref-018",
+        "area": "Gjerstad"
+      }
+    ],
+    "356": [
+      {
+        "type": "origin",
+        "place": "Graver, Valebø",
+        "key": "ref-445",
+        "area": "Valebø"
+      }
+    ],
+    "357": [
+      {
+        "type": "origin",
+        "place": "Ullevika under Sannes nedre, Holla",
+        "key": "ref-445",
+        "area": "Holla"
+      }
+    ],
+    "359": [
+      {
+        "type": "origin",
+        "place": "Søve, Holla",
+        "key": "ref-443",
+        "area": "Holla"
+      }
+    ],
+    "368": [
+      {
+        "type": "origin",
+        "place": "Håtveit store, Holla",
+        "key": "ref-009",
+        "area": "Holla"
+      }
+    ],
+    "369": [
+      {
+        "type": "origin",
+        "place": "Namløs midtre, Holla",
+        "key": "ref-009",
+        "area": "Holla"
+      }
+    ],
+    "370": [
+      {
+        "type": "origin",
+        "place": "Vibeto øvre, Holla",
+        "key": "ref-011",
+        "area": "Holla"
+      }
+    ],
+    "371": [
+      {
+        "type": "origin",
+        "place": "Vala nordre, Valebø",
+        "key": "ref-011",
+        "area": "Valebø"
+      }
+    ],
+    "374": [
+      {
+        "type": "origin",
+        "place": "Verket, Holla",
+        "key": "ref-031",
+        "area": "Holla"
+      }
+    ],
+    "375": [
+      {
+        "type": "origin",
+        "place": "Sagene, Holla",
+        "key": "ref-031",
+        "area": "Holla"
+      }
+    ],
+    "376": [
+      {
+        "type": "origin",
+        "place": "Brenne, Valebø",
+        "key": "ref-015",
+        "area": "Valebø"
+      }
+    ],
+    "377": [
+      {
+        "type": "origin",
+        "place": "Stua under Lunde nedre, Valebø",
+        "key": "ref-015",
+        "area": "Valebø"
+      }
+    ],
+    "380": [
+      {
+        "type": "origin",
+        "place": "Namløs store, Holla",
+        "key": "ref-016",
+        "area": "Holla"
+      }
+    ],
+    "381": [
+      {
+        "type": "origin",
+        "place": "Søve, Holla",
+        "key": "ref-016",
+        "area": "Holla"
+      }
+    ],
+    "382": [
+      {
+        "type": "origin",
+        "place": "Valøya under Vale, Valebø",
+        "key": "ref-020",
+        "area": "Valebø"
+      }
+    ],
+    "383": [
+      {
+        "type": "origin",
+        "place": "Jøntvedt søndre, Holla",
+        "key": "ref-020",
+        "area": "Holla"
+      }
+    ],
+    "640": [
+      {
+        "type": "origin",
+        "place": "Tyri, Lunde",
+        "key": "ref-013",
+        "area": "Lunde"
+      }
+    ],
+    "642": [
+      {
+        "type": "birth",
+        "place": "Østgården, Sauherad",
+        "key": "ref-445",
+        "area": "Sauherad"
+      }
+    ],
+    "643": [
+      {
+        "type": "origin",
+        "place": "Heisholt vestre, Holla",
+        "key": "ref-445",
+        "area": "Holla"
+      }
+    ],
+    "647": [
+      {
+        "type": "origin",
+        "place": "Fen nordre, Holla",
+        "key": "ref-014",
+        "area": "Holla"
+      }
+    ],
+    "657": [
+      {
+        "type": "origin",
+        "place": "Heisholt vestre, Holla",
+        "key": "ref-029",
+        "area": "Holla"
+      }
+    ],
+    "675": [
+      {
+        "type": "origin",
+        "place": "Setre, Heddal",
+        "key": "ref-443",
+        "area": "Heddal"
+      }
+    ],
+    "676": [
+      {
+        "type": "origin",
+        "place": "Strond, Seljord",
+        "key": "ref-026",
+        "area": "Seljord"
+      }
+    ],
+    "682": [
+      {
+        "type": "origin",
+        "place": "Skien",
+        "key": "ref-005",
+        "area": "Skien"
+      }
+    ],
+    "683": [
+      {
+        "type": "origin",
+        "place": "Seljord",
+        "key": "ref-005",
+        "area": "Seljord"
+      }
+    ],
+    "718": [
+      {
+        "type": "origin",
+        "place": "Fosse, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "719": [
+      {
+        "type": "origin",
+        "place": "Torsnes under Søve, Holla",
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "736": [
+      {
+        "type": "origin",
+        "place": "Håtveit store, Holla",
+        "key": "ref-009",
+        "area": "Holla"
+      }
+    ],
+    "737": [
+      {
+        "type": "origin",
+        "place": "Lunde øvre, Valebø",
+        "key": "ref-009",
+        "area": "Valebø"
+      }
+    ],
+    "738": [
+      {
+        "type": "origin",
+        "place": "Vipeto nedre, Holla",
+        "key": "ref-016",
+        "area": "Holla"
+      }
+    ],
+    "739": [
+      {
+        "type": "birth",
+        "place": "Østgården, Nes, Sauherad",
+        "key": "ref-016",
+        "area": "Sauherad"
+      }
+    ],
+    "740": [
+      {
+        "type": "origin",
+        "place": "Flatland, Vrådal, Kviteseid",
+        "key": "ref-011",
+        "area": "Kviteseid"
+      }
+    ],
+    "741": [
+      {
+        "type": "origin",
+        "place": "Åmås, Tørdal",
+        "key": "ref-011",
+        "area": "Tørdal"
+      }
+    ],
+    "742": [
+      {
+        "type": "origin",
+        "place": "Gvåle, Sauherad",
+        "key": "ref-443",
+        "area": "Sauherad"
+      }
+    ],
+    "743": [
+      {
+        "type": "origin",
+        "place": "Romnes vestre, Holla",
+        "key": "ref-443",
+        "area": "Holla"
+      }
+    ],
+    "752": [
+      {
+        "type": "origin",
+        "place": "Brenne, Valebø",
+        "key": "ref-448",
+        "area": "Valebø"
+      }
+    ],
+    "753": [
+      {
+        "type": "origin",
+        "place": "Stokkan, Melum",
+        "key": "ref-448",
+        "area": "Melum"
+      }
+    ],
+    "766": [
+      {
+        "type": "origin",
+        "place": "Jøntvedt søndre, Holla",
+        "key": "ref-021",
+        "area": "Holla"
+      }
+    ],
+    "1283": [
+      {
+        "type": "origin",
+        "place": "Vipeto nedre, Holla",
+        "key": "ref-012",
+        "area": "Holla"
+      }
+    ],
+    "1284": [
+      {
+        "type": "origin",
+        "place": "Lunde nedre, Valebø",
+        "key": "ref-446",
+        "area": "Valebø"
+      }
+    ],
+    "1285": [
+      {
+        "type": "origin",
+        "place": "Sannes øvre, Holla",
+        "key": "ref-446",
+        "area": "Holla"
+      }
+    ],
+    "1287": [
+      {
+        "type": "origin",
+        "place": "Vibeto øvre, Holla",
+        "key": "ref-028",
+        "area": "Holla"
+      }
+    ],
+    "1295": [
+      {
+        "type": "origin",
+        "place": "Vipeto øvre, Holla",
+        "key": "ref-014",
+        "area": "Holla"
+      }
+    ],
+    "1437": [
+      {
+        "type": "origin",
+        "place": "Olsbrygge under Stenstad, Holla",
+        "key": "ref-008",
+        "area": "Holla"
+      }
+    ],
+    "1472": [
+      {
+        "type": "origin",
+        "place": "Håtveit store, Holla",
+        "key": "ref-009",
+        "area": "Holla"
+      }
+    ],
+    "1476": [
+      {
+        "type": "origin",
+        "place": "Jøntvedt nordre, Holla",
+        "key": "ref-012",
+        "area": "Holla"
+      }
+    ],
+    "1477": [
+      {
+        "type": "origin",
+        "place": "Vipeto øvre, Holla",
+        "key": "ref-012",
+        "area": "Holla"
+      }
+    ],
+    "1486": [
+      {
+        "type": "origin",
+        "place": "Romnes, Holla",
+        "key": "ref-018",
+        "area": "Holla"
+      }
+    ],
+    "1487": [
+      {
+        "type": "origin",
+        "place": "Brenne, Valebø",
+        "key": "ref-018",
+        "area": "Valebø"
+      }
+    ],
+    "2570": [
+      {
+        "type": "origin",
+        "place": "Vipeto nedre, Holla",
+        "key": "ref-017",
+        "area": "Holla"
+      }
+    ],
+    "10102": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-651",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Nome",
+        "year": 1995,
+        "key": "ref-414",
+        "area": "Nome"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-651",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "10111": [
+      {
+        "type": "origin",
+        "place": "Eidsvoll",
+        "key": "ref-011",
+        "area": "Eidsvoll"
+      }
+    ],
+    "10113": [
+      {
+        "type": "origin",
+        "place": "Vibeto øvre, Holla",
+        "key": "ref-011",
+        "area": "Holla"
+      }
+    ],
+    "10116": [
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "10221": [
+      {
+        "type": "origin",
+        "place": "Vaksdal",
+        "key": "ref-011",
+        "area": "Vaksdal"
+      }
+    ],
+    "24200": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-163",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Larvik",
+        "year": 1920,
+        "key": "ref-163",
+        "area": "Larvik"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1900,
+        "key": "ref-106",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "24203": [
+      {
+        "type": "birth",
+        "place": "Trondheim",
+        "key": "ref-687",
+        "area": "Trondheim"
+      },
+      {
+        "type": "home",
+        "place": "Trondheim",
+        "year": 1910,
+        "key": "ref-687",
+        "area": "Trondheim"
+      },
+      {
+        "type": "origin",
+        "place": "Trondheim",
+        "key": "ref-015",
+        "area": "Trondheim"
+      }
+    ],
+    "81": [
+      {
+        "type": "home",
+        "place": "Holla",
+        "year": 1801,
+        "key": "ref-151",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Søve, Holla",
+        "year": 1791,
+        "key": "ref-013",
+        "area": "Holla"
+      }
+    ],
+    "170": [
+      {
+        "type": "home",
+        "place": "Fjelldalen store, Gjerpen",
+        "year": 1752,
+        "key": "ref-005",
+        "area": "Gjerpen"
+      }
+    ],
+    "172": [
+      {
+        "type": "home",
+        "place": "Klovdal, Holla",
+        "key": "ref-027",
+        "area": "Holla"
+      }
+    ],
+    "256": [
+      {
+        "type": "home",
+        "place": "Sødholt, Bamble",
+        "year": 1753,
+        "key": "ref-583",
+        "area": "Bamble"
+      }
+    ],
+    "322": [
+      {
+        "type": "home",
+        "place": "Juvet under Håtveit store, Holla",
+        "key": "ref-009",
+        "area": "Holla"
+      }
+    ],
+    "348": [
+      {
+        "type": "home",
+        "place": "Roa under Helgen, Holla",
+        "key": "ref-023",
+        "area": "Holla"
+      }
+    ],
+    "646": [
+      {
+        "type": "home",
+        "place": "Fenshagen, Fen nordre, Holla",
+        "key": "ref-014",
+        "area": "Holla"
+      }
+    ],
+    "656": [
+      {
+        "type": "home",
+        "place": "Sagene, Holla",
+        "year": 1720,
+        "key": "ref-029",
+        "area": "Holla"
+      }
+    ],
+    "672": [
+      {
+        "type": "home",
+        "place": "Vale, Valebø",
+        "year": 1676,
+        "key": "ref-443",
+        "area": "Valebø"
+      }
+    ],
+    "748": [
+      {
+        "type": "home",
+        "place": "Verket, Holla",
+        "year": 1720,
+        "key": "ref-030",
+        "area": "Holla"
+      }
+    ],
+    "1286": [
+      {
+        "type": "home",
+        "place": "Heisholt vestre, Holla",
+        "year": 1720,
+        "key": "ref-028",
+        "area": "Holla"
+      }
+    ],
+    "1294": [
+      {
+        "type": "home",
+        "place": "Fen nordre, Holla",
+        "year": 1682,
+        "key": "ref-014",
+        "area": "Holla"
+      }
+    ],
+    "1436": [
+      {
+        "type": "home",
+        "place": "Fosse, Holla",
+        "year": 1676,
+        "key": "ref-008",
+        "area": "Holla"
+      }
+    ],
+    "1474": [
+      {
+        "type": "home",
+        "place": "Lunde øvre, Valebø",
+        "year": 1664,
+        "key": "ref-447",
+        "area": "Valebø"
+      }
+    ],
+    "1504": [
+      {
+        "type": "home",
+        "place": "Brenne, Valebø",
+        "year": 1682,
+        "key": "ref-448",
+        "area": "Valebø"
+      }
+    ],
+    "1532": [
+      {
+        "type": "home",
+        "place": "Jøntvedt søndre, Holla",
+        "year": 1690,
+        "key": "ref-021",
+        "area": "Holla"
+      }
+    ],
+    "2566": [
+      {
+        "type": "home",
+        "place": "Vipeto nedre, Holla",
+        "key": "ref-012",
+        "area": "Holla"
+      }
+    ],
+    "2568": [
+      {
+        "type": "home",
+        "place": "Lunde nedre, Valebø",
+        "year": 1645,
+        "key": "ref-446",
+        "area": "Valebø"
+      }
+    ],
+    "2574": [
+      {
+        "type": "home",
+        "place": "Vipeto øvre, Holla",
+        "year": 1641,
+        "key": "ref-011",
+        "area": "Holla"
+      }
+    ],
+    "2952": [
+      {
+        "type": "home",
+        "place": "Jøntvedt nordre, Holla",
+        "key": "ref-019",
+        "area": "Holla"
+      }
+    ],
+    "754": [
+      {
+        "type": "home",
+        "place": "Stua under Lunde nedre, Valebø",
+        "key": "ref-446",
+        "area": "Valebø"
+      }
+    ],
+    "2569": [
+      {
+        "type": "home",
+        "place": "Lunde nedre, Valebø",
+        "year": 1665,
+        "key": "ref-446",
+        "area": "Valebø"
+      }
+    ],
+    "10105": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-653",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Nome",
+        "year": 1997,
+        "key": "ref-419",
+        "area": "Nome"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-653",
+        "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Fen søndre, Holla",
+        "key": "ref-015",
+        "area": "Holla"
+      }
+    ],
+    "51": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-312",
+        "area": "Værøy"
+      }
+    ],
+    "102": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1854,
+        "key": "ref-309",
+        "area": "Værøy"
+      }
+    ],
+    "204": [
+      {
+        "type": "home",
+        "place": "Brevig, Værøy",
+        "year": 1842,
+        "key": "ref-307",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1842,
+        "key": "ref-307",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Trondheim",
+        "year": 1801,
+        "key": "ref-155",
+        "area": "Trondheim"
+      }
+    ],
+    "205": [
+      {
+        "type": "birth",
+        "place": "Seines, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "408": [
+      {
+        "type": "home",
+        "place": "Trondheim",
+        "year": 1801,
+        "key": "ref-155",
+        "area": "Trondheim"
+      }
+    ],
+    "409": [
+      {
+        "type": "home",
+        "place": "Trondheim",
+        "year": 1801,
+        "key": "ref-155",
+        "area": "Trondheim"
+      }
+    ],
+    "410": [
+      {
+        "type": "home",
+        "place": "Ytre Seines, Ofoten",
+        "year": 1801,
+        "key": "ref-156",
+        "area": "Ofoten"
+      },
+      {
+        "type": "home",
+        "place": "Ofoten",
+        "year": 1801,
+        "key": "ref-156",
+        "area": "Ofoten"
+      }
+    ],
+    "411": [
+      {
+        "type": "birth",
+        "place": "Ankenes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      },
+      {
+        "type": "home",
+        "place": "Ofoten",
+        "year": 1801,
+        "key": "ref-156",
+        "area": "Ofoten"
+      }
+    ],
+    "1647": [
+      {
+        "type": "birth",
+        "place": "Bjelgam, Evenes",
+        "key": "ref-094",
+        "area": "Evenes"
+      }
+    ],
+    "3294": [
+      {
+        "type": "birth",
+        "place": "Tårstad, Evenes",
+        "key": "ref-094",
+        "area": "Evenes"
+      }
+    ],
+    "6588": [
+      {
+        "type": "birth",
+        "place": "Misvær, Salten",
+        "key": "ref-094",
+        "area": "Misvær"
+      }
+    ],
+    "20022": [
+      {
+        "type": "birth",
+        "place": "Taraldsvik, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20051": [
+      {
+        "type": "birth",
+        "place": "Tysfjord, Nordland",
+        "key": "ref-094",
+        "area": "Tysfjord"
+      }
+    ],
+    "20052": [
+      {
+        "type": "birth",
+        "place": "Ankenes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20054": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20096": [
+      {
+        "type": "birth",
+        "place": "Kjøpsvik, Tysfjord",
+        "key": "ref-094",
+        "area": "Tysfjord"
+      }
+    ],
+    "20097": [
+      {
+        "type": "birth",
+        "place": "Kjøpsnes, Tysfjord",
+        "key": "ref-094",
+        "area": "Tysfjord"
+      }
+    ],
+    "20098": [
+      {
+        "type": "birth",
+        "place": "Virak, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20099": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20102": [
+      {
+        "type": "birth",
+        "place": "Seines, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20178": [
+      {
+        "type": "birth",
+        "place": "Ankenes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20179": [
+      {
+        "type": "birth",
+        "place": "Ankenes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20180": [
+      {
+        "type": "birth",
+        "place": "Lervik, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20182": [
+      {
+        "type": "birth",
+        "place": "Flakstad, Nordland",
+        "key": "ref-094",
+        "area": "Flakstad"
+      }
+    ],
+    "20184": [
+      {
+        "type": "birth",
+        "place": "Moskenes, Nordland",
+        "key": "ref-094",
+        "area": "Moskenes"
+      }
+    ],
+    "20187": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20188": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20189": [
+      {
+        "type": "birth",
+        "place": "Bjerkvik, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20412": [
+      {
+        "type": "birth",
+        "place": "Trældal, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "20413": [
+      {
+        "type": "birth",
+        "place": "Ankenes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20414": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20415": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20416": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20417": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20418": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20419": [
+      {
+        "type": "birth",
+        "place": "Tromsø",
+        "key": "ref-094",
+        "area": "Tromsø"
+      }
+    ],
+    "20420": [
+      {
+        "type": "birth",
+        "place": "Lervik, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20421": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20422": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20423": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20428": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-094",
+        "area": "Værøy"
+      }
+    ],
+    "20429": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-094",
+        "area": "Værøy"
+      }
+    ],
+    "20430": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-094",
+        "area": "Værøy"
+      }
+    ],
+    "20431": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-094",
+        "area": "Værøy"
+      }
+    ],
+    "20432": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-094",
+        "area": "Værøy"
+      }
+    ],
+    "20433": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-094",
+        "area": "Værøy"
+      }
+    ],
+    "20434": [
+      {
+        "type": "birth",
+        "place": "Bodø, Nordland",
+        "key": "ref-094",
+        "area": "Bodø"
+      }
+    ],
+    "20901": [
+      {
+        "type": "birth",
+        "place": "Liland, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20903": [
+      {
+        "type": "birth",
+        "place": "Evenes, Nordland",
+        "key": "ref-094",
+        "area": "Evenes"
+      }
+    ],
+    "20904": [
+      {
+        "type": "birth",
+        "place": "Tromsø",
+        "key": "ref-094",
+        "area": "Tromsø"
+      }
+    ],
+    "20906": [
+      {
+        "type": "birth",
+        "place": "Strømsnes",
+        "key": "ref-094"
+      }
+    ],
+    "20907": [
+      {
+        "type": "birth",
+        "place": "Øijord",
+        "key": "ref-094"
+      }
+    ],
+    "20908": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20909": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20910": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20911": [
+      {
+        "type": "birth",
+        "place": "Nygård, Evenes",
+        "key": "ref-094",
+        "area": "Evenes"
+      }
+    ],
+    "20913": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "20914": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "20915": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "20916": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "20917": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "20918": [
+      {
+        "type": "birth",
+        "place": "Narvik, Nordland",
+        "key": "ref-094",
+        "area": "Narvik"
+      }
+    ],
+    "20919": [
+      {
+        "type": "birth",
+        "place": "Ankenes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20920": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20921": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20922": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20923": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20924": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20925": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20926": [
+      {
+        "type": "birth",
+        "place": "Seines, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20927": [
+      {
+        "type": "birth",
+        "place": "Trældal, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20928": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20929": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20931": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20932": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20933": [
+      {
+        "type": "birth",
+        "place": "Ofoten, Nordland",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "20934": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-094",
+        "area": "Værøy"
+      }
+    ],
+    "21180": [
+      {
+        "type": "birth",
+        "place": "Kvæfjord, Troms",
+        "key": "ref-094",
+        "area": "Kvæfjord"
+      }
+    ],
+    "21181": [
+      {
+        "type": "birth",
+        "place": "Tromsø",
+        "key": "ref-094",
+        "area": "Tromsø"
+      }
+    ],
+    "21182": [
+      {
+        "type": "birth",
+        "place": "Tromsø",
+        "key": "ref-094",
+        "area": "Tromsø"
+      }
+    ],
+    "21184": [
+      {
+        "type": "birth",
+        "place": "Tromsø",
+        "key": "ref-094",
+        "area": "Tromsø"
+      }
+    ],
+    "21185": [
+      {
+        "type": "birth",
+        "place": "Tromsø",
+        "key": "ref-094",
+        "area": "Tromsø"
+      }
+    ],
+    "21186": [
+      {
+        "type": "birth",
+        "place": "Brandal",
+        "key": "ref-094"
+      }
+    ],
+    "21188": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21189": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21190": [
+      {
+        "type": "birth",
+        "place": "Rombaksbotten, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21191": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21192": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21193": [
+      {
+        "type": "birth",
+        "place": "Strømsnes, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21196": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "21197": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "21198": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "21199": [
+      {
+        "type": "birth",
+        "place": "Nygård, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "21201": [
+      {
+        "type": "birth",
+        "place": "Rombaksbotn, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21202": [
+      {
+        "type": "birth",
+        "place": "Rombaksbotn, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21203": [
+      {
+        "type": "birth",
+        "place": "Narvik, Nordland",
+        "key": "ref-094",
+        "area": "Narvik"
+      }
+    ],
+    "21204": [
+      {
+        "type": "birth",
+        "place": "Narvik, Nordland",
+        "key": "ref-094",
+        "area": "Narvik"
+      }
+    ],
+    "21205": [
+      {
+        "type": "birth",
+        "place": "Narvik, Nordland",
+        "key": "ref-094",
+        "area": "Narvik"
+      }
+    ],
+    "21206": [
+      {
+        "type": "birth",
+        "place": "Sør-Varanger, Finnmark",
+        "key": "ref-094",
+        "area": "Sør-Varanger"
+      }
+    ],
+    "21209": [
+      {
+        "type": "birth",
+        "place": "Trondheim",
+        "key": "ref-094",
+        "area": "Trondheim"
+      }
+    ],
+    "21210": [
+      {
+        "type": "birth",
+        "place": "Trondheim",
+        "key": "ref-094",
+        "area": "Trondheim"
+      }
+    ],
+    "21211": [
+      {
+        "type": "birth",
+        "place": "Molde, Møre og Romsdal",
+        "key": "ref-094",
+        "area": "Molde"
+      }
+    ],
+    "21214": [
+      {
+        "type": "birth",
+        "place": "Bjørnevatn",
+        "key": "ref-094",
+        "area": "Bjørnevatn"
+      }
+    ],
+    "21215": [
+      {
+        "type": "birth",
+        "place": "Bjørnevatn, Sør-Varanger",
+        "key": "ref-094",
+        "area": "Sør-Varanger"
+      }
+    ],
+    "21216": [
+      {
+        "type": "birth",
+        "place": "Skar, Sunndalen",
+        "key": "ref-094",
+        "area": "Sunndal"
+      }
+    ],
+    "21217": [
+      {
+        "type": "birth",
+        "place": "Skar, Sunndalen",
+        "key": "ref-094",
+        "area": "Sunndal"
+      }
+    ],
+    "21220": [
+      {
+        "type": "birth",
+        "place": "Kirkenes, Finnmark",
+        "key": "ref-094",
+        "area": "Kirkenes"
+      }
+    ],
+    "21221": [
+      {
+        "type": "birth",
+        "place": "Kirkenes, Finnmark",
+        "key": "ref-094",
+        "area": "Kirkenes"
+      }
+    ],
+    "21222": [
+      {
+        "type": "birth",
+        "place": "Sunndal",
+        "key": "ref-094",
+        "area": "Sunndal"
+      }
+    ],
+    "21223": [
+      {
+        "type": "birth",
+        "place": "Tyssedal",
+        "key": "ref-094",
+        "area": "Tyssedal"
+      }
+    ],
+    "21232": [
+      {
+        "type": "birth",
+        "place": "Narvik, Nordland",
+        "key": "ref-094",
+        "area": "Narvik"
+      }
+    ],
+    "21241": [
+      {
+        "type": "birth",
+        "place": "Håkvik, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "21242": [
+      {
+        "type": "birth",
+        "place": "Håkvik, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "21243": [
+      {
+        "type": "birth",
+        "place": "Øyjord, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21244": [
+      {
+        "type": "birth",
+        "place": "Øyjord, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21245": [
+      {
+        "type": "birth",
+        "place": "Øyjord, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21246": [
+      {
+        "type": "birth",
+        "place": "Øyjord, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21247": [
+      {
+        "type": "birth",
+        "place": "Øyjord, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21249": [
+      {
+        "type": "birth",
+        "place": "Narvik, Nordland",
+        "key": "ref-094",
+        "area": "Narvik"
+      }
+    ],
+    "21250": [
+      {
+        "type": "birth",
+        "place": "Bjerkvik, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "21251": [
+      {
+        "type": "birth",
+        "place": "Bjerkvik, Nordland",
+        "key": "ref-094",
+        "area": "Bjerkvik"
+      }
+    ],
+    "21294": [
+      {
+        "type": "birth",
+        "place": "Hundalen",
+        "key": "ref-094"
+      }
+    ],
+    "21295": [
+      {
+        "type": "birth",
+        "place": "Hundalen",
+        "key": "ref-094"
+      }
+    ],
+    "21298": [
+      {
+        "type": "birth",
+        "place": "Håkvik, Ankenes",
+        "key": "ref-094",
+        "area": "Ankenes"
+      }
+    ],
+    "21299": [
+      {
+        "type": "birth",
+        "place": "Narvik, Nordland",
+        "key": "ref-094",
+        "area": "Narvik"
+      }
+    ],
+    "23003": [
+      {
+        "type": "birth",
+        "place": "Tårstad, Evenes",
+        "key": "ref-094",
+        "area": "Evenes"
+      }
+    ],
+    "23038": [
+      {
+        "type": "birth",
+        "place": "Seines, Ofoten",
+        "key": "ref-094",
+        "area": "Ofoten"
+      }
+    ],
+    "4": [
+      {
+        "type": "birth",
+        "place": "Notodden",
+        "key": "ref-167",
+        "area": "Notodden"
+      },
+      {
+        "type": "home",
+        "place": "Porsgrunn",
+        "year": 1991,
+        "key": "ref-411",
+        "area": "Porsgrunn"
+      },
+      {
+        "type": "home",
+        "place": "Notodden",
+        "year": 1920,
+        "key": "ref-167",
+        "area": "Notodden"
+      }
+    ],
+    "8": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-167",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Notodden",
+        "year": 1969,
+        "key": "ref-400",
+        "area": "Notodden"
+      },
+      {
+        "type": "home",
+        "place": "Notodden",
+        "year": 1920,
+        "key": "ref-167",
+        "area": "Notodden"
+      }
+    ],
+    "9": [
+      {
+        "type": "birth",
+        "place": "Skien",
+        "key": "ref-167",
+        "area": "Skien"
+      },
+      {
+        "type": "home",
+        "place": "Hjartdal",
+        "year": 1972,
+        "key": "ref-405",
+        "area": "Hjartdal"
+      },
+      {
+        "type": "home",
+        "place": "Notodden",
+        "year": 1920,
+        "key": "ref-167",
+        "area": "Notodden"
+      }
+    ],
+    "5": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-170",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Porsgrunn",
+        "year": 2015,
+        "key": "ref-432",
+        "area": "Porsgrunn"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-170",
+        "area": "Holla"
+      }
+    ],
+    "10106": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-170",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-170",
+        "area": "Holla"
+      }
+    ],
+    "10103": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-097",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Skien",
+        "year": 1964,
+        "key": "ref-403",
+        "area": "Skien"
+      },
+      {
+        "type": "home",
+        "place": "Toreskaas, Holla",
+        "year": 1910,
+        "key": "ref-097",
+        "area": "Holla"
+      }
+    ],
+    "16": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-105",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1900,
+        "key": "ref-105",
+        "area": "Bamble"
+      }
+    ],
+    "17": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-115",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Tveten, Bamble",
+        "year": 1865,
+        "key": "ref-115",
+        "area": "Bamble"
+      }
+    ],
+    "34": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-115",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Tveten, Bamble",
+        "year": 1865,
+        "key": "ref-115",
+        "area": "Bamble"
+      }
+    ],
+    "35": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-115",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Tveten, Bamble",
+        "year": 1865,
+        "key": "ref-115",
+        "area": "Bamble"
+      }
+    ],
+    "18": [
+      {
+        "type": "birth",
+        "place": "Mælum, Skien",
+        "key": "ref-132",
+        "area": "Skien"
+      },
+      {
+        "type": "home",
+        "place": "Skien",
+        "year": 1891,
+        "key": "ref-132",
+        "area": "Skien"
+      }
+    ],
+    "19": [
+      {
+        "type": "birth",
+        "place": "Gjerpen",
+        "key": "ref-103",
+        "area": "Gjerpen"
+      },
+      {
+        "type": "home",
+        "place": "Skien",
+        "year": 1942,
+        "key": "ref-434",
+        "area": "Skien"
+      },
+      {
+        "type": "home",
+        "place": "Skien",
+        "year": 1900,
+        "key": "ref-103",
+        "area": "Skien"
+      }
+    ],
+    "32": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1865,
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1837,
+        "key": "ref-388",
+        "area": "Bamble"
+      }
+    ],
+    "10211": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1865,
+        "key": "ref-114",
+        "area": "Bamble"
+      }
+    ],
+    "10212": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1865,
+        "key": "ref-114",
+        "area": "Bamble"
+      }
+    ],
+    "10213": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1865,
+        "key": "ref-114",
+        "area": "Bamble"
+      }
+    ],
+    "10214": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1865,
+        "key": "ref-114",
+        "area": "Bamble"
+      }
+    ],
+    "10215": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1865,
+        "key": "ref-114",
+        "area": "Bamble"
+      }
+    ],
+    "10216": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-114",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1865,
+        "key": "ref-114",
+        "area": "Bamble"
+      }
+    ],
+    "33": [
+      {
+        "type": "birth",
+        "place": "Tangevold, Bamble",
+        "key": "ref-388",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1846,
+        "key": "ref-291",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1837,
+        "key": "ref-388",
+        "area": "Bamble"
+      }
+    ],
+    "64": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1812,
+        "key": "ref-263",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1801,
+        "key": "ref-148",
+        "area": "Bamble"
+      }
+    ],
+    "128": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1801,
+        "key": "ref-148",
+        "area": "Bamble"
+      }
+    ],
+    "129": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1801,
+        "key": "ref-148",
+        "area": "Bamble"
+      }
+    ],
+    "65": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1812,
+        "key": "ref-263",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1801,
+        "key": "ref-147",
+        "area": "Bamble"
+      }
+    ],
+    "66": [
+      {
+        "type": "home",
+        "place": "Tangevold, Bamble",
+        "year": 1808,
+        "key": "ref-374",
+        "area": "Bamble"
+      }
+    ],
+    "67": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1801,
+        "key": "ref-149",
+        "area": "Bamble"
+      }
+    ],
+    "135": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1801,
+        "key": "ref-149",
+        "area": "Bamble"
+      }
+    ],
+    "70": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1801,
+        "key": "ref-146",
+        "area": "Bamble"
+      }
+    ],
+    "71": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1816,
+        "key": "ref-295",
+        "area": "Bamble"
+      }
+    ],
+    "6": [
+      {
+        "type": "home",
+        "place": "Larvik",
+        "year": 1963,
+        "key": "ref-503",
+        "area": "Larvik"
+      },
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1958,
+        "key": "ref-487",
+        "area": "Værøy"
+      }
+    ],
+    "7": [
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 2006,
+        "key": "ref-426",
+        "area": "Tynset"
+      },
+      {
+        "type": "home",
+        "place": "Larvik",
+        "year": 1963,
+        "key": "ref-503",
+        "area": "Larvik"
+      },
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1958,
+        "key": "ref-487",
+        "area": "Værøy"
+      }
+    ],
+    "12": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-171",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1926,
+        "key": "ref-381",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Spælen, Værøy",
+        "year": 1920,
+        "key": "ref-171",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1902,
+        "key": "ref-251",
+        "area": "Værøy"
+      }
+    ],
+    "24": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-171",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Spælen, Værøy",
+        "year": 1920,
+        "key": "ref-171",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-245",
+        "area": "Værøy"
+      }
+    ],
+    "25": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-364",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1902,
+        "key": "ref-251",
+        "area": "Værøy"
+      }
+    ],
+    "13": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-248",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1995,
+        "key": "ref-417",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1926,
+        "key": "ref-381",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Spælen, Værøy",
+        "year": 1920,
+        "key": "ref-172",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1910,
+        "key": "ref-099",
+        "area": "Værøy"
+      }
+    ],
+    "26": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-099",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1910,
+        "key": "ref-099",
+        "area": "Værøy"
+      }
+    ],
+    "27": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-099",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1910,
+        "key": "ref-099",
+        "area": "Værøy"
+      }
+    ],
+    "55": [
+      {
+        "type": "birth",
+        "place": "Herøy, Helgeland",
+        "key": "ref-099",
+        "area": "Herøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1910,
+        "key": "ref-099",
+        "area": "Værøy"
+      }
+    ],
+    "14": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-159",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1975,
+        "key": "ref-409",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Syringa, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-159",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "15": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1990,
+        "key": "ref-427",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "30": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Hornset, Rendalen",
+        "year": 1939,
+        "key": "ref-345",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "31": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Ytre Rendal",
+        "year": 1951,
+        "key": "ref-398",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "61": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Hornset, Rendalen",
+        "year": 1932,
+        "key": "ref-326",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10130": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10131": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10132": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10133": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10134": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10135": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10136": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Ytre Rendal",
+        "year": 1920,
+        "key": "ref-161",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "10019": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-095",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Elverum",
+        "year": 1920,
+        "key": "ref-158",
+        "area": "Elverum"
+      },
+      {
+        "type": "home",
+        "place": "Syringa, Ytre Rendal",
+        "year": 1910,
+        "key": "ref-095",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "54": [
+      {
+        "type": "birth",
+        "place": "Sørland, Værøy",
+        "key": "ref-331",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1917,
+        "key": "ref-331",
+        "area": "Værøy"
+      }
+    ],
+    "29": [
+      {
+        "type": "birth",
+        "place": "Stor-Elvdal",
+        "key": "ref-379",
+        "area": "Stor-Elvdal"
+      },
+      {
+        "type": "home",
+        "place": "Hornset, Rendalen",
+        "year": 1891,
+        "key": "ref-636",
+        "area": "Rendalen"
+      }
+    ],
+    "28": [
+      {
+        "type": "birth",
+        "place": "Tynset",
+        "key": "ref-379",
+        "area": "Tynset"
+      },
+      {
+        "type": "home",
+        "place": "Hornset, Rendalen",
+        "year": 1891,
+        "key": "ref-354",
+        "area": "Rendalen"
+      }
+    ],
+    "10152": [
+      {
+        "type": "birth",
+        "place": "Sør-Odal",
+        "key": "ref-101",
+        "area": "Sør-Odal"
+      },
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1900,
+        "key": "ref-101",
+        "area": "Tynset"
+      }
+    ],
+    "10153": [
+      {
+        "type": "birth",
+        "place": "Øyer",
+        "key": "ref-101",
+        "area": "Øyer"
+      },
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1900,
+        "key": "ref-101",
+        "area": "Tynset"
+      }
+    ],
+    "10148": [
+      {
+        "type": "birth",
+        "place": "Tynset",
+        "key": "ref-101",
+        "area": "Tynset"
+      },
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1900,
+        "key": "ref-101",
+        "area": "Tynset"
+      }
+    ],
+    "10108": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-163",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Larvik",
+        "year": 2008,
+        "key": "ref-410",
+        "area": "Larvik"
+      },
+      {
+        "type": "home",
+        "place": "Larvik",
+        "year": 1920,
+        "key": "ref-163",
+        "area": "Larvik"
+      }
+    ],
+    "122": [
+      {
+        "type": "birth",
+        "place": "Rendalen",
+        "key": "ref-108",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Hagen, Rendalen",
+        "year": 1865,
+        "key": "ref-108",
+        "area": "Rendalen"
+      }
+    ],
+    "245": [
+      {
+        "type": "birth",
+        "place": "Rendalen",
+        "key": "ref-108",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Hagen, Rendalen",
+        "year": 1865,
+        "key": "ref-108",
+        "area": "Rendalen"
+      }
+    ],
+    "120": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-118",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1875,
+        "key": "ref-118",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1865,
+        "key": "ref-109",
+        "area": "Rendalen"
+      }
+    ],
+    "241": [
+      {
+        "type": "birth",
+        "place": "Rendalen",
+        "key": "ref-109",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1865,
+        "key": "ref-109",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1801,
+        "key": "ref-140",
+        "area": "Rendalen"
+      }
+    ],
+    "10156": [
+      {
+        "type": "birth",
+        "place": "Rendalen",
+        "key": "ref-110",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1865,
+        "key": "ref-110",
+        "area": "Rendalen"
+      }
+    ],
+    "10157": [
+      {
+        "type": "birth",
+        "place": "Stor-Elvdal",
+        "key": "ref-110",
+        "area": "Stor-Elvdal"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1865,
+        "key": "ref-110",
+        "area": "Rendalen"
+      }
+    ],
+    "10154": [
+      {
+        "type": "birth",
+        "place": "Rendalen",
+        "key": "ref-111",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1865,
+        "key": "ref-111",
+        "area": "Rendalen"
+      }
+    ],
+    "10155": [
+      {
+        "type": "birth",
+        "place": "Rendalen",
+        "key": "ref-111",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1865,
+        "key": "ref-111",
+        "area": "Rendalen"
+      }
+    ],
+    "56": [
+      {
+        "type": "birth",
+        "place": "Tynset",
+        "key": "ref-131",
+        "area": "Tynset"
+      },
+      {
+        "type": "home",
+        "place": "Nytrøen, Tynset",
+        "year": 1894,
+        "key": "ref-320",
+        "area": "Tynset"
+      }
+    ],
+    "57": [
+      {
+        "type": "birth",
+        "place": "Tynset",
+        "key": "ref-112",
+        "area": "Tynset"
+      },
+      {
+        "type": "home",
+        "place": "Nytrøen, Tynset",
+        "year": 1865,
+        "key": "ref-112",
+        "area": "Tynset"
+      }
+    ],
+    "114": [
+      {
+        "type": "birth",
+        "place": "Tynset",
+        "key": "ref-120",
+        "area": "Tynset"
+      },
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1875,
+        "key": "ref-120",
+        "area": "Tynset"
+      }
+    ],
+    "115": [
+      {
+        "type": "birth",
+        "place": "Alvdal",
+        "key": "ref-120",
+        "area": "Alvdal"
+      },
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1875,
+        "key": "ref-120",
+        "area": "Tynset"
+      }
+    ],
+    "50": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-125",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-125",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1844,
+        "key": "ref-254",
+        "area": "Værøy"
+      }
+    ],
+    "48": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-126",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-126",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-245",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1830,
+        "key": "ref-252",
+        "area": "Værøy"
+      }
+    ],
+    "24000": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-126",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-126",
+        "area": "Værøy"
+      }
+    ],
+    "24002": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-126",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-126",
+        "area": "Værøy"
+      }
+    ],
+    "24005": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-126",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-126",
+        "area": "Værøy"
+      }
+    ],
+    "49": [
+      {
+        "type": "birth",
+        "place": "Værøy",
+        "key": "ref-347",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1917,
+        "key": "ref-330",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1875,
+        "key": "ref-245",
+        "area": "Værøy"
+      }
+    ],
+    "62": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-127",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnesberget, Rendalen",
+        "year": 1891,
+        "key": "ref-127",
+        "area": "Rendalen"
+      }
+    ],
+    "60": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-128",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1901,
+        "key": "ref-329",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1891,
+        "key": "ref-128",
+        "area": "Rendalen"
+      }
+    ],
+    "10150": [
+      {
+        "type": "birth",
+        "place": "Øvre Rendal",
+        "key": "ref-129",
+        "area": "Øvre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Hanestad, Rendalen",
+        "year": 1891,
+        "key": "ref-129",
+        "area": "Rendalen"
+      }
+    ],
+    "103": [
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1891,
+        "key": "ref-137",
+        "area": "Værøy"
+      }
+    ],
+    "980": [
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1801,
+        "key": "ref-138",
+        "area": "Åmot"
+      }
+    ],
+    "490": [
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1801,
+        "key": "ref-138",
+        "area": "Åmot"
+      }
+    ],
+    "491": [
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1801,
+        "key": "ref-138",
+        "area": "Åmot"
+      }
+    ],
+    "486": [
+      {
+        "type": "home",
+        "place": "Hanestad, Rendalen",
+        "year": 1801,
+        "key": "ref-139",
+        "area": "Rendalen"
+      }
+    ],
+    "243": [
+      {
+        "type": "home",
+        "place": "Hanestad, Rendalen",
+        "year": 1801,
+        "key": "ref-139",
+        "area": "Rendalen"
+      }
+    ],
+    "487": [
+      {
+        "type": "home",
+        "place": "Hanestad, Rendalen",
+        "year": 1801,
+        "key": "ref-139",
+        "area": "Rendalen"
+      }
+    ],
+    "242": [
+      {
+        "type": "home",
+        "place": "Hanestad, Rendalen",
+        "year": 1830,
+        "key": "ref-365",
+        "area": "Rendalen"
+      }
+    ],
+    "240": [
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1801,
+        "key": "ref-140",
+        "area": "Rendalen"
+      }
+    ],
+    "480": [
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1801,
+        "key": "ref-140",
+        "area": "Rendalen"
+      }
+    ],
+    "481": [
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1801,
+        "key": "ref-140",
+        "area": "Rendalen"
+      }
+    ],
+    "244": [
+      {
+        "type": "home",
+        "place": "Hagen, Rendalen",
+        "year": 1801,
+        "key": "ref-141",
+        "area": "Rendalen"
+      }
+    ],
+    "488": [
+      {
+        "type": "home",
+        "place": "Hagen, Rendalen",
+        "year": 1801,
+        "key": "ref-141",
+        "area": "Rendalen"
+      }
+    ],
+    "489": [
+      {
+        "type": "home",
+        "place": "Hagen, Rendalen",
+        "year": 1801,
+        "key": "ref-141",
+        "area": "Rendalen"
+      }
+    ],
+    "977": [
+      {
+        "type": "home",
+        "place": "Hagen, Rendalen",
+        "year": 1801,
+        "key": "ref-141",
+        "area": "Rendalen"
+      }
+    ],
+    "226": [
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1801,
+        "key": "ref-142",
+        "area": "Tynset"
+      }
+    ],
+    "227": [
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1801,
+        "key": "ref-142",
+        "area": "Tynset"
+      }
+    ],
+    "113": [
+      {
+        "type": "home",
+        "place": "Tynset",
+        "year": 1801,
+        "key": "ref-142",
+        "area": "Tynset"
+      }
+    ],
+    "228": [
+      {
+        "type": "home",
+        "place": "Fåset, Tynset",
+        "year": 1801,
+        "key": "ref-143",
+        "area": "Tynset"
+      }
+    ],
+    "229": [
+      {
+        "type": "home",
+        "place": "Fåset, Tynset",
+        "year": 1801,
+        "key": "ref-143",
+        "area": "Tynset"
+      }
+    ],
+    "456": [
+      {
+        "type": "home",
+        "place": "Fåset, Tynset",
+        "year": 1801,
+        "key": "ref-143",
+        "area": "Tynset"
+      }
+    ],
+    "457": [
+      {
+        "type": "home",
+        "place": "Fåset, Tynset",
+        "year": 1801,
+        "key": "ref-143",
+        "area": "Tynset"
+      }
+    ],
+    "224": [
+      {
+        "type": "home",
+        "place": "Fåset, Tynset",
+        "year": 1801,
+        "key": "ref-144",
+        "area": "Tynset"
+      }
+    ],
+    "225": [
+      {
+        "type": "home",
+        "place": "Fåset, Tynset",
+        "year": 1801,
+        "key": "ref-144",
+        "area": "Tynset"
+      }
+    ],
+    "112": [
+      {
+        "type": "home",
+        "place": "Fåset, Tynset",
+        "year": 1801,
+        "key": "ref-144",
+        "area": "Tynset"
+      }
+    ],
+    "230": [
+      {
+        "type": "home",
+        "place": "Kveberg, Alvdal",
+        "year": 1801,
+        "key": "ref-145",
+        "area": "Alvdal"
+      }
+    ],
+    "460": [
+      {
+        "type": "home",
+        "place": "Kveberg, Alvdal",
+        "year": 1801,
+        "key": "ref-145",
+        "area": "Alvdal"
+      }
+    ],
+    "461": [
+      {
+        "type": "home",
+        "place": "Kveberg, Alvdal",
+        "year": 1801,
+        "key": "ref-145",
+        "area": "Alvdal"
+      }
+    ],
+    "231": [
+      {
+        "type": "home",
+        "place": "Kveberg, Alvdal",
+        "year": 1801,
+        "key": "ref-145",
+        "area": "Alvdal"
+      }
+    ],
+    "198": [
+      {
+        "type": "home",
+        "place": "Trondheim",
+        "year": 1801,
+        "key": "ref-154",
+        "area": "Trondheim"
+      }
+    ],
+    "199": [
+      {
+        "type": "home",
+        "place": "Trondheim",
+        "year": 1801,
+        "key": "ref-154",
+        "area": "Trondheim"
+      }
+    ],
+    "399": [
+      {
+        "type": "home",
+        "place": "Trondheim",
+        "year": 1801,
+        "key": "ref-154",
+        "area": "Trondheim"
+      }
+    ],
+    "63": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-160",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Lomnesberget, Rendalen",
+        "year": 1920,
+        "key": "ref-160",
+        "area": "Rendalen"
+      }
+    ],
+    "10147": [
+      {
+        "type": "birth",
+        "place": "Øvre Rendal",
+        "key": "ref-162",
+        "area": "Øvre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Øvre Rendal",
+        "year": 1920,
+        "key": "ref-162",
+        "area": "Øvre Rendal"
+      }
+    ],
+    "10128": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-164",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Brevik",
+        "year": 1920,
+        "key": "ref-164",
+        "area": "Brevik"
+      }
+    ],
+    "10031": [
+      {
+        "type": "birth",
+        "place": "Notodden",
+        "key": "ref-166",
+        "area": "Notodden"
+      },
+      {
+        "type": "home",
+        "place": "Notodden",
+        "year": 1920,
+        "key": "ref-166",
+        "area": "Notodden"
+      }
+    ],
+    "10127": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-168",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1920,
+        "key": "ref-168",
+        "area": "Bamble"
+      }
+    ],
+    "10121": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-169",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Hafreager, Bamble",
+        "year": 1920,
+        "key": "ref-169",
+        "area": "Bamble"
+      }
+    ],
+    "10018": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-173",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1991,
+        "key": "ref-412",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Hammerfest",
+        "year": 1920,
+        "key": "ref-173",
+        "area": "Hammerfest"
+      }
+    ],
+    "10126": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-174",
+        "area": "Bamble"
+      }
+    ],
+    "53": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1887,
+        "key": "ref-249",
+        "area": "Værøy"
+      }
+    ],
+    "96": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1830,
+        "key": "ref-252",
+        "area": "Værøy"
+      }
+    ],
+    "97": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1830,
+        "key": "ref-252",
+        "area": "Værøy"
+      }
+    ],
+    "100": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1844,
+        "key": "ref-254",
+        "area": "Værøy"
+      }
+    ],
+    "101": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1844,
+        "key": "ref-254",
+        "area": "Værøy"
+      }
+    ],
+    "121": [
+      {
+        "type": "home",
+        "place": "Lomnes, Rendalen",
+        "year": 1862,
+        "key": "ref-304",
+        "area": "Rendalen"
+      }
+    ],
+    "125": [
+      {
+        "type": "home",
+        "place": "Hornset, Rendalen",
+        "year": 1845,
+        "key": "ref-259",
+        "area": "Rendalen"
+      }
+    ],
+    "123": [
+      {
+        "type": "home",
+        "place": "Hagen, Rendalen",
+        "year": 1847,
+        "key": "ref-260",
+        "area": "Rendalen"
+      }
+    ],
+    "126": [
+      {
+        "type": "home",
+        "place": "Otnes, Rendalen",
+        "year": 1849,
+        "key": "ref-261",
+        "area": "Rendalen"
+      }
+    ],
+    "127": [
+      {
+        "type": "home",
+        "place": "Otnes, Rendalen",
+        "year": 1849,
+        "key": "ref-261",
+        "area": "Rendalen"
+      }
+    ],
+    "58": [
+      {
+        "type": "birth",
+        "place": "Åmot",
+        "key": "ref-634",
+        "area": "Åmot"
+      },
+      {
+        "type": "home",
+        "place": "Hansstuen, Stor-Elvdal",
+        "year": 1865,
+        "key": "ref-634",
+        "area": "Stor-Elvdal"
+      },
+      {
+        "type": "home",
+        "place": "Strand, Stor-Elvdal",
+        "year": 1862,
+        "key": "ref-284",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "24111": [
+      {
+        "type": "birth",
+        "place": "Stor-Elvdal",
+        "key": "ref-634",
+        "area": "Stor-Elvdal"
+      },
+      {
+        "type": "home",
+        "place": "Hansstuen, Stor-Elvdal",
+        "year": 1865,
+        "key": "ref-634",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "24112": [
+      {
+        "type": "birth",
+        "place": "Stor-Elvdal",
+        "key": "ref-634",
+        "area": "Stor-Elvdal"
+      },
+      {
+        "type": "home",
+        "place": "Hansstuen, Stor-Elvdal",
+        "year": 1865,
+        "key": "ref-634",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "24110": [
+      {
+        "type": "birth",
+        "place": "Stor-Elvdal",
+        "key": "ref-634",
+        "area": "Stor-Elvdal"
+      },
+      {
+        "type": "home",
+        "place": "Hansstuen, Stor-Elvdal",
+        "year": 1865,
+        "key": "ref-634",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "59": [
+      {
+        "type": "home",
+        "place": "Strand, Stor-Elvdal",
+        "year": 1862,
+        "key": "ref-284",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "247": [
+      {
+        "type": "home",
+        "place": "Hole, Rendalen",
+        "year": 1821,
+        "key": "ref-299",
+        "area": "Rendalen"
+      }
+    ],
+    "99": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1840,
+        "key": "ref-306",
+        "area": "Værøy"
+      }
+    ],
+    "10151": [
+      {
+        "type": "birth",
+        "place": "Øvre Rendal",
+        "key": "ref-328",
+        "area": "Øvre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Øvre Rendal",
+        "year": 1920,
+        "key": "ref-328",
+        "area": "Øvre Rendal"
+      }
+    ],
+    "10122": [
+      {
+        "type": "birth",
+        "place": "Bamble",
+        "key": "ref-392",
+        "area": "Bamble"
+      },
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1981,
+        "key": "ref-430",
+        "area": "Bamble"
+      }
+    ],
+    "10100": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-603",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Nome",
+        "year": 1968,
+        "key": "ref-401",
+        "area": "Nome"
+      },
+      {
+        "type": "home",
+        "place": "Øvre Eiker",
+        "year": 1920,
+        "key": "ref-603",
+        "area": "Øvre Eiker"
+      }
+    ],
+    "10101": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-650",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Skien",
+        "year": 1965,
+        "key": "ref-404",
+        "area": "Skien"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-650",
+        "area": "Holla"
+      }
+    ],
+    "10109": [
+      {
+        "type": "home",
+        "place": "Porsgrunn",
+        "year": 1992,
+        "key": "ref-413",
+        "area": "Porsgrunn"
+      }
+    ],
+    "10027": [
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 1995,
+        "key": "ref-415",
+        "area": "Værøy"
+      }
+    ],
+    "10004": [
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1995,
+        "key": "ref-416",
+        "area": "Rendalen"
+      }
+    ],
+    "10129": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 1993,
+        "key": "ref-418",
+        "area": "Bamble"
+      }
+    ],
+    "10125": [
+      {
+        "type": "home",
+        "place": "Drammen",
+        "year": 2011,
+        "key": "ref-420",
+        "area": "Drammen"
+      }
+    ],
+    "10110": [
+      {
+        "type": "home",
+        "place": "Bamble",
+        "year": 2012,
+        "key": "ref-421",
+        "area": "Bamble"
+      }
+    ],
+    "10020": [
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 2012,
+        "key": "ref-422",
+        "area": "Værøy"
+      }
+    ],
+    "10107": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-655",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Porsgrunn",
+        "year": 2003,
+        "key": "ref-423",
+        "area": "Porsgrunn"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-655",
+        "area": "Holla"
+      }
+    ],
+    "10028": [
+      {
+        "type": "home",
+        "place": "Værøy",
+        "year": 2005,
+        "key": "ref-425",
+        "area": "Værøy"
+      }
+    ],
+    "10104": [
+      {
+        "type": "birth",
+        "place": "Holla",
+        "key": "ref-652",
+        "area": "Holla"
+      },
+      {
+        "type": "home",
+        "place": "Oslo",
+        "year": 1990,
+        "key": "ref-428",
+        "area": "Oslo"
+      },
+      {
+        "type": "home",
+        "place": "Fen, Holla",
+        "year": 1920,
+        "key": "ref-652",
+        "area": "Holla"
+      }
+    ],
+    "10124": [
+      {
+        "type": "home",
+        "place": "Drammen",
+        "year": 2014,
+        "key": "ref-429",
+        "area": "Drammen"
+      }
+    ],
+    "10123": [
+      {
+        "type": "home",
+        "place": "Drammen",
+        "year": 2017,
+        "key": "ref-433",
+        "area": "Drammen"
+      }
+    ],
+    "24003": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1873,
+        "key": "ref-606",
+        "area": "Værøy"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1868,
+        "key": "ref-611",
+        "area": "Værøy"
+      }
+    ],
+    "98": [
+      {
+        "type": "birth",
+        "place": "Flakstad",
+        "key": "ref-607",
+        "area": "Flakstad"
+      },
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1881,
+        "key": "ref-607",
+        "area": "Værøy"
+      }
+    ],
+    "24004": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1871,
+        "key": "ref-612",
+        "area": "Værøy"
+      }
+    ],
+    "24006": [
+      {
+        "type": "home",
+        "place": "Sørland, Værøy",
+        "year": 1878,
+        "key": "ref-614",
+        "area": "Værøy"
+      }
+    ],
+    "24103": [
+      {
+        "type": "home",
+        "place": "Noren, Stor-Elvdal",
+        "year": 1921,
+        "key": "ref-625",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "24100": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-670",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Ytre Rendal",
+        "year": 1920,
+        "key": "ref-670",
+        "area": "Ytre Rendal"
+      }
+    ],
+    "24101": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-628",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Rendalen",
+        "year": 1989,
+        "key": "ref-629",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1920,
+        "key": "ref-628",
+        "area": "Åmot"
+      }
+    ],
+    "24102": [
+      {
+        "type": "birth",
+        "place": "Ytre Rendal",
+        "key": "ref-671",
+        "area": "Ytre Rendal"
+      },
+      {
+        "type": "home",
+        "place": "Ringsaker",
+        "year": 1918,
+        "key": "ref-671",
+        "area": "Ringsaker"
+      }
+    ],
+    "24104": [
+      {
+        "type": "birth",
+        "place": "Fredrikshald, Halden",
+        "key": "ref-633",
+        "area": "Halden"
+      },
+      {
+        "type": "home",
+        "place": "Sarpsborg",
+        "year": 1982,
+        "key": "ref-672",
+        "area": "Sarpsborg"
+      },
+      {
+        "type": "home",
+        "place": "Fredriksvern, Stavern",
+        "year": 1920,
+        "key": "ref-633",
+        "area": "Stavern"
+      }
+    ],
+    "24115": [
+      {
+        "type": "birth",
+        "place": "Stor-Elvdal",
+        "key": "ref-635",
+        "area": "Stor-Elvdal"
+      },
+      {
+        "type": "home",
+        "place": "Bratbakken, Rendalen",
+        "year": 1904,
+        "key": "ref-663",
+        "area": "Rendalen"
+      },
+      {
+        "type": "home",
+        "place": "Bratbakken, Rendalen",
+        "year": 1875,
+        "key": "ref-635",
+        "area": "Rendalen"
+      }
+    ],
+    "117": [
+      {
+        "type": "home",
+        "place": "Evenstad, Stor-Elvdal",
+        "year": 1819,
+        "key": "ref-643",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "118": [
+      {
+        "type": "home",
+        "place": "Stange",
+        "year": 1823,
+        "key": "ref-642",
+        "area": "Stange"
+      }
+    ],
+    "119": [
+      {
+        "type": "home",
+        "place": "Bergsveen, Åmot",
+        "year": 1823,
+        "key": "ref-642",
+        "area": "Åmot"
+      }
+    ],
+    "116": [
+      {
+        "type": "home",
+        "place": "Strand, Stor-Elvdal",
+        "year": 1867,
+        "key": "ref-647",
+        "area": "Stor-Elvdal"
+      }
+    ],
+    "232": [
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1801,
+        "key": "ref-646",
+        "area": "Åmot"
+      }
+    ],
+    "233": [
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1801,
+        "key": "ref-646",
+        "area": "Åmot"
+      }
+    ],
+    "234": [
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1801,
+        "key": "ref-658",
+        "area": "Åmot"
+      }
+    ],
+    "235": [
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1801,
+        "key": "ref-658",
+        "area": "Åmot"
+      }
+    ],
+    "24116": [
+      {
+        "type": "birth",
+        "place": "Åmot",
+        "key": "ref-666",
+        "area": "Åmot"
+      },
+      {
+        "type": "home",
+        "place": "Åmot",
+        "year": 1865,
+        "key": "ref-666",
+        "area": "Åmot"
+      }
+    ]
+  }
+}

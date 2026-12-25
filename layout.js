@@ -1,7 +1,7 @@
 // One row per generation, with the oldest records at the top.
 // A person reached at two depths gets two cards, linked to the same profile.
 // Give households more separation than two partners in the same household.
-export const W = 224, H = 118, STEP = 232, GAP = 36, GROUP_GAP = 68;
+export const W = 224, H = 140, STEP = 254, GAP = 36, GROUP_GAP = 68;
 const mean = xs => xs.reduce((a,b) => a+b, 0) / xs.length;
 const edge = (a,b) => Math.min(a,b) + ':' + Math.max(a,b);
 const partners = p => p.fam.map(f => f[0]).filter(Boolean);

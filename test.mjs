@@ -205,3 +205,35 @@ for (const {id, g, direct} of selections) {
   }
 }
 console.log('Selected-person layouts passed');
+
+// Map facts must point back to the same person's sources. Do not backdate
+// a later residence or count people without dated evidence in any one year.
+import { record, locationAt, visibleIn } from './timeline.js';
+import { placeLabel } from './places.js';
+const places = JSON.parse(readFileSync(new URL('./places.json',import.meta.url),'utf8'));
+const records = {};
+for (const id of Object.keys(places.people)) assert.ok(people[id], 'Unknown place owner '+id);
+for (const id of ids) {
+  const r = records[id] = record(id,people[id],places.people[id]);
+  for (const e of r.locations) {
+    assert.ok(['home','birth','origin'].includes(e.type) && e.place);
+    assert.ok(people[id].src.some(s => s[2] === e.key), 'Missing evidence for '+id);
+    if (e.area) assert.ok(places.areas[e.area]?.length===2 && places.areas[e.area].every(Number.isFinite));
+    if (e.year) assert.ok(e.type==='home' && Number.isInteger(e.year));
+  }
+  for (const nb of [true,false]) assert.ok(placeLabel(r.locations[0],nb,true));
+  assert.ok(visibleIn(r, Infinity));
+  for(let y=1590;y<=2017;y++) {
+    if (!visibleIn(r,y)) continue;
+    const e = locationAt(r,y);
+    if(e?.year) assert.ok(e.year<=y, 'Future residence for '+id);
+  }
+}
+assert.equal(locationAt(records[4],1920).area,'Notodden');
+assert.equal(locationAt(records[5],1920).area,'Holla');
+assert.ok(!visibleIn(records[5],1919) && !visibleIn(records[5],2016));
+assert.equal(locationAt(records[7],1958).area,'Værøy');
+assert.equal(locationAt(records[7],1963).area,'Larvik');
+assert.equal(locationAt(records[7],2006).area,'Tynset');
+assert.ok(!visibleIn(records[1],1801));
+console.log('Map and timeline passed');

@@ -15,8 +15,11 @@ Rettigheter    copyrighted
 
 Henvisning til bryllupsannonsen for Sigrid Nytrøen og Jon-Erik Brun.
 
+Les avissiden hos Nasjonalbiblioteket
+https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null/full/1200,/0/native.jpg
+
 Kildehenvisning
-https://www.nb.no/items/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null
+https://www.nb.no/items/b0563b7f9e21c86d1ab98d6b4380b21b?page=2
 
 Katalogoppføring
 https://api.nb.no/catalog/v1/items/b0563b7f9e21c86d1ab98d6b4380b21b
@@ -43,8 +46,11 @@ Library rights    copyrighted
 
 Research reference to the marriage notice for Sigrid Nytrøen and Jon-Erik Brun.
 
+Read the page at the National Library
+https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null/full/1200,/0/native.jpg
+
 Original citation
-https://www.nb.no/items/URN:NBN:no-nb_digavis_stiftstidende_null_null_19680802_122_176_1-1_003_null
+https://www.nb.no/items/b0563b7f9e21c86d1ab98d6b4380b21b?page=2
 
 Catalogue record
 https://api.nb.no/catalog/v1/items/b0563b7f9e21c86d1ab98d6b4380b21b

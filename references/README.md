@@ -21,6 +21,12 @@ A saved copy may be a page scan, a transcription, an extract or a document. The 
 
 The [record gallery](https://andeplane.github.io/familytree/records/) is a smaller annotated album with help reading the handwriting. For examples of how to compare the evidence, see the source guide in [Bokmål](../SOURCES.nb.md) or [English](../SOURCES.md).
 
+## Related records
+
+The [supplement index](supplement.json) maps 2,287 additional Digitalarkivet links to local pages. These include 198 scans (30 shared with other entries) and three notices for restricted records. For large lists the extract may cover only relevant entries. These pages are separate from the 687 catalogue references.
+
+The tree and books open saved material first. National Library entries link to the issue or volume identifier, with a page number where available. Geneanet blocked the automated check of ref-067. Its previously saved extract remains available. The 19 obsolete Solumslekt addresses quoted in other authors’ historical notes are preserved as plain text.
+
 ## Use the archive offline
 
 1. Download the entire repository and extract it, or clone it. Keep the folders together. Some scans are shared with [records/images](../records/images/).
@@ -42,7 +48,7 @@ Use Node.js 24 from the **repository root**. No package installation or network 
 node references/verify.mjs
 ```
 
-The verifier checks the expected URL count, unique reference keys, paths, file sizes and SHA-256 hashes. It cross-checks citations against `people.json` and both language editions of the CSV, GEDCOM and record guide. It reports the number of links by type and the number of distinct files by format. It does not fetch the originals or parse the PDFs.
+The verifier checks the expected URL count, unique reference keys, paths, file sizes and SHA-256 hashes. It cross-checks citations against `people.json` and both language editions of the CSV, GEDCOM and record guide. It reports the number of links by type and the number of distinct files by format. It also cross-checks supplementary pages against their incoming links, IDs, markup and scan files. It does not fetch the originals or parse the PDFs.
 
 When adding a source, keep existing reference keys stable. Record the original URL, the scope and date of the capture, applicable credits, profile IDs and the saved file’s path, byte count and SHA-256 hash. For intentional additions, review the expected count in [verify.mjs](verify.mjs) and update the coverage totals. Add translated titles and notes in [labels.nb.json](labels.nb.json).
 

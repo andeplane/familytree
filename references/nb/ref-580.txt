@@ -18,7 +18,7 @@ Rettigheter    bokhylla
 Bildetallet følger kildelenken og kan avvike fra det trykte sidetallet.
 
 Kildehenvisning
-https://www.nb.no/items/URN:NBN:no-nb_digibok_2021020907569_0202
+https://www.nb.no/items/91d8ee29eef7edaf6fbef97319a2e0ae?page=203
 
 Katalogoppføring
 https://api.nb.no/catalog/v1/items/URN:NBN:no-nb_digibok_2021020907569
@@ -48,7 +48,7 @@ Library rights    bokhylla
 The scan number is the leaf identifier in the cited URL. Printed pagination can differ.
 
 Original citation
-https://www.nb.no/items/URN:NBN:no-nb_digibok_2021020907569_0202
+https://www.nb.no/items/91d8ee29eef7edaf6fbef97319a2e0ae?page=203
 
 Catalogue record
 https://api.nb.no/catalog/v1/items/URN:NBN:no-nb_digibok_2021020907569

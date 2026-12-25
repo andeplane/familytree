@@ -15,8 +15,11 @@ Rettigheter    copyrighted
 
 Henvisning til bryllupsannonsen for Karl Christensen og Bodil Nytrøen.
 
+Les avissiden hos Nasjonalbiblioteket
+https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null/full/1200,/0/native.jpg
+
 Kildehenvisning
-https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+https://www.nb.no/items/f63d22e7f20fad86b98c2aab328e646c?page=2
 
 Katalogoppføring
 https://api.nb.no/catalog/v1/items/f63d22e7f20fad86b98c2aab328e646c
@@ -43,8 +46,11 @@ Library rights    copyrighted
 
 Research reference to the marriage notice for Karl Christensen and Bodil Nytrøen.
 
+Read the page at the National Library
+https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null/full/1200,/0/native.jpg
+
 Original citation
-https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+https://www.nb.no/items/f63d22e7f20fad86b98c2aab328e646c?page=2
 
 Catalogue record
 https://api.nb.no/catalog/v1/items/f63d22e7f20fad86b98c2aab328e646c

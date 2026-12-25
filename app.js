@@ -1,3 +1,4 @@
+import {placeLabel,copyLink,entryLink} from './places.js';
 import {arrange, W, H, STEP, GAP, GROUP_GAP} from './layout.js';
 
 import {traceLineage,indexFamilies} from './selection.js';
@@ -14,7 +15,7 @@ const parentRole = p => translate(p.asParent || 'Parent');
 const familyTitle = () => t('Hafreager slektstre','Hafreager family tree');
 const peopleCount = count => count+t(count===1?' person':' personer',count===1?' person':' people');
 const generations = count => count+t(count===1?' generasjon':' generasjoner',count===1?' generation':' generations');
-let base, translations, sourceTitles;
+let base, translations, sourceTitles, places;
 
 
 const $ = id => document.getElementById(id);
@@ -38,7 +39,7 @@ const givenName=p=>p.n==='Jan Jakob Hafreager'?'Jan Jakob':p.n.split(' ')[0];
 const flag=p=>p.t==='Probable link'?t('Sannsynlig','Probable'):p.t==='Single-source lead'?t('Én kilde','One source'):'';
 
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
-let lineage,families,stopAnimation,previewFamily,pinnedFamily,sources={};
+let lineage,families,stopAnimation,previewFamily,pinnedFamily;
 let hoverTimer,hoveredEdge;
 // WebKit may synthesize a mouse move under a finger when the profile closes.
 // Do not let that event open a different family over the selected person.
@@ -70,7 +71,9 @@ function card(n,i){
   const context=ancestor?' aria-description="'+t('Direkte ane til ','Direct ancestor of ')+escapeHTML(data[active].n)+', '+generations(level)+t(' tilbake',' back')+'"':'';
   return '<button'+context+' class="person'+style+role+(p.route[1]===3?' maternal':'')+'" data-go="'+n.id+'" data-idx="'+i+'" data-row="'+n.g+'" aria-pressed="'+(!!active&&n===focusCard)+'" style="width:'+W+'px;height:'+H+'px;left:'+px(n.x-W/2)+';top:'+px(n.y-H/2)+'">'+
     '<span class="kind'+(label.length>24?' wide':'')+'">'+escapeHTML(label)+'</span><strong>'+escapeHTML(p.n)+'</strong>'+
-    (dates||evidence?'<small>'+dates+evidence+'</small>':'')+'</button>';
+    (dates||evidence?'<small>'+dates+evidence+'</small>':'')+
+    '<span class="place'+(p.places.length?'':' unknown')+'" title="'+escapeHTML(placeLabel(p.places[0],nb()))+'">'+
+    escapeHTML(placeLabel(p.places[0],nb(),true))+'</span></button>';
 }
 
 function stroke(edge,style,hit=false){
@@ -276,7 +279,7 @@ function scale(direction){
 function row(id,parent=false){
   const p=data[id];
   const role=parent?parentRole(p):translate(p.r,id);
-  const meta=[role,p.y].filter(Boolean).join(' · ');
+  const meta=[role,p.y,p.places[0]?.place].filter(Boolean).join(' · ');
   const mark=flag(p);
   return '<button class="linkrow" data-go="'+id+'"><span>'+escapeHTML(p.n)+'<small>'+escapeHTML(meta)+(mark?' <span class="flag">'+mark+'</span>':'')+'</small></span></button>';
 }
@@ -285,13 +288,24 @@ function relatives(label,list){
   return list.length ? '<h3>'+label+'</h3><div class="persons'+(parents?' parents-list':'')+'">'+list.map(id=>row(id,parents)).join('')+'</div>' : '';
 }
 function sourceLinks(p){
-  return p.src.map(([text,url])=>{
-    const item=sources[url];
-    const label=item?.kind==='metadata'?t('Kun katalog','Catalogue only'):t('Lagret kopi','Saved copy');
+  return p.src.map(([text,path,key])=>{
     const title=nb()?sourceTitles[text]||text:text;
-    const copy=item?'<a href="'+escapeHTML(item.path)+(!nb()&&item.path.endsWith('.html')?'#en':'')+'" target="_blank" rel="noopener">'+label+'</a>':'';
-    return '<div class="citation"><a target="_blank" rel="noopener noreferrer" href="'+escapeHTML(url)+'">'+escapeHTML(title)+'</a>'+copy+'</div>';
+    const meta=path.endsWith('.txt');
+    const link=copyLink(path,nb());
+    const label=meta?t('Kun katalog','Catalogue only'):t('Kildeinfo','Details');
+    return '<div class="citation"><a target="_blank" rel="noopener" href="'+escapeHTML(link)+'">'+escapeHTML(title)+'</a>'+
+      '<a target="_blank" rel="noopener" href="'+entryLink(key,nb())+'">'+label+'</a></div>';
   }).join('');
+}
+function placeLinks(p){
+  if(!p.places.length)return '';
+  const items=p.places.map(e=>{
+    const path=p.src.find(s=>s[2]===e.key)[1];
+    return '<a href="'+escapeHTML(copyLink(path,nb()))+'" target="_blank" rel="noopener">'+
+      escapeHTML(placeLabel(e,nb()))+' <small>'+e.key.toUpperCase()+' ›</small></a>';
+  }).join('');
+  return '<h3>'+t('Steder i kildene','Places in the records')+'</h3><div class="place-links">'+items+
+    '<a class="open-map" href="map.html#'+p.id+'">'+t('Vis på kartet','Show on map')+' ›</a></div>';
 }
 function storyLink(id){
   const anne=id===3;
@@ -306,6 +320,7 @@ function storyLink(id){
   return '<a class="book-link" href="'+url+'" aria-label="'+label+' (PDF)" target="_blank" rel="noopener"><span>'+label+'</span><small>PDF ›</small><b>'+short+'</b></a>';
 }
 function profile(){
+  $('atlas-link').href=data[active].places.length?'map.html#'+active:'map.html';
   $('clear').hidden=false;
   const p=data[active];
   const [role,qualifier]=translate(p.r,active).split(' · ');
@@ -334,8 +349,8 @@ function profile(){
   }
   if(p.t==='Single-source lead')html+='<p class="explanation">'+t('Denne grenen bygger på én utgitt slektshistorie. Slektskapet trenger fortsatt bekreftelse fra en uavhengig kilde.','This branch comes from one published genealogy. The connection still needs independent confirmation.')+'</p>';
   html+=relatives(t('Foreldre','Parents'),p.pa)+overview(lineage,data,nb());
-  html+='<p class="note">'+escapeHTML(p.note)+'</p>';
-  if(active===3)html+=relatives('«Tante Astri»',[10018]);
+  html+='<p class="note">'+escapeHTML(p.note)+'</p>'+placeLinks(p);
+  if(active===3)html+=relatives(t('Tante Astrid','Aunt Astrid'),[10018]);
   if(active!==1){
     html+='<details class="route"><summary>'+t('Slik er '+escapeHTML(givenName(p))+' knyttet til Anders','How '+escapeHTML(givenName(p))+' connects to Anders')+'</summary>';
     p.route.forEach((id,k)=>{
@@ -438,6 +453,7 @@ function deselect(record=true){
   resetPreview();
   stopAnimation?.(true);
   if(record&&location.hash!=='#none')history.pushState({},'', '#none');
+  $('atlas-link').href='map.html';
   active=null;
   expand(false);
   lineage=traceLineage(null);
@@ -471,7 +487,7 @@ function search(){
   const q=flat($('search').value.trim()), words=q.split(/\s+/), category=$('filter').value;
   const results=ids.filter(i=>filters[category](data[i],i)&&words.every(w=>index[i].includes(w)));
   const weight=i=>{
-    if((i===10018&&q==='tante astri')||(i===10030&&q==='lasse'))return -1;
+    if((i===10018&&['tante astrid','aunt astrid'].includes(q))||(i===10030&&q==='lasse'))return -1;
     if(category==='early')return +data[i].b;
     if(!q)return data[i].route.length;
     const name=normalizedNames[i];
@@ -574,7 +590,7 @@ window.addEventListener('resize',()=>{
 });
 
 function localize(){
-  data=Object.fromEntries(ids.map(id=>[id,{...base[id],id,...(nb()?translations[id]:{})}]));
+  data=Object.fromEntries(ids.map(id=>[id,{...base[id],id,places:places.people[id]||[],...(nb()?translations[id]:{})}]));
 }
 // Match the top visible row across translations, even when earlier text wraps differently.
 function rememberPosition(panel){
@@ -622,20 +638,14 @@ async function load(){
     if(!response.ok)throw Error('Unable to load '+file);
     return response.json();
   };
-  [base, translations, sourceTitles]=await Promise.all([
-    read('./people.json'),read('./people.nb.json'),read('./references/labels.nb.json')
+  [base, translations, sourceTitles, places]=await Promise.all([
+    read('./people.json'),read('./people.nb.json'),read('./references/labels.nb.json'),read('./places.json')
   ]);
   ids=Object.keys(base).map(Number);
   localize();
-  // The tree remains usable even if the preservation catalogue is unavailable.
-  fetch('./references/manifest.json').then(r=>r.json()).then(entries=>{
-    sources=entries;
-    const links=$('details').querySelector('.source-links');
-    if(links&&active)links.innerHTML=sourceLinks(data[active]);
-  }).catch(()=>{});
   normalizedNames=Object.fromEntries(ids.map(i=>[i,flat(base[i].n)]));
   index=Object.fromEntries(ids.map(i=>[i,flat([base[i].n,base[i].note,base[i].d,base[i].r,
-    translations[i].note,translations[i].d,norwegian(base[i].r,i)].join(' '))]));
+    ...data[i].places.flatMap(e=>[e.place,e.area]),translations[i].note,translations[i].d,norwegian(base[i].r,i)].join(' '))]));
   zoom=fitZoom();
   fromHash();
   $('hint').textContent=t('Velg et navn eller en linje','Select a name or a family line');
