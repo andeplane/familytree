@@ -1,7 +1,7 @@
 // Use a recorded interval, never an assumed average lifespan. A home is
 // shown with its source year so the viewer can distinguish it from a move.
 export function record(id,p,locations=[]){
-  const dated=locations.filter(l=>l.type==='home'&&l.year).sort((a,b)=>a.year-b.year);
+  const dated=locations.filter(l=>l.type!=='birth'&&l.year).sort((a,b)=>a.year-b.year);
   const dates=[...p.y.matchAll(/\b\d{4}\b/g)].map(m=>+m[0]);
   const years=dates.concat(locations.filter(l=>l.year).map(l=>l.year));
   return {id,p,locations,dated,first:Math.min(...years),last:Math.max(...years)};
@@ -9,7 +9,7 @@ export function record(id,p,locations=[]){
 export function locationAt(r,year){
   const home=r.dated.filter(e=>e.year<=year).at(-1);
   return home || r.locations.find(e=>e.type==='birth') ||
-    r.locations.find(e=>e.type==='origin') ||
+    r.locations.find(e=>e.type==='origin'&&!e.year) ||
     (year===Infinity?r.locations[0]:undefined);
 }
 export function visibleIn(r,year){

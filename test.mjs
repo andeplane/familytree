@@ -219,7 +219,7 @@ for (const id of ids) {
     assert.ok(['home','birth','origin'].includes(e.type) && e.place);
     assert.ok(people[id].src.some(s => s[2] === e.key), 'Missing evidence for '+id);
     if (e.area) assert.ok(places.areas[e.area]?.length===2 && places.areas[e.area].every(Number.isFinite));
-    if (e.year) assert.ok(['birth','home'].includes(e.type) && Number.isInteger(e.year));
+    if (e.year) assert.ok(Number.isInteger(e.year));
   }
   for (const nb of [true,false]) assert.ok(placeLabel(r.locations[0],nb,true));
   assert.ok(visibleIn(r, Infinity));
@@ -231,6 +231,9 @@ for (const id of ids) {
 }
 assert.equal(locationAt(records[4],1920).area,'Notodden');
 assert.equal(locationAt(records[5],1920).area,'Holla');
+assert.equal(locationAt(records[4],1934).area,'Strinda');
+assert.equal(locationAt(records[4],1952).area,'Porsgrunn');
+assert.equal(locationAt(records[5],1952).area,'Saltsjöbaden');
 assert.ok(!visibleIn(records[5],1919) && !visibleIn(records[5],2016));
 assert.equal(locationAt(records[7],1958).area,'Værøy');
 assert.equal(locationAt(records[7],1963).area,'Larvik');

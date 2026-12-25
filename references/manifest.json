@@ -14409,7 +14409,10 @@
   },
   "https://www.nb.no/items/66a72188ccd37e3635f4e591ec6d0a9c?page=1": {
     "title": "Porsgrunns Dagblad · 23 Sep 1952 · p. 2",
-    "people": [],
+    "people": [
+      4,
+      5
+    ],
     "images": [],
     "sources": [
       "history.pdf",
@@ -14417,7 +14420,12 @@
       "jan-jakob-lars-anders.nb.pdf",
       "jan-jakob-lars-anders.pdf",
       "charts.nb.pdf",
-      "charts.pdf"
+      "charts.pdf",
+      "Profiles",
+      "family.csv",
+      "family.ged",
+      "family.nb.csv",
+      "family.nb.ged"
     ],
     "key": "ref-528",
     "kind": "scan",

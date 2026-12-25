@@ -263,6 +263,14 @@
     "Tyssedal": [
       171.2,
       1305.2
+    ],
+    "Strinda": [
+      412.0,
+      960.0
+    ],
+    "Saltsjöbaden": [
+      828.0,
+      1424.1
     ]
   },
   "people": {
@@ -3029,10 +3037,24 @@
       },
       {
         "type": "home",
+        "place": "Strinda, Trondheim",
+        "year": 1934,
+        "key": "ref-157",
+        "area": "Strinda"
+      },
+      {
+        "type": "home",
         "place": "Notodden",
         "year": 1920,
         "key": "ref-167",
         "area": "Notodden"
+      },
+      {
+        "type": "origin",
+        "place": "Porsgrunn",
+        "year": 1952,
+        "key": "ref-528",
+        "area": "Porsgrunn"
       }
     ],
     "8": [
@@ -3099,6 +3121,13 @@
         "year": 1920,
         "key": "ref-170",
         "area": "Holla"
+      },
+      {
+        "type": "origin",
+        "place": "Saltsjöbaden, Sverige",
+        "year": 1952,
+        "key": "ref-528",
+        "area": "Saltsjöbaden"
       }
     ],
     "10106": [
