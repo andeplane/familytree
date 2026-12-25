@@ -1,0 +1,52 @@
+Hamar Stiftstidende · 16. desember 1958 · s. 3
+========================================
+
+Bare katalogopplysninger. Bruk lenken til biblioteket for å se den opphavsrettslig beskyttede siden.
+Denne oppføringen identifiserer kilden. Verken skanning eller avskrift er tilgjengelig her.
+
+Nasjonalbiblioteket
+Katalogtittel   Hamar Stiftstidende (1929-1971) Hamar Stiftstidende (1929-1959)
+Utgitt  1958-12-16
+Utgave           112-291-1
+Omfang    10 sider i katalogen
+URN       URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1
+Tilgang    EVERYWHERE
+Rettigheter    copyrighted
+
+Henvisning til bryllupsannonsen for Karl Christensen og Bodil Nytrøen.
+
+Kildehenvisning
+https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+
+Katalogoppføring
+https://api.nb.no/catalog/v1/items/f63d22e7f20fad86b98c2aab328e646c
+
+REF-478 · Katalogopplysninger hentet 2026-12-25
+
+
+English
+-------
+Hamar Stiftstidende · 16 Dec 1958 · p. 3
+========================================
+
+Catalogue record only. View this copyrighted page at the library link.
+This record identifies the source. It contains no page image or transcription.
+
+National Library of Norway (Nasjonalbiblioteket)
+Catalogue title   Hamar Stiftstidende (1929-1971) Hamar Stiftstidende (1929-1959)
+Publication date  1958-12-16
+Edition           112-291-1
+Digital extent    10 pages in the catalogue record
+Library URN       URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1
+Library access    EVERYWHERE
+Library rights    copyrighted
+
+Research reference to the marriage notice for Karl Christensen and Bodil Nytrøen.
+
+Original citation
+https://www.nb.no/items/URN:NBN:no-nb_digavis_hamarstiftstidendenittentjueni_null_null_19581216_112_291_1-1_003_null
+
+Catalogue record
+https://api.nb.no/catalog/v1/items/f63d22e7f20fad86b98c2aab328e646c
+
+REF-478 · Catalogue information retrieved 2026-12-25

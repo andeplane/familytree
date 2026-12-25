@@ -1,0 +1,52 @@
+Ytre Rendal: gard og ætt · 1970
+===============================
+
+Kun katalogopplysninger. Tilgang til boken er begrenset til Norge.
+Denne oppføringen identifiserer kilden. Verken skanning eller avskrift er tilgjengelig her.
+
+Nasjonalbiblioteket
+Katalogtittel   Ytre Rendal : gard og ætt
+Utgitt  1970
+Medvirkende           av Odd Nytrøen
+Utgiver         Østerdalen sparebank, Avd.Lomnessjøen
+Omfang    761 sider i katalogen
+URN       URN:NBN:no-nb_digibok_2018040448112
+Tilgang    NORWAY
+Rettigheter    bokhylla
+
+
+Kildehenvisning
+https://www.nb.no/items/96f5118b785116758a6a754b8652c02a
+
+Katalogoppføring
+https://api.nb.no/catalog/v1/items/96f5118b785116758a6a754b8652c02a
+
+REF-455 · Katalogopplysninger hentet 2026-12-25
+
+
+English
+-------
+Ytre Rendal: gard og ætt · 1970
+===============================
+
+Catalogue record only. Book access is limited to Norway.
+This record identifies the source. It contains no page image or transcription.
+
+National Library of Norway (Nasjonalbiblioteket)
+Catalogue title   Ytre Rendal : gard og ætt
+Publication date  1970
+Credits           av Odd Nytrøen
+Publisher         Østerdalen sparebank, Avd.Lomnessjøen
+Digital extent    761 pages in the catalogue record
+Library URN       URN:NBN:no-nb_digibok_2018040448112
+Library access    NORWAY
+Library rights    bokhylla
+
+
+Original citation
+https://www.nb.no/items/96f5118b785116758a6a754b8652c02a
+
+Catalogue record
+https://api.nb.no/catalog/v1/items/96f5118b785116758a6a754b8652c02a
+
+REF-455 · Catalogue information retrieved 2026-12-25
