@@ -79,9 +79,48 @@ for(const direct of [true,false]){
   assert.equal(narrow.parents[1].x-narrow.parents[0].x,W+GAP);
   assert.equal(narrow.x,(narrow.parents[0].x+narrow.parents[1].x)/2);
 }
-// The same ID may have more than one position. Exercise every card as the root.
-for(const {id,g} of arrange(people,false).nodes){
-  const {focus,nodes}=arrange(people,false,{id,generation:g});
+// Derive the expected paths from the records, independently of layout links.
+function checkAncestors({ focus, nodes, links, ancestors: highlighted, ancestorCount }, direct) {
+  const key = (id, g) => `${id}@${g}`;
+  const cards = new Set(), ancestors = new Set(), edges = new Map();
+  function visit(id, g) {
+    const parents = people[id].pa;
+    if (parents.length) edges.set(key(id, g), { ids: [id, ...parents], depth: g - focus.g });
+    for (const parent of parents) {
+      const card = key(parent, g + 1);
+      if (cards.has(card)) continue;
+      cards.add(card);
+      ancestors.add(parent);
+      visit(parent, g + 1);
+    }
+  }
+  visit(focus.id, focus.g);
+  const root = key(focus.id, focus.g);
+  const marked = nodes.filter(n => n.ancestor);
+  assert.deepEqual(new Set(marked.map(n => key(n.id, n.g))), cards, `Ancestor cards for ${root}`);
+  if (direct) {
+    assert.deepEqual(new Set(nodes.map(n => key(n.id, n.g))), new Set([root, ...cards]),
+      `Unrelated cards in ancestor view for ${root}`);
+  }
+  for (const e of links) {
+    if (e.depth == null) continue;
+    assert.ok(e.child && !e.partners, `Highlighted partner edge for ${root}`);
+    const child = key(e.child.id, e.child.g);
+    assert.deepEqual({ ids: e.ids, depth: e.depth }, edges.get(child), `Edge from ${child} for ${root}`);
+    edges.delete(child);
+  }
+  assert.equal(edges.size, 0, `Missing ancestor edges for ${root}`);
+  assert.deepEqual(highlighted, ancestors, `Ancestor filter for ${root}`);
+  assert.equal(ancestorCount, ancestors.size, `Distinct ancestors for ${root}`);
+}
+
+// Every person can root an ancestor view, even a cousin. Full mode preserves depth.
+const selections = ids.map(id => ({id, g:0, direct:true}));
+for (const {id, g} of arrange(people, false).nodes) selections.push({id, g, direct:false});
+for (const {id, g, direct} of selections) {
+  const graph = arrange(people, direct, {id, generation:g});
+  checkAncestors(graph, direct);
+  const {focus,nodes} = graph;
   assert.equal(focus.id,id);
   assert.equal(focus.g,g);
   assert.ok(nodes.every(n=>Number.isFinite(n.x)&&Number.isFinite(n.y)));

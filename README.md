@@ -8,9 +8,9 @@ The tree follows Anders Hafreager’s four grandparents and their families acros
 
 Scroll in either direction or drag the tree. Select a name to see the person’s story, relatives and evidence. On a phone, tap the arrow above the profile to give it more space. Use **Search** or press `/` to look for a person, farm or place. Copy the page address to share the selected profile.
 
-Select a person to put their parents together above them. Follow the dark green line to the dot between the two parents. On a computer, hover over any card to trace that person’s parents without moving the tree.
+Select a person to highlight their direct ancestors in green across all recorded generations. A darker green marks the parents. The count includes each ancestor once, even if multiple paths lead to them. On a computer, hover over any card to trace that person’s parents without moving the tree.
 
-**Everyone** shows all 718 people. **Ancestors** follows the direct lines from Anders. Some ancestors appear in multiple generations and share one profile. The route in each profile shows one connection to Anders.
+**Everyone** shows all 718 people. **Ancestors** isolates the selected person and their direct ancestors. Use **Selected person’s ancestors** in search to find a name within this group. Some ancestors appear in multiple generations and share one profile. The route in each profile shows one connection to Anders.
 
 ## Check the research
 

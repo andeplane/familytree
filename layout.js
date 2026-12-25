@@ -8,8 +8,9 @@ const partners = p => p.fam.map(f => f[0]).filter(Boolean);
 const children = p => p.fam.flatMap(f => f[1]);
 
 export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
-  const depth = new Map([[1,0]]);
-  const queue = [1];
+  const root=directOnly ? id : 1;
+  const depth = new Map([[root,0]]);
+  const queue = [root];
   // Breadth first assignment keeps the closest occurrence on the shortest route.
   for (const id of queue) {
     const p = people[id];
@@ -43,7 +44,7 @@ export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
   }
   // Give the two sides contiguous space. Keep couples side by side, with
   // additional partners extending outwards from the direct line.
-  layers[0].get(1).key = 0;
+  layers[0].get(root).key = 0;
   for (const row of layers) {
     for (const v of row.values()) {
       if (v.key === undefined) continue;
@@ -169,6 +170,13 @@ export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
     }
   }
   const nodes=layers.flatMap(row=>[...row.values()]);
+  // Mark only occurrences on a path up from this card. Count the same
+  // person once even if two different generations lead to them.
+  const ancestors=new Set();
+  for(const node of nodes){
+    node.ancestor=node!==focus && node.branch!==undefined;
+    if(node.ancestor)ancestors.add(node.id);
+  }
   const bound=2400;
   const links=[];
   const connected=new Set();
@@ -222,5 +230,5 @@ export function arrange(people, directOnly, {id=1, generation, wide=true}={}) {
       }
     }
   }
-  return {focus,nodes,links,primary,width:max-min+2*bound,height:(layers.length-1)*STEP+2*bound};
+  return {focus,nodes,links,primary,ancestors,ancestorCount:ancestors.size,width:max-min+2*bound,height:(layers.length-1)*STEP+2*bound};
 }

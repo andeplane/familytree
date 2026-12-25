@@ -14,15 +14,16 @@ const flag=p=>p.t==='Probable link'?'Probable':p.t==='Single-source lead'?'One s
 
 function card(n,i){
   const p=data[n.id], marker=flag(p);
-  const style=p.n.length>36?' xlong':p.n.length>24?' long':'';
+  const style=(p.n.length>36?' xlong':p.n.length>24?' long':'')+(n.ancestor?' ancestor':'');
   const level=n.g-focusCard.g;
-  const child=n.branch!==undefined && level>0 && level<=2 && n.children.find(c=>c.branch!==undefined);
+  const child=n.ancestor && level<=2 && n.children.find(c=>c.branch!==undefined);
   const label=child ? (p.asParent||'Parent')+' of '+givenName(data[child.id]) : shortRole(p);
   const role=n===focusCard?' selected':child?level===1?' parent':' grandparent':
     n.parents.includes(focusCard)?' offspring':'';
   const dates=p.y?'<span>'+escapeHTML(p.y)+'</span>':'';
   const evidence=marker?'<span class="flag">'+marker+'</span>':'';
-  return '<button class="person'+style+role+(p.route[1]===3?' maternal':'')+'" data-go="'+n.id+'" data-idx="'+i+'" data-row="'+n.g+'" aria-pressed="'+(n===focusCard)+'" style="width:'+W+'px;height:'+H+'px;left:'+px(n.x-W/2)+';top:'+px(n.y-H/2)+'">'+
+  const context=n.ancestor?' aria-description="Direct ancestor of '+escapeHTML(data[active].n)+', '+level+' generation'+(level===1?'':'s')+' back"':'';
+  return '<button'+context+' class="person'+style+role+(p.route[1]===3?' maternal':'')+'" data-go="'+n.id+'" data-idx="'+i+'" data-row="'+n.g+'" aria-pressed="'+(n===focusCard)+'" style="width:'+W+'px;height:'+H+'px;left:'+px(n.x-W/2)+';top:'+px(n.y-H/2)+'">'+
     '<span class="kind'+(label.length>24?' wide':'')+'">'+escapeHTML(label)+'</span><strong>'+escapeHTML(p.n)+'</strong>'+
     (dates||evidence?'<small>'+dates+evidence+'</small>':'')+'</button>';
 }
@@ -54,6 +55,7 @@ function draw(generation){
   graph.nodes.forEach((n,i)=>n.el=cards[i]);
   $('all').setAttribute('aria-pressed',!directOnly);
   $('anc').setAttribute('aria-pressed',directOnly);
+  $('anc').title='Show only '+data[active].n+' and their ancestors';
   resizeMap();
 }
 // Hover or keyboard focus previews the parent pair without rearranging the map.
@@ -88,7 +90,7 @@ function centre(node=focusCard){
   const above=node.parents.length ? (node.parents.some(p=>p.parents.length)?2:1) : 0;
   const parentsTop=above ? 10+(STEP+H/2)*k : 0;
   const goal=Math.min(h*.7,24+(above*STEP+H/2)*k);
-  const target=node.g===0 ? bottom : Math.max(h*.53,goal);
+  const target=directOnly&&!node.parents.length ? h/2 : node.g===0 ? bottom : Math.max(h*.53,goal);
   const vertical=Math.min(h-H*k/2-8,Math.max(parentsTop,target));
   map.scrollLeft=node.x*k-map.clientWidth/2;
   map.scrollTop=node.y*k-vertical;
@@ -124,7 +126,13 @@ function profile(){
   const tag=active===1?'Family tree · '+ids.length+' people':[relation,qualifier].filter(Boolean).join(' · ');
   let html='<div class="tag">'+escapeHTML(tag)+'</div>'+
     '<h1>'+escapeHTML(p.n)+'</h1>';
+
   if(p.d)html+='<div class="dates">'+escapeHTML(p.d)+'</div>';
+  const count=graph.ancestorCount;
+  const summary=count ? count+' ancestor'+(count===1?'':'s')+' highlighted' : 'No parents recorded';
+  $('lineage').textContent=summary;
+  $('lineage').classList.toggle('empty',!count);
+  html+='<div role="status" class="lineage'+(count?'':' empty')+'">'+summary+'</div>';
   if(p.t)html+='<span class="badge">'+escapeHTML(p.t==='Single-source lead'?'One source · unverified':p.t)+'</span>';
   if(p.r.includes('removed')){
     const count=p.r.includes('once')?1:p.r.includes('twice')?2:parseInt(p.r.match(/(\d+) times/)[1],10);
@@ -154,7 +162,7 @@ function profile(){
   if(p.src.length){
     html+='<div class="source-links">'+p.src.map(([text,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+escapeHTML(url)+'">'+escapeHTML(text)+'</a>').join('')+'</div>';
   }else html+='<p>Family account supplied by Anders Hafreager.</p>';
-  html+='<footer>Highlighted parent labels name the child. Other relationships are relative to Anders. Dashed lines indicate tentative connections. Repeated ancestors share a profile. Dates marked c. are approximate. Bapt. and bur. mark baptism and burial. Some newspaper pages require library access.<br><a href="https://github.com/andeplane/familytree/blob/main/SOURCES.md">Guide to the sources</a></footer>';
+  html+='<footer>Green cards follow the selected person’s direct ancestors. Highlighted parent labels name the child. Other relationships are relative to Anders. Dashed lines indicate tentative connections. Repeated ancestors share a profile. Dates marked c. are approximate. Bapt. and bur. mark baptism and burial. Some newspaper pages require library access.<br><a href="https://github.com/andeplane/familytree/blob/main/SOURCES.md">Guide to the sources</a></footer>';
   $('details').innerHTML=html;
   $('details').scrollTop=0;
   document.title=p.n+' · Hafreager family tree';
@@ -169,7 +177,6 @@ function go(id, generation){
   if(!data[id])id=1;
   for(const dialog of document.querySelectorAll('dialog[open]'))dialog.close();
   expand(false);
-  if(directOnly&&!data[id].a)directOnly=false;
   active=id;
   if(graph)$('hint').style.opacity=0;
   draw(generation);profile();centre();
@@ -181,10 +188,10 @@ function visit(id,generation){
 function changeMode(direct){
   if(directOnly===direct)return;
   directOnly=direct;
-  visit(direct&&!data[active].a?1:active);
+  go(active);
 }
 const filters={
-  all:()=>true,direct:p=>p.a&&p.route.length>1,
+  all:()=>true,direct:(_,id)=>graph.ancestors.has(id),
   father:p=>p.route[1]===2,mother:p=>p.route[1]===3,
   first:p=>p.r.split(' · ')[0]==='1st cousin',second:p=>p.r==='2nd cousin',
   cousins:p=>p.r.includes('cousin'),early:p=>p.b&&+p.b<1700,
@@ -192,7 +199,7 @@ const filters={
 };
 function search(){
   const q=flat($('search').value.trim()), words=q.split(/\s+/), category=$('filter').value;
-  const results=ids.filter(i=>filters[category](data[i])&&words.every(w=>index[i].includes(w)));
+  const results=ids.filter(i=>filters[category](data[i],i)&&words.every(w=>index[i].includes(w)));
   const weight=i=>category==='early'?+data[i].b:q?flat(data[i].n)===q?0:flat(data[i].n).startsWith(q)?1:flat(data[i].n).includes(q)?2:3:data[i].route.length;
   results.sort((a,b)=>weight(a)-weight(b)||data[a].n.localeCompare(data[b].n,'nb'));
   $('count').textContent=results.length+' '+(results.length===1?'person':'people');

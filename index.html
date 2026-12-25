@@ -24,6 +24,7 @@
     <section id="map" aria-label="Scrollable family tree">
       <div class="controls">
         <div class="mode"><button id="all" aria-pressed="true">Everyone</button><button id="anc" aria-pressed="false">Ancestors</button></div>
+        <span id="lineage" role="status" class="lineage"></span>
         <button id="locate" title="Centre on the selected person" aria-label="Centre on the selected person">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="7.8"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg>
         </button>
@@ -44,7 +45,7 @@
     <div class="form">
       <input id="search" type="search" placeholder="Name, farm, place or keyword" aria-label="Name, farm, place or keyword" autocomplete="off" autofocus>
       <select id="filter" aria-label="Filter relatives">
-        <option value="all">All people</option><option value="direct">Direct ancestors</option>
+        <option value="all">All people</option><option value="direct">Selected person’s ancestors</option>
         <option value="father">Jan Jakob’s side</option><option value="mother">Anne’s side</option>
         <option value="first">First cousins</option><option value="second">Second cousins</option>
         <option value="cousins">All cousin generations</option><option value="early">Before 1700</option>
