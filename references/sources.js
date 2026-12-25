@@ -37,19 +37,27 @@ function article(r){
 }
 function list(){
   const q=flat(get('q').value.trim()).split(/\s+/);
-  const filtered=items.filter(r=>(!get('collection').value||r.collection===get('collection').value)&&
-    (!get('kind').value||r.kind===get('kind').value)&&q.every(word=>r.keywords.includes(word)));
-  get('count').textContent=filtered.length+t(' av ',' of ')+total+t(' kilder',' sources');
-  get('list').innerHTML=filtered.map(article).join('')||'<p>'+t('Ingen treff. Prøv færre søkeord.','No results. Try fewer words.')+'</p>';
+  const collection=get('collection').value, kind=get('kind').value;
+  let count=0;
+  for(const r of items){
+    const match=(!collection||r.collection===collection)&&(!kind||r.kind===kind)&&q.every(word=>r.keywords.includes(word));
+    const row=get(r.key);
+    if(row.hidden === match) row.hidden = !match;
+    if(match) count++;
+  }
+  get('count').textContent=count+t(' av ',' of ')+total+t(' kilder',' sources');
+  get('empty').hidden=count>0;
 }
 function setup(){
   get('intro').textContent=t('Her finner du '+(total-limited)+' kildelenker med lagret innhold. Noen kopier viser bare de aktuelle sidene. For '+limited+' lenker tillater tilgang eller rettigheter bare katalogopplysninger. Originalene vises på kildespråket.',
     'Saved material is available for '+(total-limited)+' links. Some copies include only the cited pages. Access or reuse restrictions limit '+limited+' links to catalogue records. Originals retain their own language.');
   filters('collection',t('Alle samlinger','All collections'),archive);
   filters('kind',t('Alle typer','All types'),kinds);
+  // Keep rows and open profile lists intact while typing on a phone.
+  get('list').innerHTML=items.map(article).join('');
   list();
 }
-get('controls').onsubmit=e=>e.preventDefault();
+get('controls').onsubmit=e=>{e.preventDefault();get('q').blur()};
 get('controls').oninput=list;
 get('controls').onreset=()=>setTimeout(list,0);
 window.addEventListener('family-language',()=>{

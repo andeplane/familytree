@@ -3,13 +3,13 @@
 <html lang="nb">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title data-en="Family records · Hafreager and Nytrøen">Originalkilder · Hafreager og Nytrøen</title>
 <meta content="Utforsk 58 norske kirkebok- og folketellingsbilder og et fotografi av Hafreaker, med forklaringer og lenker til originalkildene." data-en-content="Browse 58 annotated Norwegian parish and census records and a photograph of Hafreaker, with links to the original sources." name="description"/>
 <style>
 :root{color-scheme:light;--ink:#172f37;--sea:#075953;--clay:#884227;--edge:#c7d1c9;--paper:#faf8f2}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.55 system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+body{margin:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);color:var(--ink);background:var(--paper);font:1rem/1.55 system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
 [hidden]{display:none!important}
 a{color:var(--sea);text-underline-offset:.22em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
@@ -23,7 +23,7 @@ p{margin:.65rem 0}
 header p{max-width:48rem}
 small,b{font:650 .82rem/1.45 system-ui,sans-serif;letter-spacing:.07em;color:var(--clay);text-transform:uppercase}
 nav{display:flex;flex-wrap:wrap;column-gap:1.1rem;align-items:center}
-nav a,summary,.up{display:inline-flex;min-height:44px;align-items:center}
+nav a,summary,.up{display:inline-flex;min-width:44px;min-height:44px;align-items:center}
 .top{justify-content:space-between;border-bottom:1px solid var(--edge);padding:.48rem 0;margin-bottom:clamp(1.4rem,3.7vw,2.4rem);font-weight:600}
 .top a,.up{text-decoration:none}
 .top a:hover,.up:hover{text-decoration:underline}
@@ -56,12 +56,23 @@ strong{font-weight:600;font-size:.96rem;line-height:1.4}
 article nav a:first-child{font-weight:650}
 footer{padding-block:2rem;margin-bottom:env(safe-area-inset-bottom);color:#445d61}
 footer nav{margin-top:.6rem}
+@media(max-height:30rem) and (orientation:landscape){
+ .top{margin-bottom:.75rem}
+ .preview img{max-height:75vh}
+}
 @media(max-width:44rem){
  article{grid-template-columns:minmax(0,1fr);gap:1rem;padding:1.45rem 0 1rem}
  section+section{margin-top:2rem}
- .top{font-size:.96rem;column-gap:.6rem}
+ .top{font-size:.96rem;column-gap:.6rem;margin-bottom:1rem}
  .preview img{max-height:clamp(11rem,60vw,17rem)}
- .controls{gap:.4rem}
+ .controls{gap:.4rem;margin-top:1rem}
+ article nav{gap:.35rem 1rem}
+ article nav a:first-child{background:var(--sea);color:white;border-radius:.5rem;padding:.5rem .8rem;text-decoration:none}
+ .sectionhead h2{font-size:clamp(1.25rem,5.8vw,1.6rem)}
+}
+@media(min-width:32rem) and (max-width:44rem) and (orientation:landscape){
+ article{grid-template-columns:minmax(0,35%) minmax(0,1fr);align-items:start}
+ .preview img{max-height:75vh}
 }
 @media print{body{background:white}header .top,.controls,details,.up,footer nav{display:none}h2,.sectionhead{break-after:avoid}article{grid-template-columns:32% 1fr}}
 </style></head>
@@ -71,7 +82,7 @@ footer nav{margin-top:.6rem}
 <small data-en="Hafreager &amp; Nytrøen   /   Norway">Hafreager &amp; Nytrøen   /   Norge</small>
 <h1 data-en="Original family records">Originalkilder til slektshistorien</h1>
 <p data-en="Open any image for the complete page. Use the page numbers, entry numbers and notes to find the relevant handwriting. Parish registers and the parallel books kept by church clerks can differ in spelling. The online indexes are transcriptions and sometimes misread the handwriting.">Åpne et bilde for å se hele siden. Bruk sidetall, løpenumre og merknader for å finne fram i håndskriften. Presten og klokkeren førte hver sin kirkebok og kunne skrive navn ulikt. De søkbare avskriftene kan også inneholde feillesninger.</p>
-<div class="controls" hidden=""><label for="q"><span data-en="Search the records">Søk i kildene</span><input autocomplete="off" data-en-placeholder="Name, place or year" id="q" placeholder="Navn, sted eller år" type="search"/></label><output aria-live="polite" for="q">59 bilder</output></div>
+<div class="controls" hidden=""><label for="q"><span data-en="Search the records">Søk i kildene</span><input autocomplete="off" enterkeyhint="search" autocapitalize="off" spellcheck="false" data-en-placeholder="Name, place or year" id="q" placeholder="Navn, sted eller år" type="search"/></label><output aria-live="polite" for="q">59 bilder</output></div>
 <details><summary data-en="Browse by family or place">Bla etter familie eller sted</summary><nav aria-label="Kildegrupper" data-en-aria-label="Record groups"><a data-en="Paternal grandparents" href="#group0">Farfar og farmor</a><a data-en="Nils’s parents" href="#group1">Foreldrene til Nils</a><a data-en="Sigrid’s parents" href="#group2">Sigrids foreldre</a><a data-en="Lars’s parents" href="#group3">Foreldrene til Lars</a><a data-en="Bodil’s parents" href="#group4">Bodils foreldre</a><a data-en="The families in Tynset, Stor-Elvdal and Rendalen" href="#group5">Familiene i Tynset, Stor-Elvdal og Rendalen</a><a data-en="Karl Laurits Arvid’s likely family in Værøy" href="#group6">Den sannsynlige familien til Karl Laurits Arvid på Værøy</a><a data-en="Lars’s brothers" href="#group7">Brødrene til Lars</a><a data-en="Nils Jakob’s sister and cousins" href="#group8">Søsteren og søskenbarna til Nils Jakob</a><a data-en="Skjerke and Søtholt" href="#group9">Skjerke og Søtholt</a><a data-en="Early Bamble records" href="#group10">Tidlige kilder fra Bamble</a><a data-en="Bamle, Trosby, Stokke and Rogn" href="#group11">Bamle, Trosby, Stokke og Rogn</a><a data-en="The family farm at Hafreaker" href="#group12">Slektsgården på Hafreaker</a></nav></details>
 </header>
 <main>
@@ -451,6 +462,9 @@ footer nav{margin-top:.6rem}
    catch { if (requested) location.replace(url); }
  });
  field.addEventListener('input', filter);
+ field.addEventListener('keydown', event => {
+   if (event.key === 'Enter' && !event.isComposing) field.blur();
+ });
  document.querySelector('details nav').addEventListener('click', e => {
    if (e.target.closest('a')) {
      field.value = '';

@@ -2,6 +2,8 @@ import {arrange, W, H, STEP, GAP, GROUP_GAP} from './layout.js';
 
 import {traceLineage,indexFamilies} from './selection.js';
 import {animate} from './motion.js';
+import {enablePinch} from './pinch.js';
+import {enableDrawer, fitDialogs} from './mobile.js';
 import {overview} from './overview.js';
 import {norwegian, removed} from './relations.js';
 
@@ -21,8 +23,16 @@ const narrow=matchMedia('(max-width:700px) and (orientation:portrait), (max-widt
 const escapeHTML=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const flat=s=>s.toLowerCase().replaceAll('ø','o').replaceAll('æ','ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const px=n=>n+'px';
-const sizes=[.28,.4,.52,.62,.72,.76,.9,1,1.15,1.32,1.5];
-let data,ids,index,graph,active,zoom,directOnly=false,focusCard,preview;
+const sizes=[.28,.4,.52,.62,.76,.9,1,1.15,1.32,1.6];
+let automaticZoom=true;
+function fitZoom(){
+  // Fit both parents in the usable width, even after rotating a short phone.
+  const w=map.clientWidth, h=map.clientHeight;
+  const widthFit=w<600?Math.min(1,(w-24)/(2*W+GAP)):w<940 ? .9 : 1;
+  const heightFit=h<370 ? (h-22)/(STEP+H) : 1;
+  return Math.max(.48, Math.min(widthFit,heightFit));
+}
+let data,ids,index,normalizedNames,graph,active,zoom,directOnly=false,focusCard,preview;
 const shortRole=p=>nb()?norwegian(p.r,p.id).replace(' fra hverandre',''):p.r.split(' · ')[0].replace(/^(Great-)(great-)+/g,part=>part.split('-').length-1+'× great-');
 const givenName=p=>p.n==='Jan Jakob Hafreager'?'Jan Jakob':p.n.split(' ')[0];
 const flag=p=>p.t==='Probable link'?t('Sannsynlig','Probable'):p.t==='Single-source lead'?t('Én kilde','One source'):'';
@@ -30,6 +40,17 @@ const flag=p=>p.t==='Probable link'?t('Sannsynlig','Probable'):p.t==='Single-sou
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
 let lineage,families,stopAnimation,previewFamily,pinnedFamily,sources={};
 let hoverTimer,hoveredEdge;
+// WebKit may synthesize a mouse move under a finger when the profile closes.
+// Do not let that event open a different family over the selected person.
+const canHover=matchMedia('(any-hover:hover)');
+let lastTouch=-Infinity;
+document.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='touch')lastTouch=performance.now();
+},{capture:true,passive:true});
+function hoverEnabled(e){
+  return canHover.matches && e.pointerType==='mouse' && !e.buttons &&
+    performance.now()-lastTouch>800 && !stopAnimation && !pinnedFamily && !$('map').inert;
+}
 
 function card(n,i){
   const p=data[n.id], marker=flag(p);
@@ -119,14 +140,14 @@ function draw(generation,anchor=null){
 }
 
 function anchorFor(node){
-  const k=sizes[zoom], width=map.clientWidth;
+  const k=zoom, width=map.clientWidth;
   const wide=width>=3*W+GAP+GROUP_GAP+36;
   const span=node.parents.length===2?(2*W+GAP+(wide?W+GROUP_GAP:0)):W;
   const padding=Math.min(width/2,span*k/2+9);
   const screen=node.x*k-map.scrollLeft;
   const target=Math.max(padding,Math.min(width-padding,screen));
   const spaceAbove=node.y*k-map.scrollTop;
-  return {byCard:new Map(graph.nodes.map(n=>[n.id+'@'+n.g,n])),
+  return {viewHeight:map.clientHeight,viewWidth:width,byCard:new Map(graph.nodes.map(n=>[n.id+'@'+n.g,n])),
     nudge:Math.round((target-screen)/k),scale:k,scrollX:map.scrollLeft,scrollY:map.scrollTop,
     lift:Math.max(0,Math.min(38,Math.floor((spaceAbove-10)/k-STEP-H/2)))};
 }
@@ -139,6 +160,11 @@ function resetPreview(){
   pinnedFamily=null;
   if($('highlight'))$('highlight').replaceChildren();
   $('family-panel').hidden=true;
+  $('details').inert=false;
+  if(sheet.classList.contains('family')){
+    sheet.classList.remove('family');
+    expand(sheet.classList.contains('big'));
+  }
   $('family-list').replaceChildren();
 }
 function highlight(nodes,edges){
@@ -155,7 +181,7 @@ function traceParents(node){
 function showFamily(f,pin=false){
   if(!f||pinnedFamily&&!pin)return;
   if(f===pinnedFamily&&pin){resetPreview();return;}
-  if(f===previewFamily){if(pin){pinnedFamily=f;clearTimeout(hoverTimer);$('family-list').scrollTop=0;$('family-panel').hidden=false;}return;}
+  if(f===previewFamily&&!pin)return;
   resetPreview();
   previewFamily=f;
   if(pin)pinnedFamily=f;
@@ -165,6 +191,12 @@ function showFamily(f,pin=false){
     relatives(kids.length+t(' barn',kids.length===1?' child':' children'),kids);
   const openPanel=()=>{
     $('family-panel').hidden=false;
+    $('family-title').textContent=kids.length?t('Familie · ','Family · ')+kids.length+t(' barn',kids.length===1?' child':' children'):t('Partnere','Partners');
+    $('details').inert=true;
+    if(pin){
+      sheet.classList.add('family');
+      expand(sheet.classList.contains('big'));
+    }
     $('family-list').scrollTop=0;
   };
   if(pin)openPanel();
@@ -176,12 +208,12 @@ function leaveLine(){
   if(previewFamily)resetPreview();
 }
 canvas.addEventListener('pointerover',e=>{
-  if(e.pointerType!=='mouse'||e.buttons||stopAnimation||pinnedFamily)return;
+  if(!hoverEnabled(e))return;
   const card=e.target.closest('.person');
   if(card&&!card.contains(e.relatedTarget))traceParents(graph.visible[card.dataset.idx]);
 });
 canvas.addEventListener('pointermove',e=>{
-  if(e.pointerType!=='mouse'||e.buttons||stopAnimation||pinnedFamily)return;
+  if(!hoverEnabled(e))return;
   const edge=e.target.closest('[data-family]');
   if(edge&&edge!==hoveredEdge){
     showFamily(families[+edge.dataset.family]);
@@ -199,16 +231,19 @@ canvas.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))trac
 canvas.addEventListener('focusout',()=>{if(!pinnedFamily)resetPreview();});
 
 function resizeMap(){
-  const k=sizes[zoom];
+  const k=zoom;
   $('plane').style.width=px(graph.width*k);
   $('plane').style.height=px(graph.height*k);
   canvas.style.transform='scale('+k+')';
-  $('out').disabled=zoom===0; $('in').disabled=zoom===sizes.length-1;
+  $('out').disabled=zoom<=sizes[0]; $('in').disabled=zoom>=sizes.at(-1);
+  canvas.classList.toggle('overview-scale',zoom<.52);
+  canvas.classList.toggle('phone-scale',zoom<.88);
 }
 function centre(node=focusCard){
   if(!node)return;
-  const k=sizes[zoom], h=map.clientHeight;
-  const bottom=h-0.5*H*k-Math.min(54,h*.12);
+  const k=zoom, h=map.clientHeight;
+  const margin=narrow.matches ? Math.min(64,Math.max(16,(h-(STEP*2+H)*k)/2)) : Math.min(54,h*.12);
+  const bottom=h-0.5*H*k-margin;
   // Keep parents and, where space allows, both grandparent pairs in view.
   const above=node.parents.length ? (node.parents.some(p=>p.parents.length)?2:1) : 0;
   const parentsTop=above ? 10+(STEP+H/2)*k : 0;
@@ -218,19 +253,25 @@ function centre(node=focusCard){
   map.scrollLeft=node.x*k-map.clientWidth/2;
   map.scrollTop=node.y*k-vertical;
 }
-function scale(direction){
+function zoomAt(value,x,y,lastX=x,lastY=y){
+  if(!graph)return;
   stopAnimation?.(true);
-  const original=sizes[zoom];
-  // Anchor zoom on the selected person when visible, otherwise on the visible centre.
-  const dx=focusCard.x*original-map.scrollLeft,dy=focusCard.y*original-map.scrollTop;
-  const visible=active&&dx>0&&dx<map.clientWidth&&dy>0&&dy<map.clientHeight;
-  const left=visible?dx:map.clientWidth/2,top=visible?dy:map.clientHeight/2;
-  const x=(map.scrollLeft+left)/original;
-  const y=(map.scrollTop+top)/original;
-  zoom=Math.max(0,Math.min(sizes.length-1,zoom+direction));
+  const r=map.getBoundingClientRect();
+  const cx=(map.scrollLeft+lastX-r.left)/zoom, cy=(map.scrollTop+lastY-r.top)/zoom;
+  zoom=value;
+  automaticZoom=false;
   resizeMap();
-  map.scrollLeft=x*sizes[zoom]-left;
-  map.scrollTop=y*sizes[zoom]-top;
+  map.scrollLeft=cx*zoom-(x-r.left);
+  map.scrollTop=cy*zoom-(y-r.top);
+}
+enablePinch(map,{getScale:()=>zoom,zoomAt,min:sizes[0],max:sizes.at(-1)});
+function scale(direction){
+  if(!graph)return;
+  const r=map.getBoundingClientRect();
+  const dx=focusCard.x*zoom-map.scrollLeft,dy=focusCard.y*zoom-map.scrollTop;
+  const visible=active&&dx>0&&dx<r.width&&dy>0&&dy<r.height;
+  const next=direction>0?sizes.find(k=>k>zoom+.01):sizes.findLast(k=>k<zoom-.01);
+  zoomAt(next??(direction>0?sizes.at(-1):sizes[0]),r.left+(visible?dx:r.width/2),r.top+(visible?dy:r.height/2));
 }
 function row(id,parent=false){
   const p=data[id];
@@ -261,7 +302,8 @@ function storyLink(id){
   const url=(anne?'anne-nytroen':'jan-jakob-lars-anders')+t('.nb.pdf','.pdf')+(fenPage?'#page='+fenPage:'');
   const label=fenPage?t('Hvem bodde på Fen i 1920?','Who lived at Fen in 1920?'):
     anne?t('Annes familiehistorie','Anne’s family history'):t('Jan Jakob og Lasses familiehistorie','Jan Jakob and Lasse’s family history');
-  return '<a class="book-link" href="'+url+'" target="_blank" rel="noopener"><span>'+label+'</span><small>PDF ›</small></a>';
+  const short=fenPage?'Fen 1920':t('Les bok','Read book');
+  return '<a class="book-link" href="'+url+'" aria-label="'+label+' (PDF)" target="_blank" rel="noopener"><span>'+label+'</span><small>PDF ›</small><b>'+short+'</b></a>';
 }
 function profile(){
   $('clear').hidden=false;
@@ -269,11 +311,12 @@ function profile(){
   const [role,qualifier]=translate(p.r,active).split(' · ');
   const relation=nb()?role:role.includes(' of ')||role.includes('’s ')||role.startsWith('By ') ? role : role+' of Anders';
   const tag=active===1?t('Slektstre · ','Family tree · ')+peopleCount(ids.length):[relation,qualifier].filter(Boolean).join(' · ');
-  let html='<div class="tag">'+escapeHTML(tag)+'</div>'+
+  let html='<div class="identity"><div class="tag">'+escapeHTML(tag)+'</div>'+
     '<h1>'+escapeHTML(p.n)+'</h1>';
 
   if(p.d)html+='<div class="dates">'+escapeHTML(p.d)+'</div>';
-  html+=storyLink(active);
+  const book=storyLink(active);
+  html+='</div><div class="shortcuts">'+book;
   const count=lineage.ids.size;
   const summary=count ? count+t(count===1?' ane markert':' aner markert',count===1?' ancestor highlighted':' ancestors highlighted') : t('Ingen foreldre registrert','No parents recorded');
   $('lineage').textContent=summary;
@@ -281,6 +324,9 @@ function profile(){
   html+='<div role="status" class="lineage'+(count?'':' empty')+'">'+summary+'</div>';
   const siblings=p.sib.length+p.half.length;
   if(siblings)html+='<button class="action" id="show-siblings">'+siblings+t(' søsken',siblings===1?' sibling':' siblings')+' <span aria-hidden="true">→</span></button>';
+  if(count)html+='<button id="quick-generations">'+count+t(count===1?' ane':' aner',count===1?' ancestor':' ancestors')+'</button>';
+  if(!count&&!siblings&&!book)html+='<button id="quick-read">'+t('Les om personen','Read profile')+' &rsaquo;</button>';
+  html+='</div><div class="profile-body">';
   if(p.t)html+='<span class="badge">'+escapeHTML(translate(p.t==='Single-source lead'&&!nb()?'One source · unverified':p.t))+'</span>';
   if(removed(p.r)){
     const gap=generations(removed(p.r));
@@ -312,17 +358,41 @@ function profile(){
     html+='<div class="source-links">'+sourceLinks(p)+'</div>';
   }else html+='<p>'+t('Familieopplysninger fra Anders Hafreager.','Family account supplied by Anders Hafreager.')+'</p>';
   html+='<footer>'+t('Grønne kort viser alle kjente aner til personen du har valgt. Velg en linje for å se hele familien. Foreldrekortene viser hvem som er barnet. Andre slektskap er oppgitt i forhold til Anders. Stiplede linjer viser usikre forbindelser. Aner som går igjen, har én felles profil. «Ca.» betyr omtrent. «Døpt» og «gravl.» viser til dåp og gravlegging. Enkelte avissider krever bibliotektilgang.','Green cards mark the selected person’s direct ancestors. Select a line to see the family it connects. Highlighted parent labels name the child. Other relationships are relative to Anders. Dashed lines indicate tentative connections. Repeated ancestors share a profile. Dates marked c. are approximate. Bapt. and bur. mark baptism and burial. Some newspaper pages require library access.')+'<br><a href="https://github.com/andeplane/familytree/blob/main/'+t('SOURCES.nb.md','SOURCES.md')+'">'+t('Kildeveiledning','Guide to the sources')+'</a></footer>';
-  $('details').innerHTML=html;
+  $('details').innerHTML=html+'</div>';
+  if($('quick-generations'))$('quick-generations').onclick=()=>showList(false);
+  if($('quick-read'))$('quick-read').onclick=()=>expand(true);
   $('details').scrollTop=0;
   if($('open-generations'))$('open-generations').onclick=()=>showList(false);
   if($('show-siblings'))$('show-siblings').onclick=()=>showList(true);
   document.title=p.n+' · '+familyTitle();
 }
 function expand(value){
+  value=!!value&&narrow.matches;
+  if(value&&!pinnedFamily&&previewFamily)resetPreview();
+  const changed=sheet.classList.contains('big')!==value;
   sheet.classList.toggle('big',value);
+  if(changed)$('details').scrollTop=0;
+  $('expand-label').textContent=value?t('Treet','Tree'):pinnedFamily?t('Vis alle','Show all'):active?t('Profil','Profile'):t('Hjelp','Help');
+  $('expand').setAttribute('aria-controls',pinnedFamily?'family-panel':'details');
   $('expand').setAttribute('aria-expanded',value);
-  $('expand').setAttribute('aria-label',value?t('Tilbake til treet','Return to tree'):t('Utvid profilen','Expand profile'));
-  $('map').inert=value && narrow.matches;
+  $('expand').setAttribute('aria-label',value?t('Tilbake til treet','Return to tree'):
+    pinnedFamily?t('Vis hele familien','Show full family'):active?t('Utvid profilen','Expand profile'):t('Hjelp','Help'));
+  $('map').inert=value;
+}
+enableDrawer(sheet,narrow,expand);
+fitDialogs();
+function showSelection(){
+  if(!graph)return;
+  stopAnimation?.(true);
+  resetPreview();
+  if(narrow.matches||map.clientHeight<370){
+    // A direct tap can shift both parents towards the edge. The explicit
+    // locate action restores the pair above the child at the fitted scale.
+    automaticZoom=true;
+    zoom=fitZoom();
+    draw(focusCard.g);
+  }
+  centre();
 }
 function showList(siblings=false){
   const p=data[active];
@@ -352,8 +422,8 @@ function go(id, generation, node=null){
   finishMotion();
   const anchor=node?anchorFor(node):null;
   for(const dialog of document.querySelectorAll('dialog[open]'))dialog.close();
-  expand(false);
   active=id;
+  expand(false);
   if(graph)$('hint').style.opacity=0;
   draw(generation,anchor);
   profile();
@@ -367,9 +437,9 @@ function deselect(record=true){
   if(!graph)return;
   resetPreview();
   stopAnimation?.(true);
-  expand(false);
   if(record&&location.hash!=='#none')history.pushState({},'', '#none');
   active=null;
+  expand(false);
   lineage=traceLineage(null);
   directOnly=false;
   renderGraph();
@@ -377,7 +447,8 @@ function deselect(record=true){
   $('clear').hidden=true;
   $('lineage').textContent=t('Ingen valgt','No selection');
   $('lineage').classList.add('empty');
-  $('details').innerHTML='<div class="tag">'+t('Slektstre · ','Family tree · ')+peopleCount(ids.length)+'</div><h1>'+t('Utforsk slektstreet','Explore the tree')+'</h1><p class="note">'+t('Velg et navn for å følge begge foreldrenes slektslinjer så langt tilbake som kildene rekker. Velg en linje for å se hele familien.','Select a name to trace both parents’ lines through every recorded generation. Select a connecting line to see a family together.')+'</p><button id="find-again" class="action">'+t('Finn en person','Find a person')+'</button>';
+  const touchHelp=narrow.matches?t(' Dra med én finger og zoom med to. Sveip opp på navnet for å åpne profilen.',' Drag with one finger and pinch with two. Swipe up on the name to open the profile.'):'';
+  $('details').innerHTML='<div class="identity"><div class="tag">'+t('Slektstre · ','Family tree · ')+peopleCount(ids.length)+'</div><h1>'+t('Utforsk slektstreet','Explore the tree')+'</h1></div><p class="note">'+t('Velg et navn for å følge begge foreldrenes slektslinjer så langt tilbake som kildene rekker. Velg en linje for å se hele familien.','Select a name to trace both parents’ lines through every recorded generation. Select a connecting line to see a family together.')+touchHelp+'</p><button id="find-again" class="action">'+t('Finn en person','Find a person')+'</button>';
   $('find-again').onclick=openSearch;
   $('details').scrollTop=0;
   document.title=familyTitle();
@@ -399,7 +470,17 @@ const filters={
 function search(){
   const q=flat($('search').value.trim()), words=q.split(/\s+/), category=$('filter').value;
   const results=ids.filter(i=>filters[category](data[i],i)&&words.every(w=>index[i].includes(w)));
-  const weight=i=>i===10018&&q==='tante astri'||i===10030&&q==='lasse'?-1:category==='early'?+data[i].b:q?flat(data[i].n)===q?0:flat(data[i].n).startsWith(q)?1:flat(data[i].n).includes(q)?2:3:data[i].route.length;
+  const weight=i=>{
+    if((i===10018&&q==='tante astri')||(i===10030&&q==='lasse'))return -1;
+    if(category==='early')return +data[i].b;
+    if(!q)return data[i].route.length;
+    const name=normalizedNames[i];
+    if(name===q)return 0;
+    if(name.startsWith(q))return 1;
+    if(name.includes(q))return 2;
+    // A query such as “Astri Nordby” should outrank mentions in relatives’ notes.
+    return words.every(word=>name.includes(word))?3:4;
+  };
   results.sort((a,b)=>weight(a)-weight(b)||data[a].n.localeCompare(data[b].n,'nb'));
   $('count').textContent=peopleCount(results.length);
   $('results').innerHTML=results.map(id=>row(id)).join('')||'<p>'+t('Ingen treff. Prøv færre bokstaver eller endre filteret.','No matching people. Try fewer letters or change the filter.')+'</p>';
@@ -461,7 +542,7 @@ $('library').onclick=()=>$('archive').showModal();
 $('expand').onclick=()=>expand(!sheet.classList.contains('big'));
 $('in').onclick=()=>scale(1);$('out').onclick=()=>scale(-1);
 $('clear').onclick=()=>deselect();
-$('locate').onclick=()=>{stopAnimation?.(true);resetPreview();centre();};
+$('locate').onclick=showSelection;
 $('all').onclick=()=>changeMode(false);$('anc').onclick=()=>changeMode(true);
 function fromHash(){
   if(location.hash==='#none'){
@@ -473,6 +554,7 @@ window.addEventListener('hashchange',()=>{if(data)fromHash()});
 window.addEventListener('keydown',e=>{
   if(e.key==='/'&&!document.querySelector('dialog[open]')){e.preventDefault();openSearch();}
   if(e.key==='Escape'&&!document.querySelector('dialog[open]')){
+    if(sheet.classList.contains('big')){expand(false);return;}
     if(pinnedFamily)resetPreview();
     else if(active)deselect();
   }
@@ -480,8 +562,14 @@ window.addEventListener('keydown',e=>{
 let oldWidth=innerWidth;
 window.addEventListener('resize',()=>{
   if(innerWidth!==oldWidth&&graph){
-    oldWidth=innerWidth;expand(false);
-    if(active)go(active,focusCard.g);
+    oldWidth=innerWidth;
+    const keep=sheet.classList.contains('big');
+    expand(keep);
+    stopAnimation?.(true);
+    if(automaticZoom)zoom=fitZoom();
+    // Rotating a phone does not discard the profile or close a search.
+    resizeMap();
+    if(active)centre();
   }
 });
 
@@ -492,7 +580,7 @@ function localize(){
 function rememberPosition(panel){
   const scroll=panel.scrollTop;
   if(!scroll)return ()=>{};
-  const rows=()=>panel.querySelectorAll(':scope > h3,.linkrow,.citation,.route,.note,.overview,footer');
+  const rows=()=>panel.querySelectorAll('h3,.linkrow,.citation,.route,.note,.overview,footer');
   const top=panel.getBoundingClientRect().top;
   const before=Array.from(rows());
   const i=before.findIndex(row=>row.getBoundingClientRect().bottom>top+1);
@@ -545,15 +633,15 @@ async function load(){
     const links=$('details').querySelector('.source-links');
     if(links&&active)links.innerHTML=sourceLinks(data[active]);
   }).catch(()=>{});
+  normalizedNames=Object.fromEntries(ids.map(i=>[i,flat(base[i].n)]));
   index=Object.fromEntries(ids.map(i=>[i,flat([base[i].n,base[i].note,base[i].d,base[i].r,
     translations[i].note,translations[i].d,norwegian(base[i].r,i)].join(' '))]));
-  const initial=map.clientWidth<600 ? Math.min(.76,(map.clientWidth-18)/(2*W+GAP)) : map.clientWidth<940 ? .9 : 1;
-  zoom=Math.max(0,sizes.findLastIndex(scale=>scale<=initial));
+  zoom=fitZoom();
   fromHash();
   $('hint').textContent=t('Velg et navn eller en linje','Select a name or a family line');
   setTimeout(()=>$('hint').style.opacity=0,4500);
 }
 load().catch(err=>{
-  console.error(err);$('hint').textContent=t('Kunne ikke laste slektstreet. Last inn siden på nytt.','Unable to load the tree. Reload the page.');
+  console.error(err);$('hint').setAttribute('role','alert');$('hint').textContent=t('Kunne ikke laste slektstreet. Last inn siden på nytt.','Unable to load the tree. Reload the page.');
   $('details').innerHTML=t('<h1>Familiearkiv</h1><p>Prøv på nytt eller <a href="history.nb.pdf">les familiehistorien</a>.</p>','<h1>Family archive</h1><p>Try reloading the page or <a href="history.pdf">open the illustrated history</a>.</p>');
 });

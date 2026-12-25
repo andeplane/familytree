@@ -3,7 +3,7 @@
 <html lang="nb">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-visual" name="viewport"/>
 <meta content="#143f3d" name="theme-color"/>
 <title data-en="Hafreager · Family tree">Hafreager · Slektstre</title>
 <meta content="Utforsk slektene Hafreager, Fehn, Christensen og Nytrøen gjennom et slektstre, historiske kilder og familiehistorier." data-en-content="Explore the Hafreager, Fehn, Christensen and Nytrøen families of Norway through a family tree, historical records and personal stories." name="description"/>
@@ -39,11 +39,12 @@
 <div data-en="Loading the family tree…" id="hint" role="status">Laster slektstreet …</div>
 </section>
 <aside aria-label="Valgt person" data-en-aria-label="Selected person" id="sheet">
-<button aria-expanded="false" aria-label="Utvid profilen" data-en-aria-label="Expand profile" id="expand"><span></span></button>
+<div id="grip" aria-hidden="true"></div>
+<button aria-expanded="false" aria-controls="details" aria-label="Utvid profilen" data-en-aria-label="Expand profile" id="expand"><span id="expand-label">Profil</span><i aria-hidden="true"></i></button>
 <button aria-label="Fjern markering" data-en-aria-label="Clear selection" data-en-title="Clear selection (Esc)" hidden="" id="clear" title="Fjern markering (Esc)"><span class="clear-label" data-en="Clear">Fjern</span><span aria-hidden="true">×</span></button>
 <div id="details" tabindex="0"></div>
 <section aria-label="Familien på denne linjen" data-en-aria-label="Family on this line" hidden="" id="family-panel">
-<div class="modal-bar"><h2 data-en="Family on this line">Familien på linjen</h2><button aria-label="Lukk familievisning" data-en-aria-label="Close family" id="close-family">×</button></div>
+<div class="modal-bar"><h2 id="family-title" data-en="Family on this line">Familien på linjen</h2><button aria-label="Lukk familievisning" data-en-aria-label="Close family" id="close-family">×</button></div>
 <div id="family-list"></div>
 </section>
 </aside>
@@ -55,7 +56,7 @@
 <dialog aria-labelledby="people-title" id="finder">
 <div class="modal-bar"><h2 data-en="Find a person" id="people-title">Finn en person</h2><button aria-label="Lukk søk" data-close="" data-en-aria-label="Close search">×</button></div>
 <div class="form">
-<input aria-label="Navn, gård, sted eller søkeord" autocomplete="off" autofocus="" data-en-aria-label="Name, farm, place or keyword" data-en-placeholder="Name, farm, place or keyword" id="search" placeholder="Navn, gård, sted eller søkeord" type="search"/>
+<input aria-label="Navn, gård, sted eller søkeord" autocomplete="off" autofocus="" data-en-aria-label="Name, farm, place or keyword" data-en-placeholder="Name, farm, place or keyword" id="search" placeholder="Navn, gård, sted eller søkeord" type="search" enterkeyhint="search" autocorrect="off" spellcheck="false"/>
 <select aria-label="Filtrer slektninger" data-en-aria-label="Filter relatives" id="filter">
 <option data-en="All people" value="all">Alle personer</option><option data-en="Selected person’s ancestors" value="direct">Aner til valgt person</option>
 <option data-en="Jan Jakob’s side" value="father">Jan Jakobs side</option><option data-en="Anne’s side" value="mother">Annes side</option>

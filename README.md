@@ -6,13 +6,19 @@ Explore 749 profiles across both sides of Anders Hafreager’s family. Start wit
 
 The site opens in Norwegian Bokmål by default. Choose **English** or **Norsk** in the header. On small screens, look for **EN** or **NO**. The tree, record gallery and source catalogue share the browser’s language preference. The original records retain their own language.
 
+## På telefonen
+
+Dra med én finger for å flytte treet. Bruk to fingre for å zoome der du peker. Trykk på siktekorset for å få den valgte personen og foreldrene tilbake i bildet.
+
+Trykk på et navn. I panelet nederst kan du åpne søskenlisten, se anene eller lese en familiebok der det finnes en. Trykk på **Profil** eller sveip opp fra navnet for å lese mer. Sveip ned fra håndtaket for å gå tilbake til treet. Trykk på en linje mellom kortene for å se foreldrene og alle barna sammen.
+
 ## Explore the tree
 
 - **Find a person.** Press `/` or open **Find a person** to search names, farms, places and notes in either language. Try “Tante Astri” or “Lasse”. Copy the page address to share a profile.
-- **Move around.** Scroll or drag the tree. Use **−** and **+** to zoom. The target button centres the selected person.
+- **Move around.** Scroll or drag the tree. Use **−** and **+** to zoom. On a phone, drag with one finger or pinch with two. The target button centres the selected person and restores the fitted scale on a phone.
 - **Trace both parents.** Select a card to open the profile. The card stays in place as the tree makes room for its parents above it. Green cards trace every recorded generation on both sides. Each ancestor counts once even if they appear in several branches. With a person selected, hover over another card to preview that person’s ancestry.
 - **Read a family line.** Hover over a connecting line to see the parents or partners and their children. Click or tap the line to keep the family panel open. Select the same line again or close the panel to return to the profile.
-- **Focus or clear.** Choose **Ancestors** to isolate the selected person and their ancestors, or **Everyone** to restore the other branches. On a phone, expand the profile with the arrow above it. Choose **Clear**, select the same card again or tap empty space to deselect. `Esc` closes an open panel or dialogue first, then clears the selection.
+- **Focus or clear.** Choose **Ancestors** to isolate the selected person and their ancestors, or **Everyone** to restore the other branches. On a phone, tap **Profile** or swipe up on the name. Swipe down from the handle to return to the tree. The bottom panel has shortcuts to ancestors, siblings and available books. Choose **Clear**, select the same card again or tap empty space to deselect. `Esc` closes an open panel or dialogue first, then clears the selection.
 
 ## Family histories and downloads
 
